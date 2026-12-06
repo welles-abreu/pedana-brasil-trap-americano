@@ -1,0 +1,54 @@
+name: Atualização e Checagem Semanal do Portal
+
+on:
+  schedule:
+    - cron: '0 9 * * 1' # Toda segunda-feira às 09:00 UTC (06:00 BRT)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-links-and-legislation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Verificar disponibilidade das fontes oficiais (Planalto, PF, CBTE, LNTP)
+        id: check_urls
+        run: |
+          URLS=(
+            "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm"
+            "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11615.htm"
+            "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+            "https://www.gov.br/pf/pt-br/assuntos/armas/normativos/legislacao"
+            "https://www.cbte.org.br"
+            "https://www.tirobrasil.com.br"
+          )
+          FAILED=""
+          for url in "${URLS[@]}"; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" -L --max-time 15 "$url" || echo "000")
+            echo "$url -> HTTP $code"
+            if [ "$code" -ge 400 ] || [ "$code" = "000" ]; then
+              FAILED="$FAILED\n- $url (HTTP $code)"
+            fi
+          done
+          echo "failed<<EOF" >> $GITHUB_OUTPUT
+          echo -e "$FAILED" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+
+      - name: Abrir Issue caso alguma fonte precise de ajuste
+        if: steps.check_urls.outputs.failed != ''
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const failed = `${{ steps.check_urls.outputs.failed }}`.trim();
+            if (!failed) return;
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: '⚠️ Checagem Semanal: Verificar links/fontes oficiais do portal',
+              body: `A checagem automática semanal detectou instabilidade ou alteração nas seguintes URLs:\n\n${failed}\n\nRevise \`js/reports-data.js\` e \`fontes.html\` caso alguma norma tenha sido movida ou atualizada.`
+            });
