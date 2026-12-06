@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infográfico: Conteúdo e Processo de Criação — Portal Pedana Brasil</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">🎯</span>
+        <span>Pedana Brasil</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">← Voltar ao Portal</a>
+        <a href="fontes.html">Fontes &amp; Links</a>
+        <a href="tutorial.html">Tutorial de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Visão Geral &amp; Engenharia Agêntica</div>
+          <h1 class="section-title">Infográfico: Conteúdo e Processo de Criação do Portal</h1>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" onclick="window.print()">🖨️ Imprimir Infográfico</button>
+      </div>
+
+      <div class="card visual-card">
+        <img src="images/infografico-portal.jpg" alt="Infográfico do Portal Pedana Brasil em 4 etapas" />
+        <div>
+          <span class="section-kicker">Pipeline de Construção</span>
+          <h2 style="margin-bottom: 12px;">Como o Portal foi Criado em 5 Etapas Agênticas</h2>
+          <ol style="padding-left: 20px; color: var(--text-muted); display:grid; gap:10px;">
+            <li><strong>1. Pesquisa &amp; Checagem Legal (2025–2026):</strong> Verificação da transferência CAC para a Polícia Federal (Sinarm-CAC / IN DG/PF nº 311/2025), Decreto 11.615/2023, Lei 10.826/2003, LGPD (Lei 13.709/2018) e regulamentos CBTE/LNTP.</li>
+            <li><strong>2. Geração de Ativos Visuais:</strong> Produção de ilustrações dedicadas (campo de Trap, espingarda sobreposta, kit de pedana, postura e infográfico) + diagrama vetorial SVG dos 5 postos e leque de 45°.</li>
+            <li><strong>3. Trilha de 10 Módulos + Gamificação:</strong> Conteúdo progressivo do básico ao avançado cobrindo Trap 50, 100, 200 e Double, com vídeos reais do YouTube e quizzes com XP/patentes salvos localmente.</li>
+            <li><strong>4. Relatórios Oficiais Imprimíveis:</strong> 4 documentos formatados em A4 (`@media print`) sobre Legislação, Como ser CAC, Aquisição/GTE e Clubes/Ligas.</li>
+            <li><strong>5. Publicação &amp; Atualização Automática:</strong> Hospedagem pública no GitHub Pages com checagem semanal automatizada via GitHub Actions e automação agendada.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
