@@ -33,7 +33,7 @@
   let currentModuleId = null;
 
   function getRank(xp) {
-    if (xp >= 1200) return 'Lenda do Double';
+    if (xp >= 1200) return 'Mestre do Trap Americano';
     if (xp >= 800) return 'Mestre da Pedana';
     if (xp >= 450) return 'Competidor';
     if (xp >= 150) return 'Praticante';
