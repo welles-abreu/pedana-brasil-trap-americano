@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pedana Brasil — Portal do Iniciante no Trap Americano (50, 100, 200 &amp; Double)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-mark">🎯</span>
+        <span>Pedana Brasil</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#modalidades">Modalidades</a>
+        <a href="#modulos">10 Módulos</a>
+        <a href="#equipamentos">Arma &amp; Gear</a>
+        <a href="#relatorios">Relatórios &amp; Leis</a>
+        <a href="infografico.html">Infográfico</a>
+        <a href="fontes.html">Fontes</a>
+        <a href="tutorial.html">Tutorial</a>
+      </nav>
+      <div class="hud-pill" title="Seu progresso é salvo localmente neste navegador (LGPD)">
+        <span class="hud-xp" id="hud-xp">0 XP</span>
+        <span class="hud-rank" id="hud-rank">Iniciante</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">🇧🇷 Tiro ao Prato • Padrão ATA / CBTE / LNTP</span>
+          <h1>Do Primeiro Contato ao Trap Double: Seu Guia Completo de Trap Americano</h1>
+          <p>
+            Aprenda do zero ao avançado com 10 módulos teóricos e práticos, vídeos selecionados do YouTube, desafios gamificados, guia visual de armas e equipamentos e relatórios imprimíveis sobre CAC, Sinarm-CAC (Polícia Federal) e legislação brasileira atualizada.
+          </p>
+          <div class="hero-actions">
+            <a href="#modulos" class="btn btn-primary" id="start-mod-1">Começar Módulo 01</a>
+            <a href="#relatorios" class="btn btn-secondary">Relatórios &amp; Legislação (Imprimir)</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong>10</strong>
+              <span>Módulos Progressivos</span>
+            </div>
+            <div class="stat-box">
+              <strong>4</strong>
+              <span>Modalidades (50/100/200/Double)</span>
+            </div>
+            <div class="stat-box">
+              <strong>10</strong>
+              <span>Quizzes Gamificados</span>
+            </div>
+            <div class="stat-box">
+              <strong>4</strong>
+              <span>Relatórios Imprimíveis</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/hero-trap.jpg" alt="Campo de Trap Americano ao entardecer com 5 postos de tiro e prato alaranjado no céu" />
+        </div>
+      </div>
+    </section>
+
+    <!-- LGPD & Compliance Banner -->
+    <div class="compliance-strip">
+      <div class="container compliance-inner">
+        <div>
+          <strong>🔒 Privacidade (LGPD - Lei nº 13.709/2018) &amp; Legalidade:</strong> Este portal não coleta dados pessoais, CPF ou CR, nem usa cookies de terceiros. Seu XP e progresso ficam salvos apenas no seu navegador. Todo conteúdo respeita a Lei nº 10.826/2003, Decreto nº 11.615/2023 e IN DG/PF nº 311/2025.
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="reset-progress-btn">Limpar Progresso Local</button>
+      </div>
+    </div>
+
+    <!-- Modalities & Field Diagram -->
+    <section class="section" id="modalidades">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Estrutura das Provas</div>
+            <h2 class="section-title">Modalidades do Trap Americano: Simples e Double</h2>
+          </div>
+          <p class="section-desc">
+            Disputado em 5 postos em arco a 16 jardas (~14,6 m) atrás da <em>trap house</em>, com lançamento de pratos em leque de até 45°.
+          </p>
+        </div>
+
+        <div class="grid-4" style="margin-bottom: 32px;">
+          <article class="card modality-card">
+            <span class="tag">Singles • Iniciantes</span>
+            <h3>Trap 50</h3>
+            <p>2 séries de 25 pratos. Porta de entrada perfeita para sua primeira competição oficial no clube ou na LNTP.</p>
+            <div class="modality-meta">
+              <span>🎯 50 pratos</span>
+              <span>1 tiro / prato</span>
+            </div>
+          </article>
+          <article class="card modality-card">
+            <span class="tag">Singles • Padrão</span>
+            <h3>Trap 100</h3>
+            <p>4 séries de 25 pratos. O formato clássico das etapas nacionais da CBTE e da Liga Nacional (LNTP).</p>
+            <div class="modality-meta">
+              <span>🎯 100 pratos</span>
+              <span>1 tiro / prato</span>
+            </div>
+          </article>
+          <article class="card modality-card">
+            <span class="tag">Singles • Resistência</span>
+            <h3>Trap 200</h3>
+            <p>8 séries de 25 pratos. Prova de alto nível que exige consistência física, hidratação e disciplina mental.</p>
+            <div class="modality-meta">
+              <span>🎯 200 pratos</span>
+              <span>1 tiro / prato</span>
+            </div>
+          </article>
+          <article class="card modality-card">
+            <span class="tag">Duplo • Avançado</span>
+            <h3>Trap Double</h3>
+            <p>2 séries de 50 pratos (50 pares). Dois pratos lançados simultaneamente exigindo transição ocular rápida.</p>
+            <div class="modality-meta">
+              <span>🎯 100 pratos</span>
+              <span>2 tiros / par</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- SVG Technical Field Diagram -->
+        <div class="card visual-card">
+          <div>
+            <span class="section-kicker">Geometria da Pedana</span>
+            <h3 style="margin-bottom: 10px;">Os 5 Postos e o Leque de 45°</h3>
+            <p style="color: var(--text-muted); margin-bottom: 12px;">
+              Na modalidade <strong>Singles</strong>, a máquina oscila horizontalmente lançando o prato em ângulo aleatório dentro de um cone de até <strong>45°</strong> (22,5° para cada lado). No <strong>Double</strong>, os dois pratos saem simultaneamente em ângulos fixos divergentes.
+            </p>
+            <ul style="padding-left: 18px; color: var(--text-muted); font-size: 0.93rem;">
+              <li><strong>5 tiros por posto:</strong> Cada atirador dispara 5 vezes antes de rotacionar para a direita (5 → 1).</li>
+              <li><strong>Distância padrão:</strong> 16 jardas (~14,63 metros) da casamata (<em>trap house</em>).</li>
+            </ul>
+          </div>
+          <div style="background: #f7f5f0; border: 1px solid var(--border); border-radius: 10px; padding: 14px;">
+            <svg viewBox="0 0 460 280" width="100%" role="img" aria-label="Diagrama técnico dos 5 postos de Trap Americano e leque de 45 graus">
+              <!-- Flight Cone -->
+              <polygon points="230,145 75,18 385,18" fill="rgba(232,93,34,0.10)" stroke="#e85d22" stroke-dasharray="5,5" stroke-width="1.5" />
+              <!-- Trajectories -->
+              <line x1="230" y1="145" x2="115" y2="30" stroke="#e85d22" stroke-width="2" />
+              <line x1="230" y1="145" x2="230" y2="22" stroke="#e85d22" stroke-width="2" />
+              <line x1="230" y1="145" x2="345" y2="30" stroke="#e85d22" stroke-width="2" />
+              <!-- Clays -->
+              <circle cx="115" cy="30" r="6" fill="#e85d22" />
+              <circle cx="230" cy="22" r="6" fill="#e85d22" />
+              <circle cx="345" cy="30" r="6" fill="#e85d22" />
+              <text x="230" y="14" text-anchor="middle" font-size="11" font-weight="700" fill="#16201b">Leque de Lançamento (45°)</text>
+
+              <!-- Trap House -->
+              <rect x="208" y="142" width="44" height="26" rx="4" fill="#182a22" />
+              <text x="230" y="159" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">TRAP</text>
+
+              <!-- 16 Yards Arc -->
+              <path d="M 90 218 Q 230 262 370 218" fill="none" stroke="#516058" stroke-dasharray="4,4" stroke-width="1.5" />
+              <text x="230" y="268" text-anchor="middle" font-size="11" font-weight="600" fill="#516058">Linha das 16 Jardas (~14,6 m) • Rotação →</text>
+
+              <!-- 5 Stations -->
+              <g fill="#0f1b16" font-size="11" font-weight="700">
+                <circle cx="95" cy="218" r="14" fill="#ffffff" stroke="#0f1b16" stroke-width="2" />
+                <text x="95" y="222" text-anchor="middle">1</text>
+
+                <circle cx="160" cy="233" r="14" fill="#ffffff" stroke="#0f1b16" stroke-width="2" />
+                <text x="160" y="237" text-anchor="middle">2</text>
+
+                <circle cx="230" cy="240" r="14" fill="#e85d22" stroke="#0f1b16" stroke-width="2" />
+                <text x="230" y="244" text-anchor="middle" fill="#ffffff">3</text>
+
+                <circle cx="300" cy="233" r="14" fill="#ffffff" stroke="#0f1b16" stroke-width="2" />
+                <text x="300" y="237" text-anchor="middle">4</text>
+
+                <circle cx="365" cy="218" r="14" fill="#ffffff" stroke="#0f1b16" stroke-width="2" />
+                <text x="365" y="222" text-anchor="middle">5</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 Learning Modules -->
+    <section class="section section-alt" id="modulos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Trilha de Aprendizagem</div>
+            <h2 class="section-title">10 Módulos do Básico ao Avançado</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filtrar módulos por nível">
+            <button type="button" class="filter-btn active" data-filter="all">Todos (10)</button>
+            <button type="button" class="filter-btn" data-filter="basico">Básico</button>
+            <button type="button" class="filter-btn" data-filter="intermediario">Intermediário</button>
+            <button type="button" class="filter-btn" data-filter="avancado">Avançado</button>
+            <button type="button" class="filter-btn" data-filter="completed">Concluídos</button>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div style="min-width: 220px;">
+            <strong id="progress-text">0 de 10 módulos concluídos (0%)</strong>
+            <div id="badges-list" style="margin-top: 6px; display:flex; gap:6px; flex-wrap:wrap;"></div>
+          </div>
+          <div class="progress-track" aria-label="Barra de progresso">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="modules-grid" id="modules-grid"></div>
+      </div>
+    </section>
+
+    <!-- Weaponry, Gear & Technique Visual Guide -->
+    <section class="section" id="equipamentos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Guia Visual</div>
+            <h2 class="section-title">Arma, Equipamentos e Postura na Prática</h2>
+          </div>
+          <p class="section-desc">
+            Conheça os componentes da espingarda sobreposta, o kit obrigatório de segurança e os fundamentos de encaixe.
+          </p>
+        </div>
+
+        <div class="card visual-card">
+          <img src="images/espingarda-sobreposta.jpg" alt="Espingarda calibre 12 sobreposta (Over/Under) para Trap Americano" />
+          <div>
+            <span class="section-kicker">A Espingarda</span>
+            <h3>Calibre 12 Sobreposta (Over/Under)</h3>
+            <p style="color: var(--text-muted); margin-top: 8px;">
+              A escolha clássica do Trap Americano. Canos de 30" a 32" garantem inércia suave no swing; a fita ventilada (<em>rib</em>) e a coronha com altura regulável (<em>adjustable comb</em>) permitem calibrar o Ponto de Impacto (POI) para pratos ascendentes.
+            </p>
+          </div>
+        </div>
+
+        <div class="card visual-card">
+          <div>
+            <span class="section-kicker">Equipamentos &amp; Munição</span>
+            <h3>Kit de Pedana, Chokes e Cartuchos 24g</h3>
+            <p style="color: var(--text-muted); margin-top: 8px;">
+              Óculos de alto impacto com lentes filtrantes (âmbar/laranja/roxa), abafador eletrônico, colete de tiro, chokes intercambiáveis (Modified / Improved Modified / Full) e cartuchos calibre 12 de até <strong>24g</strong> com chumbo <strong>nº 8</strong> ou <strong>nº 7½</strong>.
+            </p>
+          </div>
+          <img src="images/equipamentos-trap.jpg" alt="Kit de equipamentos de Trap: óculos âmbar, abafador, colete, cartuchos calibre 12 e chokes" />
+        </div>
+
+        <div class="card visual-card" style="margin-bottom: 0;">
+          <img src="images/postura-visada.jpg" alt="Atirador em postura atlética correta com encaixe firme na bochecha e ombro" />
+          <div>
+            <span class="section-kicker">Fundamento Corporal</span>
+            <h3>Postura Atlética e Encaixe (Gun Mount)</h3>
+            <p style="color: var(--text-muted); margin-top: 8px;">
+              Pés na largura dos ombros, joelhos destravados, peso ligeiramente na perna dianteira, coronha firme no bolso do ombro e bochecha travada no <em>comb</em>. Os dois olhos permanecem abertos e focados no prato — nunca na ponta do cano.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Printable Reports & Legislation -->
+    <section class="section section-alt" id="relatorios">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Documentação Oficial &amp; Impressão</div>
+            <h2 class="section-title">Relatórios Explicativos para Acessar e Imprimir</h2>
+          </div>
+          <p class="section-desc">
+            Guias estruturados e conferidos com links oficiais do Planalto, Polícia Federal (Sinarm-CAC), CBTE e LNTP. Clique para ler e imprimir em formato A4.
+          </p>
+        </div>
+
+        <div class="grid-2" id="reports-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;">
+      <div>
+        <strong style="color:#fff;">Pedana Brasil — Portal Educacional de Trap Americano</strong>
+        <p style="margin-top:6px; max-width:58ch;">
+          Conteúdo educativo e desportivo. Pratique tiro esportivo exclusivamente em clubes regularizados, com CR, CRAF e GTE vigentes nos termos da legislação brasileira.
+        </p>
+      </div>
+      <div>
+        <p><strong>Fontes Oficiais:</strong></p>
+        <p>
+          <a href="https://www.gov.br/pf/pt-br/assuntos/armas" target="_blank" rel="noopener">Polícia Federal (Sinarm-CAC)</a> •
+          <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11615.htm" target="_blank" rel="noopener">Decreto 11.615/2023</a> •
+          <a href="https://www.cbte.org.br" target="_blank" rel="noopener">CBTE</a> •
+          <a href="https://www.tirobrasil.com.br" target="_blank" rel="noopener">LNTP</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Module Reader Modal -->
+  <div class="modal-backdrop" id="module-modal" role="dialog" aria-modal="true" aria-labelledby="modal-mod-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <small id="modal-mod-kicker" style="color:#ff9f73; font-weight:700;"></small>
+          <h2 id="modal-mod-title" style="font-size:1.25rem;"></h2>
+        </div>
+        <button type="button" class="modal-close" id="close-module-modal" aria-label="Fechar módulo">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="module-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-tab="theory">1. Teoria</button>
+          <button type="button" class="tab-btn" data-tab="practice">2. Prática na Pedana</button>
+          <button type="button" class="tab-btn" data-tab="videos">3. Vídeos YouTube</button>
+          <button type="button" class="tab-btn" data-tab="quiz">4. Teste Gamificado</button>
+        </div>
+        <div class="tab-pane active" id="tab-theory"></div>
+        <div class="tab-pane" id="tab-practice"></div>
+        <div class="tab-pane" id="tab-videos"></div>
+        <div class="tab-pane" id="tab-quiz"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Printable Report Modal -->
+  <div class="modal-backdrop" id="report-modal" role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
+    <div class="modal-panel">
+      <div class="modal-header no-print">
+        <h2 id="report-modal-title" style="font-size:1.15rem;"></h2>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <button type="button" class="btn btn-primary btn-sm" id="print-report-btn">🖨️ Imprimir / Salvar PDF</button>
+          <button type="button" class="modal-close" id="close-report-modal" aria-label="Fechar relatório">×</button>
+        </div>
+      </div>
+      <div class="modal-body" id="report-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/modules-data.js"></script>
+  <script src="js/reports-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
