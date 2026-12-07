@@ -14,7 +14,7 @@ window.TRAP_REPORTS = [
       <h3>1. Estrutura Normativa Atual (Transição Exército → Polícia Federal)</h3>
       <p>A partir de <strong>1º de julho de 2025</strong>, em cumprimento ao <strong>Decreto nº 11.615/2023</strong> e ao Acordo de Cooperação Técnica entre o Ministério da Justiça e Segurança Pública e o Ministério da Defesa, a <strong>Polícia Federal (PF)</strong> assumiu integralmente as atribuições de registro, controle, emissão de Certificado de Registro (CR), autorizações de compra, Guias de Tráfego Especial (GTE) e fiscalização dos CACs (Colecionadores, Atiradores Desportivos e Caçadores) por meio do sistema <strong>Sinarm-CAC</strong>.</p>
 
-      <table class="report-table">
+      <div class="table-scroll"><table class="report-table">
         <thead>
           <tr>
             <th>Norma</th>
@@ -44,10 +44,10 @@ window.TRAP_REPORTS = [
             <td><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank" rel="noopener">planalto.gov.br (LGPD)</a></td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <h3>2. Níveis de Atirador Desportivo, Habitualidade e Limites (Decreto nº 11.615/2023)</h3>
-      <table class="report-table">
+      <div class="table-scroll"><table class="report-table">
         <thead>
           <tr>
             <th>Nível</th>
@@ -76,7 +76,7 @@ window.TRAP_REPORTS = [
             <td>Até 20.000 cartuchos (+ até 32.000 cal. .22 LR/Short)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p><em>Nota:</em> A progressão exige permanência mínima de 12 meses em cada nível e comprovação por armas representativas do grupo no acervo, conforme regulamentação da Polícia Federal.</p>
 
       <h3>3. Conformidade LGPD deste Portal</h3>
@@ -170,7 +170,7 @@ window.TRAP_REPORTS = [
       </ul>
 
       <h3>2. Principais Entidades e Campeonatos no Brasil</h3>
-      <table class="report-table">
+      <div class="table-scroll"><table class="report-table">
         <thead>
           <tr>
             <th>Entidade</th>
@@ -199,7 +199,7 @@ window.TRAP_REPORTS = [
             <td>Consulte a federação do seu estado via CBTE</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <h3>3. Dica para sua Primeira Competição</h3>
       <p>Comece pelo <strong>Trap 50</strong> (2 séries de 25 pratos) ou pelo <strong>Trap 100</strong> na classe de iniciantes (Classe C/D/E conforme o regulamento da liga). Você competirá contra atiradores do mesmo índice técnico, garantindo aprendizado sem pressão excessiva e já somando participações oficiais para sua habitualidade.</p>
