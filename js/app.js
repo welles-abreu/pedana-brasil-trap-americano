@@ -703,6 +703,21 @@
     });
 
     document.addEventListener('focusout', () => hideTip());
+
+    // Touch / tap support for mobile & tablet
+    document.addEventListener('click', (e) => {
+      const target = e.target.closest('[data-help]');
+      if (!target) {
+        if (activeEl) hideTip();
+        return;
+      }
+      if (e.target.closest('a, button, select, input, .module-card')) return;
+      if (activeEl === target) {
+        hideTip();
+      } else {
+        showTip(target, e.clientX, e.clientY);
+      }
+    });
   }
 
   document.addEventListener('DOMContentLoaded', () => {
