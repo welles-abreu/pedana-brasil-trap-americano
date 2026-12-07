@@ -3,36 +3,36 @@ window.TRAP_MODULES = [
     id: 1,
     level: 'basico',
     levelLabel: 'Básico',
-    title: 'Introdução ao Trap Americano e Segurança na Pedana',
-    duration: '15 min',
-    xp: 100,
+    title: 'Introdução ao Trap Americano, Geometria Real e Segurança',
+    duration: '18 min',
+    xp: 120,
     badge: 'Guardião da Pedana',
-    summary: 'Conheça a história, a lógica do esporte, as 4 regras de ouro de segurança e a etiqueta obrigatória em um clube de tiro ao prato.',
+    summary: 'História, medidas oficiais da pedana (16 jardas, 108 mm, 68–72 km/h), as 4 regras de ouro de segurança e etiqueta obrigatória.',
     theory: `
       <div class="content-block">
-        <h4>O que é o Trap Americano?</h4>
-        <p>O Trap Americano (regido pela ATA — <em>Amateur Trapshooting Association</em>, e no Brasil pela CBTE e LNTP) é a porta de entrada mais democrática e apaixonante do tiro ao prato. Cinco atiradores posicionam-se em arco atrás de uma casamata baixa (<em>trap house</em>), que lança pratos de argila/betume alaranjados em ângulos horizontais aleatórios dentro de um leque de até 45°.</p>
+        <h4>O que é o Trap Americano e seus Números Reais</h4>
+        <p>Regido internacionalmente pela <strong>ATA</strong> (<em>Amateur Trapshooting Association</em>) e no Brasil pela <strong>CBTE</strong> e <strong>LNTP</strong>, o Trap Americano coloca 5 atiradores em arco a <strong>16 jardas (~14,63 m)</strong> atrás da casamata (<em>trap house</em>). O prato oficial mede <strong>108 mm de diâmetro</strong>, pesa cerca de <strong>105 g</strong> e sai da máquina a aproximadamente <strong>68 a 72 km/h (42–45 mph)</strong>, atingindo cerca de 2,5 a 3,6 metros de altura a 10 jardas da casamata e caindo entre 44 e 48 metros se não for atingido.</p>
       </div>
       <div class="content-block">
         <h4>As 4 Regras Inegociáveis de Segurança</h4>
         <ul>
-          <li><strong>Arma sempre aberta fora da pedana:</strong> Espingardas sobrepostas devem estar quebradas (abertas) e semiautomáticas com ferrolho aberto e bandeira de segurança (<em>chamber flag</em>) ao circular pelo clube.</li>
-          <li><strong>Municiamento apenas no posto:</strong> Só coloque cartuchos na arma quando estiver posicionado na pedana, com o cano apontado para a zona segura à frente, e apenas na sua vez de atirar.</li>
-          <li><strong>Controle de cano absoluto:</strong> Nunca aponte o cano para trás, para os lados ou para os pés.</li>
-          <li><strong>EPI obrigatório:</strong> Óculos de proteção e protetor auricular são obrigatórios dentro da área de tiro, inclusive para acompanhantes.</li>
+          <li><strong>Arma sempre aberta fora da pedana:</strong> Espingardas sobrepostas quebradas e semiautomáticas com ferrolho aberto e bandeira de segurança (<em>chamber flag</em>).</li>
+          <li><strong>Municiamento apenas no posto:</strong> Só insira cartuchos quando estiver posicionado na sua pedana, com o cano apontado para a zona segura à frente, na sua vez de atirar.</li>
+          <li><strong>Controle de cano absoluto:</strong> Nunca aponte para trás, para os lados ou apoie a boca do cano sobre o pé.</li>
+          <li><strong>EPI obrigatório:</strong> Óculos de proteção e protetor auricular dentro de toda a área de tiro.</li>
         </ul>
       </div>
       <div class="callout callout-safe">
-        <strong>Etiqueta de Pedana:</strong> Mantenha silêncio enquanto o colega chama o prato ("Pull!" ou "Já!"). Ao trocar do Posto 5 para o Posto 1, caminhe por trás dos demais atiradores, sempre com a arma aberta e descarregada.
+        <strong>Segredo de Pedana (O que poucos contam):</strong> Ao sair do Posto 5 para o Posto 1, nunca caminhe pela frente dos colegas e evite conversar enquanto o próximo atirador já estiver com a arma fechada. Se precisar abrir a arma por falha de extração ou nega (<em>misfire</em>), mantenha o cano apontado para a frente por pelo menos 10 segundos antes de abrir.
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 01 — Rotina de Deslocamento Seguro</h4>
+        <h4>Exercício Prático 01 — Rotina de Deslocamento e Chamada</h4>
         <ol>
-          <li>Antes de entrar na pedana, confira visualmente e fisicamente se a câmara está vazia.</li>
-          <li>Simule a troca de postos (1 → 2 → 3 → 4 → 5 → 1) mantendo a espingarda aberta (ou no descanso de ombro/sapata se permitido pelo clube, com canos apontados para cima ou para a frente segura).</li>
-          <li>Pratique o comando de chamada claro e firme no microfone (<em>phono-pull</em>): evite sussurrar ou gritar de forma inconsistente.</li>
+          <li>Confira visual e fisicamente a câmara vazia antes de entrar na pedana.</li>
+          <li>Pratique a rotação dos 5 postos (1 → 2 → 3 → 4 → 5 → 1 por trás da linha), sempre com a arma aberta.</li>
+          <li>Treine uma chamada de voz limpa e constante no <em>phono-pull</em> ("Pull!" ou "Já!"): chamadas longas ou agudas demais atrasam ou disparam o microfone antes da hora.</li>
         </ol>
       </div>
     `,
@@ -52,34 +52,32 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
+        q: 'Qual é a distância padrão da linha de tiro dos iniciantes até a trap house no Trap Americano?',
+        options: ['10 metros', '16 jardas (~14,63 metros)', '27 jardas'],
+        correct: 1,
+        explanation: 'A linha padrão de entrada (Singles e Doubles) fica a 16 jardas (~14,63 m) da trap house.'
+      },
+      {
         q: 'Qual deve ser a condição da espingarda sobreposta ao caminhar do Posto 5 para o Posto 1?',
-        options: [
-          'Fechada, com a trava de segurança ativada',
-          'Aberta (quebrada) e totalmente descarregada',
-          'Com um cartucho na câmara inferior pronto para o Posto 1'
-        ],
+        options: ['Fechada com trava ativada', 'Aberta (quebrada) e totalmente descarregada', 'Com 1 cartucho na câmara inferior'],
         correct: 1,
-        explanation: 'A arma deve estar sempre aberta e descarregada fora do momento exato do disparo na pedana.'
+        explanation: 'A arma deve estar sempre aberta e descarregada fora do momento exato do disparo no posto.'
       },
       {
-        q: 'Em qual momento é permitido inserir o cartucho na arma?',
+        q: 'O que fazer imediatamente se ocorrer uma nega (misfire — o gatilho acionou mas o tiro não saiu)?',
         options: [
-          'Ainda na sala de espera antes da série começar',
-          'Somente posicionado no posto de tiro, com o cano apontado para a área segura à frente',
-          'Enquanto caminha para o Posto 1'
+          'Abrir a arma imediatamente e olhar dentro do cano',
+          'Manter a arma apontada para a zona segura à frente por pelo menos 10 segundos antes de abrir',
+          'Virar a arma para trás para mostrar ao árbitro'
         ],
         correct: 1,
-        explanation: 'O municiamento ocorre exclusivamente na pedana, com o cano direcionado à zona de tiro.'
+        explanation: 'Aguardar ~10 segundos com o cano para a frente protege contra ignição retardada (hangfire).'
       },
       {
-        q: 'Ao terminar os 5 tiros no Posto 5, por onde você deve caminhar até o Posto 1?',
-        options: [
-          'Pela frente dos atiradores, perto da trap house',
-          'Por trás da linha dos demais atiradores',
-          'Pelo lado esquerdo do Posto 1'
-        ],
+        q: 'Por onde o atirador deve caminhar ao trocar do Posto 5 para o Posto 1?',
+        options: ['Pela frente dos demais atiradores', 'Por trás da linha dos demais atiradores', 'Pelo lado da trap house'],
         correct: 1,
-        explanation: 'Caminha-se sempre por trás dos demais atiradores, nunca à frente da linha de tiro.'
+        explanation: 'Sempre por trás da linha de tiro, mantendo o controle de cano.'
       }
     ]
   },
@@ -87,32 +85,32 @@ window.TRAP_MODULES = [
     id: 2,
     level: 'basico',
     levelLabel: 'Básico',
-    title: 'Modalidades: Trap Simples (50, 100, 200) e Trap Double',
-    duration: '15 min',
-    xp: 100,
+    title: 'Modalidades: Simples (50, 100, 200), Handicap e Trap Double',
+    duration: '18 min',
+    xp: 120,
     badge: 'Estrategista das Séries',
-    summary: 'Entenda as diferenças entre Trap 50, 100, 200 e Trap Double, além da dinâmica de séries, escores, classes e desempates.',
+    summary: 'Diferenças entre Trap 50, 100, 200, sistema de Handicap (17–27 jardas), Trap Double, classes técnicas e critérios de desempate.',
     theory: `
       <div class="content-block">
         <h4>Estrutura das Modalidades</h4>
         <ul>
-          <li><strong>Trap 50 (Singles):</strong> 2 séries de 25 pratos (50 alvos no total). Ideal para iniciantes ou provas rápidas de clube.</li>
-          <li><strong>Trap 100 (Singles):</strong> 4 séries de 25 pratos (100 alvos). É a modalidade padrão mais popular nos campeonatos da LNTP e CBTE.</li>
-          <li><strong>Trap 200 (Singles):</strong> 8 séries de 25 pratos (200 alvos). Testa resistência física, foco mental e consistência ao longo do dia.</li>
-          <li><strong>Trap Double (Duplo):</strong> 100 pratos divididos em 2 séries de 50 pratos (50 pares). A cada chamada, a máquina lança <strong>dois pratos simultaneamente</strong> em ângulos divergentes, exigindo dois disparos rápidos.</li>
+          <li><strong>Trap 50 (Singles):</strong> 2 séries de 25 pratos (50 alvos). Em muitos torneios, seus primeiros 50 pratos do Trap 100 podem contar simultaneamente para o Trap 50.</li>
+          <li><strong>Trap 100 (Singles):</strong> 4 séries de 25 pratos (100 alvos). Padrão oficial nacional da CBTE e LNTP.</li>
+          <li><strong>Trap 200 (Singles):</strong> 8 séries de 25 pratos (200 alvos). Prova de resistência e regularidade.</li>
+          <li><strong>Trap Double (Duplo):</strong> 100 pratos em 2 séries de 50 pratos (50 pares). Dois pratos lançados simultaneamente a cada chamada, exigindo dois disparos rápidos.</li>
+          <li><strong>Handicap (17 a 27 jardas):</strong> Em provas de Handicap (padrão ATA), quanto maior o desempenho histórico do atirador, mais para trás ele recua (de 17 até 27 jardas), nivelando a disputa.</li>
         </ul>
       </div>
-      <div class="content-block">
-        <h4>Dinâmica de uma Série de 25 Pratos</h4>
-        <p>Em uma esquadra de 5 atiradores, cada atleta atira 5 pratos em seu posto (um por vez, em sequência) e todos rotacionam para a direita (5 → 1). Ao fim de 5 rotações, cada atirador completou 25 disparos.</p>
+      <div class="callout">
+        <strong>Segredo de Pedana (Classes e Desempate):</strong> Você não compete contra campeões nacionais logo na estreia — as ligas dividem os atletas por índice percentual (Classes A, B, C, D, E) e categoria etária (Júnior, Sênior, Dama, Máster, Veterano). Em etapas on-line, o desempate segue contagem regressiva da última série para a primeira!
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 02 — Leitura de Súmula e Planejamento</h4>
+        <h4>Exercício Prático 02 — Leitura de Súmula e Planejamento de Cartuchos</h4>
         <ol>
-          <li>Observe uma série completa de 25 pratos no seu clube antes de atirar, acompanhando a rotação dos 5 postos.</li>
-          <li>Calcule quantas caixas de 25 cartuchos precisa separar para cada modalidade: 2 caixas (Trap 50), 4 caixas (Trap 100), 8 caixas (Trap 200) e 4 caixas (Trap Double 50 pares).</li>
+          <li>Separe sempre 10% a mais de cartuchos em provas oficiais para eventuais pratos quebrados na saída (<em>no bird</em>) ou <em>shoot-offs</em> de desempate.</li>
+          <li>Acompanhe uma súmula real de 25 pratos marcando "X" (quebrado) e "O" (perdido) para entender a rotação dos 5 postos.</li>
         </ol>
       </div>
     `,
@@ -126,30 +124,40 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
-        q: 'Quantas séries de 25 pratos compõem uma prova oficial de Trap 100 Singles?',
-        options: ['2 séries', '4 séries', '8 séries'],
-        correct: 1,
-        explanation: '4 séries × 25 pratos = 100 pratos.'
+        q: 'Quantas séries de 25 pratos compõem o Trap 200 Singles?',
+        options: ['4 séries', '6 séries', '8 séries'],
+        correct: 2,
+        explanation: '8 séries × 25 pratos = 200 pratos.'
       },
       {
         q: 'Como funciona o lançamento no Trap Double?',
         options: [
-          'Dois pratos lançados um após o outro com 5 segundos de intervalo',
-          'Dois pratos lançados simultaneamente a cada chamada, totalizando 50 pares (100 pratos)',
-          'Um prato maior que vale dois pontos'
+          'Dois pratos lançados simultaneamente (50 pares = 100 pratos)',
+          'Dois tiros permitidos no mesmo prato',
+          'Um prato seguido do outro após 5 segundos'
         ],
-        correct: 1,
-        explanation: 'No Trap Double são lançados dois pratos simultâneos em ângulos fixos/divergentes, em 2 séries de 50 pratos (50 pares).'
+        correct: 0,
+        explanation: 'São 50 pares simultâneos divididos em 2 séries de 50 pratos.'
       },
       {
-        q: 'Qual critério padrão é usado para desempate em provas online da LNTP/CBTE?',
+        q: 'O que acontece quando um prato sai quebrado da máquina (no bird)?',
         options: [
-          'Sorteio simples',
-          'Contagem regressiva a partir da última série (maior escore na última, penúltima, etc.)',
-          'Menor tempo de tiro'
+          'É contado como erro automaticamente',
+          'O árbitro declara "No Bird" e o lançamento é repetido sem prejuízo ao atirador',
+          'O atirador perde a vez no posto'
         ],
         correct: 1,
-        explanation: 'Adota-se a contagem regressiva das séries finais (última série, depois penúltima, etc.).'
+        explanation: 'Pratos quebrados na saída da máquina são anulados ("No Bird") e repetidos.'
+      },
+      {
+        q: 'Qual critério padrão é usado para desempate em etapas simultâneas da LNTP/CBTE?',
+        options: [
+          'Menor tempo de série',
+          'Contagem regressiva a partir da última série (última, penúltima, etc.)',
+          'Peso da espingarda'
+        ],
+        correct: 1,
+        explanation: 'Compara-se o escore da última série; persistindo o empate, da penúltima e assim por diante.'
       }
     ]
   },
@@ -157,32 +165,34 @@ window.TRAP_MODULES = [
     id: 3,
     level: 'basico',
     levelLabel: 'Básico',
-    title: 'A Arma: Espingarda Calibre 12, Canos, Rib e Coronha',
-    duration: '20 min',
-    xp: 120,
+    title: 'A Arma, Balística de Peneira (POI 60/40 vs 70/30) e Gun Fit',
+    duration: '22 min',
+    xp: 140,
     badge: 'Artilheiro Técnico',
-    summary: 'Tudo sobre espingardas sobrepostas (Over/Under), semiautomáticas, mono-cano, comprimento de cano, fita ventilada (rib) e ajuste de coronha (Gun Fit).',
+    summary: 'Espingarda sobreposta, semiauto e mono-cano; teste real na placa de padronagem (Patterning Board) e ajuste de coronha (Gun Fit).',
     theory: `
       <div class="content-block">
-        <h4>Tipos de Espingarda no Trap Americano</h4>
+        <h4>Tipos de Espingarda e Canos</h4>
         <ul>
-          <li><strong>Sobreposta (Over/Under - O/U):</strong> A mais versátil e usada. Permite usar dois chokes diferentes (fundamental para o Trap Double) e facilita a abertura segura na pedana.</li>
-          <li><strong>Semiautomática:</strong> Absorve parte do recuo pelo sistema a gás/inercial, ótima opção inicial, mas exige coletor de estojos (<em>shell catcher</em>) no Singles para não incomodar o colega à direita.</li>
-          <li><strong>Mono-cano (Single Barrel):</strong> Especializada para Trap Singles; excelente equilíbrio, mas não serve para Trap Double.</li>
+          <li><strong>Sobreposta (Over/Under - O/U):</strong> Padrão ouro de versatilidade. Permite combinar dois chokes (essencial no Trap Double) e abertura rápida/segura.</li>
+          <li><strong>Semiautomática:</strong> Menor recuo percebido; exige <em>shell catcher</em> no Singles para não ejetar estojos no colega à direita.</li>
+          <li><strong>Comprimento de Cano:</strong> 30" a 32" (76–81 cm) dão swing estável e linha de visada longa.</li>
         </ul>
       </div>
       <div class="content-block">
-        <h4>Comprimento de Cano, Rib e Gun Fit</h4>
-        <p>Canos de <strong>30" a 32"</strong> (76 a 81 cm) oferecem linha de visada longa e swing suave. A <strong>coronha regulável (adjustable comb)</strong> é essencial para alinhar seu olho perfeitamente com a fita ventilada (<em>rib</em>), definindo o Ponto de Impacto (POI) — geralmente entre 60/40 e 70/30 acima do ponto visado no Trap Americano, pois o prato está subindo.</p>
+        <h4>O Segredo do Ponto de Impacto (POI) na Placa de Padronagem</h4>
+        <p>Diferente de armas de caça/Skeet (50/50), espingardas de Trap Americano são reguladas para atirar <strong>alto</strong>: <strong>60/40 ou 70/30</strong> (60% a 70% da nuvem de chumbo acima do ponto visado e 30% a 40% abaixo). Por quê? Porque o prato está sempre <strong>subindo</strong>! Com POI 60/40 ou 70/30, você vê o prato inteiro flutuando logo acima da massa de mira sem escondê-lo atrás do cano.</p>
+      </div>
+      <div class="callout">
+        <strong>Segredo de Pedana (Como testar seu POI):</strong> Em uma chapa ou papelão de 1,20×1,20 m a <strong>35–40 jardas (~32–36 m)</strong> com um ponto central marcado, faça 3 disparos rápidos sem ficar "mirando como fuzil" (apenas encaixe natural). Conte quantos furos ficaram acima e abaixo da linha do centro dentro de um círculo de 30" (76 cm). Ajuste a altura do <em>comb</em> da coronha até atingir ~60/40 ou 70/30!
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 03 — Teste de Encaixe (Gun Fit) no Espelho</h4>
+        <h4>Exercício Prático 03 — Teste de Encaixe (Gun Fit) e Alinhamento</h4>
         <ol>
-          <li>Com a arma <strong>descarregada e conferida</strong> em casa, feche os olhos e encaixe a coronha no ombro e na bochecha naturalmente.</li>
-          <li>Abra os olhos: a massa de mira deve estar centralizada e você deve ver apenas uma pequena porção da fita (ou um "oito" alinhado entre a mira intermediária e a frontal).</li>
-          <li>Se precisar entortar o pescoço para enxergar a fita, a altura do <em>comb</em> precisa de ajuste.</li>
+          <li>Com a arma descarregada, feche os olhos e encaixe no ombro e na bochecha naturalmente.</li>
+          <li>Ao abrir os olhos, se a mira frontal e a intermediária formarem um "8" vertical (fita levemente visível), sua altura está próxima de 60/40–70/30.</li>
         </ol>
       </div>
     `,
@@ -202,24 +212,36 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
-        q: 'Por que espingardas dedicadas ao Trap Americano costumam ter Ponto de Impacto (POI) de 60/40 ou 70/30?',
+        q: 'O que significa dizer que uma espingarda de Trap tem Ponto de Impacto (POI) 70/30?',
         options: [
-          'Porque o prato no Trap Americano sai em trajetória ascendente (subindo)',
-          'Para atirar no chão antes do prato subir',
-          'Para reduzir o barulho do disparo'
+          '70% dos chumbos atingem acima do ponto visado e 30% abaixo',
+          '70% dos chumbos caem no chão',
+          'A arma pesa 70% na coronha e 30% no cano'
         ],
         correct: 0,
-        explanation: 'Como o prato sobe após sair da trap house, um POI ligeiramente alto ajuda a cobrir/interceptar o alvo sem esconder o prato atrás do cano.'
+        explanation: 'POI 70/30 coloca a maior parte da nuvem acima da mira, ideal para alvos ascendentes sem cobrir o prato.'
       },
       {
-        q: 'Qual acessório é educado e recomendado usar em uma espingarda semiautomática durante o Trap Singles?',
+        q: 'A que distância padrão se realiza o teste de padronagem (Patterning Board) em círculo de 30"?',
+        options: ['5 metros', '35 a 40 jardas (~32 a 36 metros)', '100 metros'],
+        correct: 1,
+        explanation: '35 a 40 jardas reproduz a distância real de quebra do prato no Trap Americano.'
+      },
+      {
+        q: 'Qual acessório é recomendado em semiautomáticas no Trap Singles?',
+        options: ['Shell catcher (coletor de estojos)', 'Luneta 4x', 'Bipé'],
+        correct: 0,
+        explanation: 'Evita que o estojo ejetado atinja o atirador do posto à direita.'
+      },
+      {
+        q: 'Por que canos de 30" ou 32" são preferidos no Trap Americano?',
         options: [
-          'Luneta telescópica',
-          'Coletor de estojos (Shell Catcher)',
-          'Bipé tático'
+          'Porque dão mais velocidade ao chumbo',
+          'Porque proporcionam swing mais suave e linha de visada mais longa e estável',
+          'Porque são obrigatórios por lei'
         ],
         correct: 1,
-        explanation: 'O shell catcher impede que o estojo vazio seja ejetado no colega do posto ao lado.'
+        explanation: 'O comprimento maior desloca o centro de massa suavemente, evitando movimentos bruscos de ponta de cano.'
       }
     ]
   },
@@ -227,35 +249,38 @@ window.TRAP_MODULES = [
     id: 4,
     level: 'basico',
     levelLabel: 'Básico',
-    title: 'Equipamentos, EPIs, Chokes e Cartuchos (24g, Chumbo 7½ e 8)',
-    duration: '15 min',
-    xp: 120,
+    title: 'Equipamentos, Lentes, Chokes em Milésimos e Cartuchos 24g',
+    duration: '18 min',
+    xp: 140,
     badge: 'Especialista em Gear',
-    summary: 'Monte seu kit completo: óculos com lentes filtrantes, abafadores, colete, porta-cartuchos, seleção de chokes e cartuchos permitidos.',
+    summary: 'Escolha científica de lentes para cada luminosidade, constrição real dos chokes e quando usar chumbo nº 8 vs nº 7½.',
     theory: `
       <div class="content-block">
-        <h4>EPIs e Acessórios Essenciais</h4>
+        <h4>Óculos de Tiro: A Cor Certa para Cada Céu</h4>
         <ul>
-          <li><strong>Óculos de Tiro:</strong> Lentes de policarbonato de alto impacto. Lentes <strong>âmbar/laranja</strong> realçam o prato contra céu claro ou fundo verde; lentes <strong>roxas/vermelhas</strong> cortam o brilho do céu azul intenso; lentes <strong>amarelas</strong> ajudam em dias nublados.</li>
-          <li><strong>Proteção Auditiva:</strong> Abafadores eletrônicos permitem ouvir comandos da pedana enquanto bloqueiam o estampido.</li>
-          <li><strong>Colete de Tiro e Porta-Cartuchos:</strong> Bolsos largos para 25+ cartuchos e almofada de ombro fina que não enrosca a soleira.</li>
+          <li><strong>Âmbar / Laranja:</strong> Aumentam o contraste do prato alaranjado contra fundo de árvores verdes ou céu parcialmente nublado.</li>
+          <li><strong>Roxa / Vermelha (Purple/Vermilion):</strong> Filtram o verde e o azul intenso do céu limpo, fazendo o prato laranja "saltar" aos olhos.</li>
+          <li><strong>Amarela / Transparente:</strong> Dias muito nublados ou fim de tarde com pouca luz.</li>
         </ul>
       </div>
       <div class="content-block">
-        <h4>Cartuchos e Chokes (Padrão CBTE / LNTP)</h4>
+        <h4>Constrição dos Chokes (Calibre 12 — Diâmetro nominal .729")</h4>
         <ul>
-          <li><strong>Gramatura oficial:</strong> Máximo de <strong>24 gramas</strong> de chumbo em competições oficiais (alinhado ao padrão ATA/internacional).</li>
-          <li><strong>Chumbo nº 8 vs nº 7½:</strong> O <strong>nº 8</strong> possui mais esferas por cartucho (nuvem mais densa, ótimo para Singles). O <strong>nº 7½</strong> tem maior massa por esfera e energia a longa distância (muito usado no 2º tiro do Double e em dias de vento forte).</li>
-          <li><strong>Chokes:</strong> No Singles, usa-se tradicionalmente <strong>Full (F)</strong> ou <strong>Improved Modified (IM)</strong> (ou <strong>Modified</strong> para iniciantes). No Double, usa-se <strong>Modified (baixo) + Full (cima)</strong>.</li>
+          <li><strong>Modified (M / ***):</strong> Constrição ~0.020" — Ótimo para iniciantes a 16 jardas e obrigatório no 1º tiro do Trap Double.</li>
+          <li><strong>Improved Modified (IM / **):</strong> Constrição ~0.025" — Equilíbrio versátil para Singles.</li>
+          <li><strong>Full (F / *):</strong> Constrição ~0.035" — Padrão clássico do Trap Singles e do 2º tiro no Trap Double; mantém a nuvem densa aos 32–38 m.</li>
         </ul>
+      </div>
+      <div class="callout">
+        <strong>Segredo de Pedana (Contagem de Esferas — 24g):</strong> Um cartucho de 24g com <strong>chumbo nº 8</strong> contém cerca de <strong>340–350 esferas</strong>; já o <strong>chumbo nº 7½</strong> contém cerca de <strong>290–300 esferas</strong> mais pesadas. Use o <strong>nº 8</strong> para máxima densidade no Singles sem vento e o <strong>nº 7½</strong> para o 2º tiro do Double ou dias de vento forte!
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 04 — Checklist de Mochila e Chokes</h4>
+        <h4>Exercício Prático 04 — Checklist Técnico de Campo</h4>
         <ol>
-          <li>Verifique o aperto dos seus chokes intercambiáveis antes de cada treino (sempre com a arma descarregada!).</li>
-          <li>Organize sua bolsa de pedana: óculos, abafador, colete, 100 cartuchos 24g, chave de choke, toalha de suor e documentação (CR, CRAF, GTE e RG).</li>
+          <li>Nunca deixe os chokes secarem sem graxa antiengripante (<em>choke grease</em>) nas roscas — a pólvora trava o tubo no cano.</li>
+          <li>Verifique o aperto do choke com a chave antes de cada prova (arma descarregada!).</li>
         </ol>
       </div>
     `,
@@ -269,20 +294,36 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
-        q: 'Qual é a carga máxima de chumbo permitida nos cartuchos de competições oficiais de Trap Americano (CBTE/LNTP)?',
-        options: ['24 gramas', '36 gramas', '12 gramas'],
-        correct: 0,
-        explanation: 'O padrão oficial de competição é de no máximo 24g de chumbo (nº 7½, 8 ou 9).'
+        q: 'Qual cor de lente é mais indicada para cortar o brilho de um céu azul intenso e destacar o prato laranja?',
+        options: ['Lente transparente', 'Lente roxa/vermelha (Purple/Vermilion)', 'Lente amarela'],
+        correct: 1,
+        explanation: 'Lentes roxas/vermelhas filtram a luz azul/verde e fazem o laranja do prato se destacar.'
       },
       {
-        q: 'Qual combinação de chokes é clássica para o Trap Double em espingarda sobreposta?',
+        q: 'Por que o chumbo nº 8 é tão popular no Trap Singles de 24g?',
         options: [
-          'Cylinder no primeiro tiro e Cylinder no segundo',
-          'Modified (M) no cano de baixo (1º tiro) e Full (F) no cano de cima (2º tiro)',
-          'Full no primeiro e Cylinder no segundo'
+          'Porque tem maior densidade de esferas (~340+) preenchendo melhor a nuvem',
+          'Porque fura aço',
+          'Porque tem menos esferas que o nº 7½'
         ],
+        correct: 0,
+        explanation: 'Mais esferas em 24g reduzem buracos na nuvem de chumbo.'
+      },
+      {
+        q: 'Qual choke tem constrição aproximada de .035" e é o clássico do Trap Singles?',
+        options: ['Cylinder', 'Full (*)', 'Skeet'],
         correct: 1,
-        explanation: 'O primeiro prato é quebrado mais perto (Modified) e o segundo mais distante (Full).'
+        explanation: 'O choke Full (~.035") mantém o padrão fechado para quebras limpas entre 30 e 38 metros.'
+      },
+      {
+        q: 'Qual cuidado mecânico evita que o choke intercambiável trave dentro do cano?',
+        options: [
+          'Usar graxa específica na rosca e checar o aperto periodicamente',
+          'Nunca limpar a rosca',
+          'Atirar sem choke'
+        ],
+        correct: 0,
+        explanation: 'Graxa de choke e limpeza de roscas evitam travamento por resíduos e calor.'
       }
     ]
   },
@@ -290,31 +331,26 @@ window.TRAP_MODULES = [
     id: 5,
     level: 'intermediario',
     levelLabel: 'Intermediário',
-    title: 'Dominância Ocular, Visão Binocular e Foco no Alvo',
+    title: 'Dominância Ocular, Visão Binocular e "Visão Dura vs Macia"',
     duration: '20 min',
-    xp: 150,
+    xp: 160,
     badge: 'Olho de Águia',
-    summary: 'Descubra seu olho dominante, resolva problemas de dominância cruzada e aprenda a manter o foco nítido no prato, não na ponta do cano.',
+    summary: 'Domine a hierarquia visual: teste de dominância, como lidar com dominância cruzada e a diferença entre visão dura no prato e periférica no cano.',
     theory: `
       <div class="content-block">
-        <h4>Por que a Dominância Ocular Decide seu Escore?</h4>
-        <p>Na espingarda, seu olho dominante funciona como a alça de mira. Se você é destro (apoia no ombro direito), mas tem olho dominante esquerdo, o cérebro alinhará o prato pelo olho esquerdo, fazendo o tiro passar longe do alvo.</p>
-      </div>
-      <div class="content-block">
-        <h4>Os Dois Olhos Abertos (Visão Binocular)</h4>
-        <p>Atirar com os dois olhos abertos preserva a percepção de profundidade e velocidade. Se houver dominância cruzada leve ou dupla imagem do cano, instrutores costumam usar uma pequena fita fosca (<em>magic dot</em>) na lente do olho não dominante — permitindo entrada de luz sem perder a percepção espacial.</p>
+        <h4>Visão Dura no Alvo, Visão Macia na Arma</h4>
+        <p>O olho humano só consegue focar nitidamente um plano de profundidade por vez. Se você focar na massa de mira (a 80 cm), o prato (a 25 m) fica borrado e seu cérebro desacelera o swing. Mantenha <strong>100% do foco nítido no prato</strong> (visão dura) enquanto o cano permanece na visão periférica (visão macia).</p>
       </div>
       <div class="callout">
-        <strong>Regra de Ouro Visual:</strong> 100% do foco visual deve estar no prato (visão dura no alvo) e apenas percepção periférica no cano (visão macia na arma). Se você olhar para a massa de mira, o cano para de se mover!
+        <strong>Segredo de Pedana (Dominância Cruzada &amp; Magic Dot):</strong> Se você é destro mas tem olho dominante esquerdo, existem duas soluções limpas: (1) usar uma fita translúcida fosca (<em>Magic Dot</em>) exatamente sobre a pupila do olho esquerdo na lente dos óculos — ela bloqueia a imagem do cano para o olho esquerdo sem tirar sua visão periférica binocular; ou (2) aprender a atirar pelo lado do olho dominante desde o início.
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 05 — Teste do Triângulo</h4>
+        <h4>Exercício Prático 05 — Teste do Triângulo e Foco em Movimento</h4>
         <ol>
-          <li>Estenda os dois braços à frente formando um pequeno triângulo com polegares e indicadores.</li>
-          <li>Com os dois olhos abertos, enquadre um objeto distante dentro do triângulo.</li>
-          <li>Feche o olho esquerdo: se o objeto continuar no centro, seu olho dominante é o <strong>direito</strong>. Se sumir, é o <strong>esquerdo</strong>.</li>
+          <li>Faça o teste do triângulo com as mãos a distância de braço estendido para confirmar seu olho diretor.</li>
+          <li>Na pedana, enquanto outros atiram, acompanhe os pratos apenas com os olhos tentando ler a borda giratória do prato — treine o cérebro a travar no alvo.</li>
         </ol>
       </div>
     `,
@@ -334,24 +370,34 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
-        q: 'Onde deve estar o foco nítido (visão dura) dos seus olhos no momento do disparo?',
+        q: 'O que acontece quando o atirador muda o foco visual do prato para a massa de mira antes de atirar?',
         options: [
-          'Na massa de mira na ponta do cano',
-          'No prato de argila, mantendo o cano apenas na visão periférica',
-          'Na janela da trap house'
-        ],
-        correct: 1,
-        explanation: 'Olhar para o cano faz o cérebro frear o movimento (swing). O foco deve estar sempre no prato.'
-      },
-      {
-        q: 'Qual a vantagem de atirar com os dois olhos abertos?',
-        options: [
-          'Melhor percepção de profundidade, distância e velocidade do prato',
-          'Reduz o recuo da espingarda pela metade',
-          'Não precisa ajustar a coronha'
+          'O cérebro freia o movimento do cano (parando o swing) e o tiro passa atrás',
+          'A precisão aumenta',
+          'O recuo diminui'
         ],
         correct: 0,
-        explanation: 'A visão binocular garante julgamento preciso de profundidade e trajetória.'
+        explanation: 'Olhar para o cano interrompe a leitura de velocidade do prato e faz o cano parar.'
+      },
+      {
+        q: 'Para que serve o "Magic Dot" (fita fosca) na lente do olho não dominante?',
+        options: [
+          'Para escurecer o sol',
+          'Para impedir que o olho não dominante assuma o alinhamento do cano sem perder a visão periférica',
+          'Para aumentar o zoom'
+        ],
+        correct: 1,
+        explanation: 'Elimina o conflito de dupla imagem mantendo os dois olhos abertos.'
+      },
+      {
+        q: 'Qual o benefício da visão binocular (dois olhos abertos) no Trap Americano?',
+        options: [
+          'Melhor julgamento de profundidade, velocidade e distância do prato',
+          'Permite usar chokes mais abertos',
+          'Dispensa protetor auricular'
+        ],
+        correct: 0,
+        explanation: 'Dois olhos fornecem visão estereoscópica essencial para interceptar alvos em 3D.'
       }
     ]
   },
@@ -361,29 +407,24 @@ window.TRAP_MODULES = [
     levelLabel: 'Intermediário',
     title: 'Postura (Stance), Encaixe (Gun Mount) e Alinhamento nos 5 Postos',
     duration: '20 min',
-    xp: 150,
+    xp: 160,
     badge: 'Base Sólida',
-    summary: 'Construa uma base atlética estável, distribua o peso corretamente e ajuste o ângulo dos pés em cada um dos 5 postos da pedana.',
+    summary: 'Construa a base corporal perfeita, evite tensão nos ombros e posicione os pés corretamente nos Postos 1 a 5.',
     theory: `
       <div class="content-block">
-        <h4>Postura Neutra e Atlética</h4>
-        <p>Esqueça posturas rígidas de tiro defensivo. No Trap Americano, os pés ficam afastados na largura dos ombros, joelhos levemente destravados, com cerca de 60% do peso na perna da frente. O tronco inclina-se suavemente à frente para absorver o recuo sem perder mobilidade lateral.</p>
+        <h4>Postura Neutra e Triângulo Rígido</h4>
+        <p>Pés na largura dos ombros, joelhos destravados, <strong>60% do peso na perna da frente</strong>. A soleira entra firme no "bolso" do ombro (nunca no bíceps!) e a bochecha trava no <em>comb</em>. Ombro, bochecha e arma formam um bloco único que gira a partir do quadril e pernas.</p>
       </div>
-      <div class="content-block">
-        <h4>Posicionamento por Posto (Stations 1 a 5)</h4>
-        <ul>
-          <li><strong>Posto 3 (Centro):</strong> Pés apontando quase diretamente para o centro da <em>trap house</em> (ângulo neutro).</li>
-          <li><strong>Postos 1 e 2 (Esquerda):</strong> Gire o corpo ligeiramente para a direita (para um destro) para ter amplitude confortável caso o prato cruze da esquerda para a direita.</li>
-          <li><strong>Postos 4 e 5 (Direita):</strong> Gire o corpo ligeiramente para a esquerda, garantindo rotação fluida de quadril se o prato abrir forte para a direita.</li>
-        </ul>
+      <div class="callout">
+        <strong>Segredo de Pedana (A Regra da Ponta dos Pés):</strong> Alinhe seus pés em direção à zona onde você pretende <strong>quebrar</strong> o prato — não onde ele sai! No Posto 1 (destro), gire os pés ligeiramente para o centro-direita da casamata; no Posto 5, alinhe para a direita do centro para não travar o quadril em pratos que abrem forte à direita.
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 06 — Rotação de Quadril sem Tensão</h4>
+        <h4>Exercício Prático 06 — Teste da Parede de Giro</h4>
         <ol>
-          <li>Posicione-se no Posto 1 com a arma encaixada (descarregada) e faça o movimento completo até o limite esquerdo e depois direito.</li>
-          <li>Note se o giro parte dos tornozelos/joelhos/quadril (correto) ou apenas dos braços (errado, causa paradas no swing).</li>
+          <li>Com a arma descarregada, gire da esquerda para a direita apenas com quadril e joelhos.</li>
+          <li>Se sentir os ombros travando ou a coronha escorregando na bochecha, reajuste o ângulo do pé de trás.</li>
         </ol>
       </div>
     `,
@@ -397,24 +438,22 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
-        q: 'De onde deve partir o movimento lateral da espingarda ao acompanhar o prato?',
-        options: [
-          'Apenas dos punhos e braços',
-          'Da rotação fluida de pernas, quadril e tronco mantendo o triângulo ombro-bochecha-arma intacto',
-          'Movendo apenas o pescoço'
-        ],
+        q: 'Onde a soleira da coronha deve apoiar no corpo do atirador?',
+        options: ['No músculo do bíceps', 'No bolso do ombro (acima da axila, junto à clavícula)', 'No centro do peito'],
         correct: 1,
-        explanation: 'A arma e a cabeça formam um bloco único; quem gira é o conjunto quadril-tronco-pernas.'
+        explanation: 'O bolso do ombro absorve o recuo de forma estável e mantém o rosto alinhado.'
       },
       {
-        q: 'Como deve estar distribuído o peso corporal na postura de Trap?',
-        options: [
-          '100% no calcanhar de trás',
-          'Equilibrado com cerca de 60% na perna da frente e joelhos destravados',
-          'Apoiado em um pé só'
-        ],
+        q: 'De onde parte o movimento horizontal da espingarda ao rastrear o prato?',
+        options: ['Dos punhos', 'Da rotação conjunta de tornozelos, joelhos e quadril', 'Do pescoço'],
         correct: 1,
-        explanation: 'Peso ligeiramente à frente absorve o recuo e mantém o equilíbrio dinâmico.'
+        explanation: 'Girar pelo quadril mantém a cabeça colada na coronha e o cano alinhado.'
+      },
+      {
+        q: 'Qual o percentual aproximado de peso na perna dianteira?',
+        options: ['60% na frente / 40% atrás', '100% atrás', '100% na ponta de um pé'],
+        correct: 0,
+        explanation: '60/40 garante equilíbrio contra o recuo e mobilidade lateral.'
       }
     ]
   },
@@ -424,28 +463,27 @@ window.TRAP_MODULES = [
     levelLabel: 'Intermediário',
     title: 'Hold Point (Ponto de Espera) e Look Point (Ponto de Visada)',
     duration: '20 min',
-    xp: 160,
+    xp: 180,
     badge: 'Mestre da Espera',
-    summary: 'Aprenda onde posicionar o cano da espingarda (Hold Point) e para onde olhar (Look Point) antes de chamar o prato em cada posto.',
+    summary: 'Calibre com precisão onde estacionar o cano e para onde olhar em cada posto para eliminar o "susto" na saída do prato.',
     theory: `
       <div class="content-block">
-        <h4>Diferença entre Hold Point e Look Point</h4>
+        <h4>Hold Point vs Look Point</h4>
         <ul>
-          <li><strong>Hold Point (Ponto de Espera do Cano):</strong> Onde a ponta do cano fica parada antes do comando. Geralmente fica cerca de 20 a 30 cm acima da borda superior da <em>trap house</em> (variando conforme altura do atirador e ângulo do posto).</li>
-          <li><strong>Look Point (Ponto de Olhar):</strong> Onde seus olhos focam antes do "Pull!". Olhe um pouco abaixo do cano, próximo à borda da casamata, sem deixar os olhos colados na massa de mira.</li>
+          <li><strong>Hold Point (Cano):</strong> ~20 a 30 cm acima da borda superior da <em>trap house</em>. Nos Postos 1 e 2 desloca-se para o canto esquerdo; no Posto 3 fica no centro; nos Postos 4 e 5 desloca-se para o canto direito.</li>
+          <li><strong>Look Point (Olhos):</strong> Foque os olhos um pouco abaixo da ponta do cano (próximo à borda da casamata) ou ~3 metros à frente da saída, com visão macia no cano.</li>
         </ul>
       </div>
-      <div class="content-block">
-        <h4>Ajuste Horizontal do Hold Point</h4>
-        <p>No <strong>Posto 3</strong>, aponte no centro da casamata. No <strong>Posto 1</strong>, aponte próximo ao canto esquerdo da casamata; no <strong>Posto 5</strong>, próximo ao canto direito. Isso reduz o deslocamento necessário do cano em ângulos extremos!</p>
+      <div class="callout">
+        <strong>Segredo de Pedana (A Zona de Borrão):</strong> Nos primeiros 2 metros após sair da casamata, o prato viaja rápido demais para o olho humano focar ("borrão laranja"). Se seu Hold Point for baixo demais, você reage ao borrão com um tranco brusco. Suba o Hold Point o suficiente para interceptar o prato quando ele já estiver nítido!
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 07 — Mapeando os 5 Hold Points</h4>
+        <h4>Exercício Prático 07 — Use o Simulador Interativo do Portal</h4>
         <ol>
-          <li>Na pedana, sem atirar, observe de onde o prato se torna nítido para seus olhos (cerca de 3 a 5 metros após sair da casamata).</li>
-          <li>Posicione seu Hold Point exatamente na linha que reduz sua reação brusca: você não quer perseguir um borrão laranja, quer encontrá-lo suavemente assim que ele ganha foco.</li>
+          <li>Teste os 5 postos no <strong>Simulador Interativo de Hold Point</strong> na página inicial deste portal (tanto em Simples quanto em Double).</li>
+          <li>Reproduza exatamente o mesmo posicionamento na próxima visita ao clube.</li>
         </ol>
       </div>
     `,
@@ -459,24 +497,30 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
-        q: 'Por que nos Postos 1 e 5 o Hold Point é deslocado lateralmente em direção às extremidades da trap house?',
+        q: 'Por que não devemos colar a ponta do cano muito baixa, cobrindo a trap house?',
         options: [
-          'Por pura estética',
-          'Para encurtar a distância que o cano precisa percorrer nos ângulos mais abertos',
-          'Porque o prato sai de outra máquina'
-        ],
-        correct: 1,
-        explanation: 'Alinhar o Hold Point ao ângulo do posto evita movimentos bruscos e atrasos na aquisição do prato.'
-      },
-      {
-        q: 'O que acontece se você colocar o Hold Point baixo demais (cobrindo a casamata)?',
-        options: [
-          'O prato fica oculto pelo cano nos primeiros metros, gerando susto e reação atrasada',
-          'O tiro sai mais rápido',
-          'Melhora a visão periférica'
+          'Porque o cano esconde a saída do prato e força uma reação tardia e brusca',
+          'Porque quebra a máquina',
+          'Porque é proibido pela CBTE'
         ],
         correct: 0,
-        explanation: 'O cano tampa o ponto de saída do prato; manter o cano ligeiramente acima da borda permite vê-lo surgir limpo.'
+        explanation: 'Manter o cano acima da borda permite ver o prato surgir limpo.'
+      },
+      {
+        q: 'No Posto 5 (extrema direita), para qual lado da trap house se desloca o Hold Point?',
+        options: ['Para o canto direito da casamata', 'Para o canto esquerdo', 'Para o chão'],
+        correct: 0,
+        explanation: 'Deslocar o Hold Point para a direita no Posto 5 reduz o curso do cano nos ângulos abertos.'
+      },
+      {
+        q: 'Onde fica o Look Point em relação ao Hold Point?',
+        options: [
+          'Ligeiramente abaixo da ponta do cano, próximo à zona de saída do prato',
+          'Atrás do atirador',
+          'Colado na massa de mira'
+        ],
+        correct: 0,
+        explanation: 'Olhar abaixo do cano permite captar o prato assim que ele surge.'
       }
     ]
   },
@@ -484,30 +528,30 @@ window.TRAP_MODULES = [
     id: 8,
     level: 'intermediario',
     levelLabel: 'Intermediário',
-    title: 'Swing, Avanço (Lead) e Acionamento do Gatilho',
+    title: 'Swing, Timing, Vento e Acionamento do Gatilho',
     duration: '25 min',
     xp: 180,
     badge: 'Quebra Limpa',
-    summary: 'Domine a mecânica do movimento contínuo (follow-through), os métodos de avanço e como acionar o gatilho sem parar o cano.',
+    summary: 'Elimine a parada de cano (follow-through), entenda o timing ideal de quebra (0,6s–0,8s) e compense vento contra ou a favor.',
     theory: `
       <div class="content-block">
-        <h4>Nunca Pare o Cano (Follow-Through)</h4>
-        <p>O erro nº 1 do iniciante é alinhar o prato, parar o cano e puxar o gatilho. Como o prato voa a mais de 60 km/h, enquanto o chumbo percorre o cano e o ar, o prato já saiu daquela posição. O disparo deve acontecer <strong>em movimento</strong>, mantendo a velocidade do swing após o tiro.</p>
+        <h4>Timing e Follow-Through</h4>
+        <p>O prato leva cerca de 0,6 a 0,8 segundos para alcançar o ponto ideal de quebra (entre 28 e 35 metros do atirador). O disparo ocorre <strong>em movimento contínuo</strong>: após puxar o gatilho, continue o swing na mesma linha por mais meio metro (<em>follow-through</em>).</p>
       </div>
-      <div class="content-block">
-        <h4>Métodos de Swing no Trap</h4>
+      <div class="callout">
+        <strong>Segredo de Pedana (Efeito do Vento no Prato):</strong>
         <ul>
-          <li><strong>Swing Through (Ultrapassagem):</strong> Começa atrás do prato, alcança, ultrapassa ligeiramente na linha de voo e dispara em movimento.</li>
-          <li><strong>Pull Away (Afastamento):</strong> Iguala a velocidade do prato, abre a pequena margem necessária à frente/acima e dispara.</li>
+          <li><strong>Vento contra (soprando da frente para você):</strong> O prato sobe mais alto e mais rápido (<em>air lift</em>) e desacelera antes — atire um pouco mais alto/acima da borda superior.</li>
+          <li><strong>Vento a favor (das suas costas para a frente):</strong> O vento empurra o prato para baixo (trajetória rasa e rápida) — baixe ligeiramente o Hold Point e seja mais rápido no gatilho!</li>
         </ul>
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 08 — Treino a Seco (Dry Fire) na Parede</h4>
+        <h4>Exercício Prático 08 — Dry Fire em Linha Diagonal</h4>
         <ol>
-          <li>Com a arma <strong>rigorosamente vazia</strong> e usando <em>snap caps</em> (cartuchos de manejo), trace uma linha diagonal imaginária na parede.</li>
-          <li>Acompanhe a linha com movimento suave de quadril, acione o gatilho sem hesitar e continue o movimento por mais 30 cm após o "clique".</li>
+          <li>Com a arma vazia e <em>snap caps</em>, acompanhe uma moldura diagonal na parede com movimento contínuo de quadril.</li>
+          <li>Acione o gatilho sem hesitar no meio do trajeto e mantenha o cano deslizando após o clique.</li>
         </ol>
       </div>
     `,
@@ -521,24 +565,34 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
-        q: 'Qual é a causa mais comum de errar um prato "por trás" no Trap Americano?',
+        q: 'Qual é o efeito do vento soprando de frente (contra o atirador) sobre o voo do prato?',
         options: [
-          'Choke muito aberto',
-          'Parar o movimento do cano (frear o swing) no instante em que puxa o gatilho',
-          'Usar óculos de lente âmbar'
+          'Faz o prato mergulhar para o chão',
+          'Gera sustentação (lift), fazendo o prato subir mais alto e mais rápido',
+          'Não altera o voo'
         ],
         correct: 1,
-        explanation: 'Parar a arma no momento do disparo faz a nuvem de chumbo passar atrás da trajetória do prato.'
+        explanation: 'O vento contra empurra por baixo da concavidade do prato, elevando sua trajetória.'
       },
       {
-        q: 'O que significa Follow-Through?',
+        q: 'Qual é o efeito do vento soprando pelas costas do atirador (a favor)?',
         options: [
-          'Abaixar a arma imediatamente após o tiro',
-          'Manter o movimento fluido do cano acompanhando a linha do prato mesmo após o disparo',
-          'Atirar o mais rápido possível sem mirar'
+          'Emburra o prato para baixo, deixando a trajetória mais rasa e veloz',
+          'Faz o prato parar no ar',
+          'Faz o prato voltar'
+        ],
+        correct: 0,
+        explanation: 'Vento nas costas achata a trajetória, exigindo Hold Point ligeiramente menor e reação ágil.'
+      },
+      {
+        q: 'O que define um bom Follow-Through?',
+        options: [
+          'Frear a arma no instante do tiro',
+          'Continuar movendo a arma na linha do prato após o disparo',
+          'Soltar a bochecha antes do tiro'
         ],
         correct: 1,
-        explanation: 'Continuar o movimento após o tiro garante que a arma não pare antes da saída do chumbo.'
+        explanation: 'Manter o movimento garante que o chumbo intercepte o prato à frente.'
       }
     ]
   },
@@ -546,31 +600,26 @@ window.TRAP_MODULES = [
     id: 9,
     level: 'avancado',
     levelLabel: 'Avançado',
-    title: 'Trap 50, 100 e 200: Rotina Pré-Tiro e Gestão Mental',
+    title: 'Trap 100 e 200: Rotina Pré-Tiro, Fadiga e Psicologia de Prova',
     duration: '25 min',
-    xp: 200,
+    xp: 220,
     badge: 'Mente Inabalável',
-    summary: 'Construa consistência para provas longas de 100 e 200 pratos: rotina pré-tiro, respiração, recuperação após um "zero" e hidratação.',
+    summary: 'Como sustentar 95%+ de aproveitamento em provas longas de 100 e 200 pratos: rotina de 8 segundos, hidratação e reset pós-erro.',
     theory: `
       <div class="content-block">
-        <h4>O Desafio do Trap 100 e Trap 200</h4>
-        <p>Em provas longas, a técnica física raramente falha primeiro — quem cansa é o cérebro. Em um Trap 200, manter a mesma qualidade de atenção do prato #1 ao #200 exige uma <strong>rotina pré-tiro repetível</strong>.</p>
+        <h4>Consistência do Prato #1 ao #200</h4>
+        <p>Em provas de 100 e 200 pratos, um erro técnico isolado raramente derruba o atirador — o que derruba é a <strong>sequência de 2 ou 3 erros seguidos</strong> por frustração ou perda de rotina.</p>
       </div>
-      <div class="content-block">
-        <h4>Os 3 Pilares da Rotina Pré-Tiro</h4>
-        <ol>
-          <li><strong>Reset entre pratos:</strong> Errou um prato? Analise por 2 segundos (ex.: "parei o cano") e deixe o erro para trás antes de fechar a arma para o próximo.</li>
-          <li><strong>Respiração e Fechamento:</strong> Respire fundo antes de fechar a arma; encaixe a bochecha na coronha com a mesma pressão em todos os tiros.</li>
-          <li><strong>Hidratação e Energia:</strong> Em provas de 100 e 200 pratos, beba água entre séries e proteja-se do sol para evitar fadiga ocular.</li>
-        </ol>
+      <div class="callout">
+        <strong>Segredo de Pedana (O Ciclo de 8 Segundos &amp; Miragem de Cano):</strong> Crie um ritual idêntico antes de cada tiro: (1) respire fundo enquanto o colega anterior atira; (2) feche a arma suavemente sem bater a báscula; (3) encaixe ombro e bochecha; (4) posicione Hold Point e Look Point; (5) chame em até 2 segundos. Em dias quentes de Trap 200, o calor dos canos gera "miragem" — descanse a arma aberta na sombra entre séries!
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 09 — Simulação de Série sob Pressão</h4>
+        <h4>Exercício Prático 09 — Diário de Diagnóstico Pós-Série</h4>
         <ol>
-          <li>No próximo treino de 25 pratos, defina um cronômetro mental de no máximo 8 segundos entre fechar a arma e chamar o prato.</li>
-          <li>Anote em um caderno a causa de cada prato perdido (ex.: "precipitei", "olhei pro cano", "postura fechada") para identificar padrões.</li>
+          <li>Após cada série de 25 pratos, anote os pratos perdidos pelo motivo técnico (e não apenas pelo placar).</li>
+          <li>Use a Tabela de Diagnóstico do portal para corrigir o padrão dominante antes da próxima série.</li>
         </ol>
       </div>
     `,
@@ -584,24 +633,34 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
-        q: 'Qual é a melhor atitude imediatamente após errar um prato no meio de uma prova de Trap 100?',
+        q: 'Por que não devemos esperar muito tempo (mais de 5 segundos) com a arma encaixada antes de chamar o prato?',
         options: [
-          'Ficar remoendo o erro durante os próximos 5 pratos',
-          'Identificar brevemente a causa, resetar a mente e executar a rotina pré-tiro normal no próximo prato',
-          'Mudar o choke no meio da série'
-        ],
-        correct: 1,
-        explanation: 'O prato perdido já passou; proteger os próximos alvos depende do reset mental rápido.'
-      },
-      {
-        q: 'Em provas de Trap 200 (8 séries), o que mais costuma derrubar o rendimento nas últimas séries?',
-        options: [
-          'Desidratação, fadiga ocular e quebra da rotina pré-tiro',
-          'A espingarda perde alcance',
-          'Os pratos ficam mais pesados'
+          'Porque os olhos ressecam, perdem o foco nítido e os braços ficam tensos',
+          'Porque o cartucho esfria',
+          'Porque a máquina desliga'
         ],
         correct: 0,
-        explanation: 'A gestão de energia, hidratação e disciplina mental sustenta a regularidade até o prato 200.'
+        explanation: 'A rigidez muscular e a fadiga ocular crescem rapidamente após 3 segundos de espera.'
+      },
+      {
+        q: 'Como lidar imediatamente com um "zero" (prato perdido) no meio de uma série de 25?',
+        options: [
+          'Fazer um reset mental curto e executar exatamente a mesma rotina pré-tiro no próximo prato',
+          'Mudar a postura drasticamente',
+          'Apressar o próximo tiro por raiva'
+        ],
+        correct: 0,
+        explanation: 'Manter a rotina protege os próximos alvos e impede erros em cascata.'
+      },
+      {
+        q: 'Em provas de Trap 200 sob sol forte, o que ajuda a preservar a visão e o equipamento?',
+        options: [
+          'Hidratação constante entre séries e descanso da arma aberta na sombra',
+          'Tomar café expresso antes de cada prato',
+          'Manter os canos fechados no sol'
+        ],
+        correct: 0,
+        explanation: 'Hidratação evita fadiga visual e manter a arma na sombra reduz a miragem térmica sobre a fita.'
       }
     ]
   },
@@ -611,29 +670,32 @@ window.TRAP_MODULES = [
     levelLabel: 'Avançado',
     title: 'Trap Double (Duplo): Sequência, Transição Ocular e Estratégia',
     duration: '30 min',
-    xp: 250,
+    xp: 260,
     badge: 'Mestre do Double',
-    summary: 'Domine a modalidade mais dinâmica do Trap Americano: dois pratos simultâneos, escolha do primeiro alvo, transição de olhos e ritmo.',
+    summary: 'Domine os 50 pares simultâneos: escolha do primeiro alvo por posto, regra "Bang-Look-Bang" e seleção de chokes M/F.',
     theory: `
       <div class="content-block">
-        <h4>A Regra de Ouro do Trap Double</h4>
-        <p>No Trap Double, os dois pratos saem juntos em ângulos pré-regulados (esquerda e direita). O segredo absoluto é: <strong>seus olhos devem saltar para o segundo prato antes da arma</strong> ("Bang, Look, Bang!"). Nunca tente "empurrar" o cano às cegas para o outro lado.</p>
+        <h4>A Regra "Bang, Look, Bang!"</h4>
+        <p>No Trap Double, os dois pratos saem ao mesmo tempo em ângulos divergentes. Você <strong>nunca</strong> tenta ver os dois juntos: quebre o 1º prato de forma limpa e imediatamente <strong>salte seus olhos</strong> para o 2º prato antes de mover o cano ("Bang, Look, Bang!"). O cano segue os olhos automaticamente.</p>
       </div>
       <div class="content-block">
         <h4>Qual Prato Atirar Primeiro em Cada Posto?</h4>
         <ul>
-          <li><strong>Postos 1 e 2:</strong> Atire primeiro no prato da <strong>esquerda</strong> (que abre mais rápido para fora do campo) e depois gire suavemente para a direita no segundo prato (que está mais próximo da linha central).</li>
-          <li><strong>Posto 3 (Centro):</strong> Escolha consistente (geralmente esquerda primeiro, depois direita, ou vice-versa conforme sua preferência natural de giro).</li>
-          <li><strong>Postos 4 e 5:</strong> Atire primeiro no prato da <strong>direita</strong> (mais agudo/rápido para fora) e depois recolha para o da <strong>esquerda</strong>.</li>
+          <li><strong>Postos 1 e 2:</strong> Quebre o prato da <strong>esquerda</strong> primeiro (abre rápido para fora) e recolha para o da <strong>direita</strong>.</li>
+          <li><strong>Posto 3 (Centro):</strong> Escolha fixa (normalmente esquerda → direita para destros, pois o giro para a direita é natural).</li>
+          <li><strong>Postos 4 e 5:</strong> Quebre o prato da <strong>direita</strong> primeiro e recolha para o da <strong>esquerda</strong>.</li>
         </ul>
+      </div>
+      <div class="callout">
+        <strong>Segredo de Pedana (Base para o Segundo Prato):</strong> Alinhe seus pés para a direção aproximada do <strong>segundo prato</strong>. Assim, você faz uma leve torção para quebrar o 1º e seu corpo "desenrola" naturalmente sem esforço rumo ao 2º! Use <strong>Modified (baixo)</strong> + <strong>Full (cima)</strong> e chumbo <strong>7½</strong> para garantir energia no 2º tiro mais distante.
       </div>
     `,
     practice: `
       <div class="content-block">
-        <h4>Exercício Prático 10 — Transição Ocular "Bang-Look-Bang"</h4>
+        <h4>Exercício Prático 10 — Treino de Transição Sem Apressar o 1º Tiro</h4>
         <ol>
-          <li>Posicione os pés levemente voltados para a direção do <strong>segundo prato</strong> (assim você quebra o primeiro com leve torção e o corpo desenrola naturalmente rumo ao segundo!).</li>
-          <li>Chame o par com calma, quebre o 1º prato de forma decisiva (sem apressar) e mova os olhos imediatamente para o 2º prato antes de puxar a arma.</li>
+          <li>O erro nº 1 no Double é apressar o 1º tiro pensando no 2º — e acabar errando os dois!</li>
+          <li>Garanta o 1º prato com calma e só então dispare os olhos para o 2º.</li>
         </ol>
       </div>
     `,
@@ -647,34 +709,40 @@ window.TRAP_MODULES = [
     ],
     quiz: [
       {
-        q: 'No Trap Double, qual deve ser a sequência de movimento entre o primeiro e o segundo prato?',
+        q: 'Qual é o erro mais comum de quem está começando no Trap Double?',
         options: [
-          'Mover o cano primeiro e depois procurar o segundo prato',
-          'Quebrar o 1º prato, saltar os olhos imediatamente para o 2º prato e deixar o cano seguir os olhos',
-          'Atirar os dois tiros no mesmo lugar'
-        ],
-        correct: 1,
-        explanation: 'A regra "Bang, Look, Bang" garante que o cérebro trave no segundo prato antes de guiar a arma.'
-      },
-      {
-        q: 'No Posto 1 do Trap Double, qual prato costuma ser abatido primeiro?',
-        options: [
-          'O prato da esquerda (ângulo mais aberto para fora)',
-          'O prato da direita',
-          'O que cair no chão primeiro'
+          'Apressar o primeiro tiro pensando no segundo e acabar perdendo o par inteiro',
+          'Usar choke Full no cano de cima',
+          'Atirar de olhos abertos'
         ],
         correct: 0,
-        explanation: 'Nos postos da esquerda (1 e 2), atira-se no prato da esquerda primeiro e depois acompanha-se o da direita.'
+        explanation: 'Se você não quebrar o 1º com controle, seu ritmo para o 2º desmorona.'
       },
       {
-        q: 'Para onde é recomendável alinhar a postura dos pés no Trap Double?',
+        q: 'No Posto 5 do Trap Double, qual prato deve ser alvejado primeiro?',
+        options: ['O prato da direita', 'O prato da esquerda', 'O que estiver mais baixo'],
+        correct: 0,
+        explanation: 'Nos postos 4 e 5, atira-se no prato da direita primeiro e depois recolhe-se para o da esquerda.'
+      },
+      {
+        q: 'Para onde devem apontar seus pés no Trap Double?',
         options: [
+          'Alinhados em direção ao segundo prato, para o corpo desenrolar na transição',
           'De costas para a trap house',
-          'Ligeiramente aberta em direção ao segundo prato, para o corpo desenrolar naturalmente na transição',
-          'Exatamente para o lado oposto ao segundo prato'
+          'Totalmente para o lado oposto ao segundo prato'
         ],
-        correct: 1,
-        explanation: 'Alinhar a base para o segundo prato faz o corpo liberar tensão na transição do 1º para o 2º disparo.'
+        correct: 0,
+        explanation: 'Alinhar a base para o 2º prato libera a tensão do quadril durante a transição.'
+      },
+      {
+        q: 'Qual combinação de chumbo e chokes é clássica no Trap Double?',
+        options: [
+          'Chumbo 7½ com Modified (1º tiro) e Full (2º tiro)',
+          'Chumbo 9 com Cylinder nos dois canos',
+          'Balote no cano de cima'
+        ],
+        correct: 0,
+        explanation: 'Modified cobre o 1º prato mais perto; Full + chumbo 7½ garantem energia no 2º prato mais distante.'
       }
     ]
   }
