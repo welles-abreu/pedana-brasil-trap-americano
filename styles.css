@@ -742,6 +742,30 @@ a:hover {
   border-left-color: var(--success);
 }
 
+.module-figure {
+  margin: 0 0 18px 0;
+  background: #faf9f6;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.module-figure img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  background: #f7f5f0;
+  margin: 0 auto;
+}
+
+.module-figure figcaption {
+  padding: 10px 14px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  background: #fff;
+}
+
 /* Video Cards */
 .video-grid {
   display: grid;
