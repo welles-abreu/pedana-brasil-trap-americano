@@ -166,7 +166,7 @@
       .map((m) => {
         const done = state.completedModules[m.id];
         return `
-          <article class="module-card ${done ? 'completed' : ''}" data-module-id="${m.id}" tabindex="0" role="button" aria-label="Abrir Módulo ${m.id}: ${m.title}">
+          <article class="module-card ${done ? 'completed' : ''}" data-module-id="${m.id}" tabindex="0" role="button" aria-label="Abrir Módulo ${m.id}: ${m.title}" data-help-title="Módulo ${String(m.id).padStart(2, '0')} (${m.levelLabel})" data-help="Clique para abrir: Teoria com ilustração explicativa, Prática na Pedana, Vídeos do YouTube e Teste Gamificado (+${m.xp} XP).">
             <div class="module-top">
               <span class="module-num">Módulo ${String(m.id).padStart(2, '0')}</span>
               <span class="level-badge level-${m.level}">${m.levelLabel}</span>
@@ -517,7 +517,7 @@
     const grid = document.getElementById('reports-grid');
     grid.innerHTML = window.TRAP_REPORTS.map(
       (r) => `
-      <article class="card report-card">
+      <article class="card report-card" data-help-title="Relatório Imprimível (${r.kicker})" data-help="Clique em Ler &amp; Imprimir para abrir o documento completo em formato A4 com links oficiais do governo e entidades esportivas.">
         <span class="section-kicker">${r.kicker}</span>
         <h3>${r.title}</h3>
         <p style="font-size:0.9rem; color:var(--text-muted);">${r.summary}</p>
@@ -641,6 +641,70 @@
     });
   }
 
+  function initTooltips() {
+    const tip = document.createElement('div');
+    tip.className = 'portal-tooltip';
+    tip.setAttribute('role', 'tooltip');
+    document.body.appendChild(tip);
+
+    let activeEl = null;
+
+    function positionTip(x, y) {
+      const pad = 14;
+      const rect = tip.getBoundingClientRect();
+      let left = x + pad;
+      let top = y + pad;
+      if (left + rect.width > window.innerWidth - 10) {
+        left = Math.max(10, x - rect.width - pad);
+      }
+      if (top + rect.height > window.innerHeight - 10) {
+        top = Math.max(10, y - rect.height - pad);
+      }
+      tip.style.left = `${left}px`;
+      tip.style.top = `${top}px`;
+    }
+
+    function showTip(el, clientX, clientY) {
+      const text = el.getAttribute('data-help');
+      if (!text) return;
+      const title = el.getAttribute('data-help-title');
+      tip.innerHTML = `${title ? `<strong>${title}</strong>` : ''}${text}`;
+      tip.classList.add('visible');
+      activeEl = el;
+      if (clientX != null && clientY != null) {
+        positionTip(clientX, clientY);
+      } else {
+        const r = el.getBoundingClientRect();
+        positionTip(r.left + 12, r.bottom + 4);
+      }
+    }
+
+    function hideTip() {
+      tip.classList.remove('visible');
+      activeEl = null;
+    }
+
+    document.addEventListener('mouseover', (e) => {
+      const target = e.target.closest('[data-help]');
+      if (!target) {
+        if (activeEl) hideTip();
+        return;
+      }
+      showTip(target, e.clientX, e.clientY);
+    });
+
+    document.addEventListener('mousemove', (e) => {
+      if (activeEl) positionTip(e.clientX, e.clientY);
+    });
+
+    document.addEventListener('focusin', (e) => {
+      const target = e.target.closest('[data-help]');
+      if (target) showTip(target);
+    });
+
+    document.addEventListener('focusout', () => hideTip());
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     updateHud();
     renderModules();
@@ -649,5 +713,6 @@
     renderRefereeChallenge();
     renderReports();
     initEvents();
+    initTooltips();
   });
 })();
