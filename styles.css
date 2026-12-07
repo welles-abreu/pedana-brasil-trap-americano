@@ -161,6 +161,59 @@ a:hover {
   font-weight: 600;
 }
 
+.hud-label {
+  color: rgba(244, 247, 245, 0.72);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.hud-help-dot {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+/* Interactive Section & Element Tooltip */
+[data-help] {
+  position: relative;
+}
+
+.portal-tooltip {
+  position: fixed;
+  z-index: 999;
+  max-width: 320px;
+  background: rgba(15, 27, 22, 0.97);
+  color: #f4f7f5;
+  border: 1px solid rgba(255, 139, 82, 0.45);
+  border-radius: 10px;
+  padding: 11px 14px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.portal-tooltip.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.portal-tooltip strong {
+  display: block;
+  color: #ffd166;
+  font-size: 0.86rem;
+  margin-bottom: 4px;
+}
+
 /* Buttons */
 .btn {
   display: inline-flex;
