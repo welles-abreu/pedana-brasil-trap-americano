@@ -206,7 +206,7 @@
         </p>
 
         <div class="learning-flow-wrap" aria-label="Ilustração sequencial do processo de capacitação e pontuação">
-          <svg class="learning-flow-svg" viewBox="0 0 1120 118" role="img" aria-label="Fluxo sequencial em 5 etapas: Estudar Módulos, Quiz XP, Bônus e Árbitro, Subir Patente e Certificado Final">
+          <svg class="learning-flow-svg flow-desktop" viewBox="0 0 1120 118" role="img" aria-label="Fluxo sequencial em 5 etapas: Estudar Módulos, Quiz XP, Bônus e Árbitro, Subir Patente e Certificado Final">
             <defs>
               <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" stop-color="#182a22" />
@@ -267,6 +267,56 @@
               <text x="1006" y="48" text-anchor="middle" font-size="16" fill="#ffffff">🎓</text>
               <text x="1006" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#134d30">5. Certificado</text>
               <text x="1006" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1f7a4c">10/10 Módulos (PDF)</text>
+            </g>
+          </svg>
+
+          <!-- Compact Mobile Vertical-Stepped SVG (zero horizontal scroll) -->
+          <svg class="learning-flow-svg flow-mobile" viewBox="0 0 360 250" role="img" aria-label="Fluxo sequencial mobile em 5 etapas">
+            <defs>
+              <marker id="flowArrowM" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#e85d22" />
+              </marker>
+            </defs>
+            <!-- Row 1 arrows: 1 -> 2 -->
+            <line x1="164" y1="44" x2="188" y2="44" stroke="#e85d22" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#flowArrowM)" />
+            <!-- Down arrow: 2 -> 3 -->
+            <line x1="276" y1="84" x2="276" y2="104" stroke="#e85d22" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#flowArrowM)" />
+            <!-- Row 2 arrow: 3 -> 4 (right to left) -->
+            <line x1="194" y1="146" x2="170" y2="146" stroke="#d99b26" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#flowArrowM)" />
+            <!-- Down arrow: 4 -> 5 -->
+            <line x1="86" y1="186" x2="86" y2="202" stroke="#1f7a4c" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#flowArrowM)" />
+
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 1: Estude os 10 Módulos" data-help="Abra qualquer módulo e navegue pelas abas: 1. Teoria (com ilustração), 2. Prática na Pedana e 3. Vídeos no YouTube.">
+              <rect x="8" y="8" width="154" height="72" rx="10" fill="#f7f5f0" stroke="#182a22" stroke-width="1.5" />
+              <text x="85" y="34" text-anchor="middle" font-size="15">📖</text>
+              <text x="85" y="53" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f1b16">1. Estudar</text>
+              <text x="85" y="69" text-anchor="middle" font-size="9.5" fill="#516058">Teoria + Prática + Vídeo</text>
+            </g>
+
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 2: Teste Gamificado (+XP)" data-help="Responda ao quiz na aba 4. Acertando 60%+ você conclui o módulo, soma de +120 a +260 XP e ganha a insígnia.">
+              <rect x="196" y="8" width="156" height="72" rx="10" fill="#f7f5f0" stroke="#e85d22" stroke-width="1.5" />
+              <text x="274" y="34" text-anchor="middle" font-size="15">🎯</text>
+              <text x="274" y="53" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f1b16">2. Quiz Prático</text>
+              <text x="274" y="69" text-anchor="middle" font-size="9.5" fill="#516058">+120 a +260 XP</text>
+            </g>
+
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 3: Bônus &amp; Árbitro" data-help="Gabaritou 100%? Ganhe +25% de XP bônus! O Desafio do Árbitro rende mais +150 XP extras.">
+              <rect x="196" y="110" width="156" height="72" rx="10" fill="#f7f5f0" stroke="#e85d22" stroke-width="1.5" />
+              <text x="274" y="136" text-anchor="middle" font-size="15">⚡</text>
+              <text x="274" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f1b16">3. Bônus Extra</text>
+              <text x="274" y="171" text-anchor="middle" font-size="9.5" fill="#516058">+25% Gabarito • +150 XP</text>
+            </g>
+
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 4: Evolução de Patentes" data-help="Iniciante (0) → Praticante (220) → Competidor (600) → Campeão Estadual (1.000) → Mestre do Trap Americano (1.500+ XP).">
+              <rect x="8" y="110" width="154" height="72" rx="10" fill="#f7f5f0" stroke="#d99b26" stroke-width="1.5" />
+              <text x="85" y="136" text-anchor="middle" font-size="15">🏅</text>
+              <text x="85" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f1b16">4. Patentes</text>
+              <text x="85" y="171" text-anchor="middle" font-size="9.5" fill="#516058">Iniciante → Mestre</text>
+            </g>
+
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 5: Certificado Final" data-help="Concluindo os 10 módulos (100%), o botão 'Emitir Certificado Imprimível' aparece abaixo (100% local, LGPD).">
+              <rect x="8" y="206" width="344" height="38" rx="10" fill="#e9f3ed" stroke="#1f7a4c" stroke-width="1.8" />
+              <text x="180" y="230" text-anchor="middle" font-size="12" font-weight="800" fill="#134d30">🎓 5. Certificado Final Imprimível (10/10 Módulos)</text>
             </g>
           </svg>
         </div>
