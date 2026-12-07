@@ -31,6 +31,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 72px;
 }
 
 body {
@@ -75,9 +76,8 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 12px 0;
-  flex-wrap: wrap;
+  gap: 14px;
+  padding: 10px 0;
 }
 
 .brand {
@@ -86,31 +86,32 @@ a:hover {
   gap: 10px;
   color: #fff;
   font-weight: 800;
-  font-size: 1.1rem;
+  font-size: 1.08rem;
   letter-spacing: -0.02em;
+  flex-shrink: 0;
 }
 
 .brand-mark {
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   background: radial-gradient(circle at 35% 35%, #ff8b52, var(--accent));
   display: grid;
   place-items: center;
-  font-size: 1rem;
+  font-size: 0.95rem;
   box-shadow: 0 0 0 3px rgba(232, 93, 34, 0.28);
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
 .nav-links a {
   color: rgba(244, 247, 245, 0.85);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 600;
   transition: color 0.2s;
 }
@@ -120,15 +121,33 @@ a:hover {
   text-decoration: none;
 }
 
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-toggle {
+  display: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
 .hud-pill {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.14);
-  padding: 6px 14px;
+  padding: 5px 12px;
   border-radius: 999px;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
+  white-space: nowrap;
 }
 
 .hud-xp {
@@ -202,7 +221,7 @@ a:hover {
 .hero {
   background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-dark-2) 100%);
   color: var(--text-light);
-  padding: 56px 0 64px;
+  padding: 52px 0 60px;
   position: relative;
   overflow: hidden;
 }
@@ -229,15 +248,15 @@ a:hover {
 }
 
 .hero h1 {
-  font-size: clamp(2rem, 3.8vw, 3.1rem);
-  line-height: 1.12;
+  font-size: clamp(1.9rem, 3.6vw, 2.95rem);
+  line-height: 1.14;
   letter-spacing: -0.03em;
   margin-bottom: 16px;
 }
 
 .hero p {
   color: rgba(244, 247, 245, 0.84);
-  font-size: 1.06rem;
+  font-size: 1.04rem;
   margin-bottom: 24px;
   max-width: 60ch;
 }
@@ -305,7 +324,7 @@ a:hover {
 
 /* Sections */
 .section {
-  padding: 56px 0;
+  padding: 54px 0;
 }
 
 .section-alt {
@@ -331,7 +350,7 @@ a:hover {
 }
 
 .section-title {
-  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+  font-size: clamp(1.45rem, 2.5vw, 2.05rem);
   letter-spacing: -0.02em;
 }
 
@@ -371,8 +390,6 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  position: relative;
-  overflow: hidden;
 }
 
 .modality-card .tag {
@@ -393,6 +410,57 @@ a:hover {
   color: var(--text-muted);
   display: flex;
   justify-content: space-between;
+}
+
+/* Interactive Station Simulator */
+.sim-controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.sim-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-card);
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.88rem;
+}
+
+.sim-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.sim-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.sim-metric {
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.sim-metric small {
+  display: block;
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.sim-metric strong {
+  font-size: 0.96rem;
+  color: var(--bg-dark);
 }
 
 /* Filter Pills */
@@ -419,10 +487,10 @@ a:hover {
   border-color: var(--bg-dark);
 }
 
-/* Module Cards */
+/* Module Cards — Balanced 2-Column Grid (10 modules = 5 rows) */
 .modules-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
@@ -433,7 +501,7 @@ a:hover {
   padding: 20px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   transition: transform 0.18s, border-color 0.2s, box-shadow 0.2s;
   cursor: pointer;
 }
@@ -476,7 +544,7 @@ a:hover {
 .level-avancado { background: #fde8df; color: #b83c0c; }
 
 .module-card h3 {
-  font-size: 1.12rem;
+  font-size: 1.1rem;
   line-height: 1.3;
 }
 
@@ -525,6 +593,33 @@ a:hover {
   transition: width 0.35s ease;
 }
 
+/* Form Controls (Calculator) */
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text-muted);
+}
+
+.field select,
+.field input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  font-family: inherit;
+  font-size: 0.94rem;
+  background: #fff;
+}
+
 /* Modal / Module Reader */
 .modal-backdrop {
   position: fixed;
@@ -535,7 +630,7 @@ a:hover {
   display: none;
   align-items: center;
   justify-content: center;
-  padding: 20px;
+  padding: 16px;
 }
 
 .modal-backdrop.open {
@@ -557,11 +652,11 @@ a:hover {
   top: 0;
   background: var(--bg-dark);
   color: #fff;
-  padding: 18px 24px;
+  padding: 16px 22px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 14px;
   z-index: 10;
 }
 
@@ -569,34 +664,37 @@ a:hover {
   background: rgba(255, 255, 255, 0.14);
   color: #fff;
   border: none;
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .modal-body {
-  padding: 26px;
+  padding: 24px;
 }
 
 .module-tabs {
   display: flex;
-  gap: 8px;
+  gap: 6px;
   border-bottom: 1.5px solid var(--border);
-  margin-bottom: 22px;
-  flex-wrap: wrap;
+  margin-bottom: 20px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .tab-btn {
-  padding: 10px 16px;
+  padding: 10px 14px;
   background: none;
   border: none;
   border-bottom: 3px solid transparent;
   font-weight: 700;
   color: var(--text-muted);
   cursor: pointer;
-  font-size: 0.93rem;
+  font-size: 0.9rem;
+  white-space: nowrap;
 }
 
 .tab-btn.active {
@@ -622,7 +720,8 @@ a:hover {
   color: var(--bg-dark);
 }
 
-.content-block ul {
+.content-block ul,
+.content-block ol {
   padding-left: 20px;
 }
 
@@ -646,7 +745,7 @@ a:hover {
 /* Video Cards */
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 16px;
 }
 
@@ -732,7 +831,7 @@ a:hover {
   background: var(--bg-muted);
 }
 
-/* Visual Gallery */
+/* Visual Gallery — Balanced Image Aspect Ratios */
 .visual-card {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -744,9 +843,13 @@ a:hover {
 .visual-card img {
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
+  width: 100%;
+  max-height: 390px;
+  object-fit: cover;
+  object-position: center top;
 }
 
-/* Reports */
+/* Reports & Responsive Tables */
 .report-card {
   display: flex;
   flex-direction: column;
@@ -762,7 +865,7 @@ a:hover {
 
 .report-printable {
   background: #fff;
-  padding: 12px;
+  padding: 6px;
 }
 
 .report-doc-header {
@@ -776,8 +879,15 @@ a:hover {
   display: block;
 }
 
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
 .report-table {
   width: 100%;
+  min-width: 500px;
   border-collapse: collapse;
   margin: 14px 0;
   font-size: 0.9rem;
@@ -794,6 +904,15 @@ a:hover {
   background: var(--bg-muted);
 }
 
+/* Certificate Card */
+.certificate-box {
+  border: 3px double var(--bg-dark);
+  background: linear-gradient(135deg, #fffdf9, #f7f3ea);
+  padding: 28px;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
 /* Footer */
 .footer {
   background: var(--bg-dark);
@@ -808,28 +927,61 @@ a:hover {
 
 /* Responsive */
 @media (max-width: 900px) {
+  .topbar-inner {
+    flex-wrap: wrap;
+  }
+  .nav-toggle {
+    display: inline-flex;
+  }
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 0 4px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    gap: 10px;
+  }
+  .nav-links.open {
+    display: flex;
+  }
   .hero-grid,
   .grid-2,
   .grid-3,
   .grid-4,
-  .visual-card {
+  .modules-grid,
+  .visual-card,
+  .calc-grid,
+  .sim-info-grid {
     grid-template-columns: 1fr;
   }
   .hero-stats {
     grid-template-columns: repeat(2, 1fr);
   }
+  .modal-backdrop {
+    padding: 8px;
+  }
+  .modal-header {
+    padding: 12px 14px;
+  }
+  .modal-header h2 {
+    font-size: 1rem !important;
+  }
+  .modal-body {
+    padding: 16px;
+  }
 }
 
-/* Print Styles for Explanatory Reports */
+/* Print Styles for Explanatory Reports & Certificate */
 @media print {
   body * {
     visibility: hidden;
   }
-  #report-modal,
-  #report-modal * {
+  #report-modal.open,
+  #report-modal.open * {
     visibility: visible;
   }
-  #report-modal {
+  #report-modal.open {
     position: absolute;
     inset: 0;
     background: #fff;
