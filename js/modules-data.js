@@ -9,6 +9,10 @@ window.TRAP_MODULES = [
     badge: 'Guardião da Pedana',
     summary: 'História, medidas oficiais da pedana (16 jardas, 108 mm, 68–72 km/h), as 4 regras de ouro de segurança e etiqueta obrigatória.',
     theory: `
+      <figure class="module-figure">
+        <img src="images/mod-01-seguranca.jpg" alt="Ilustração de segurança com espingarda aberta fora da pedana e geometria da trap house" />
+        <figcaption><strong>Figura 1:</strong> Trap house à frente, arco das 16 jardas e deslocamento seguro com a espingarda sempre aberta (quebrada) fora do posto.</figcaption>
+      </figure>
       <div class="content-block">
         <h4>O que é o Trap Americano e seus Números Reais</h4>
         <p>Regido internacionalmente pela <strong>ATA</strong> (<em>Amateur Trapshooting Association</em>) e no Brasil pela <strong>CBTE</strong> e <strong>LNTP</strong>, o Trap Americano coloca 5 atiradores em arco a <strong>16 jardas (~14,63 m)</strong> atrás da casamata (<em>trap house</em>). O prato oficial mede <strong>108 mm de diâmetro</strong>, pesa cerca de <strong>105 g</strong> e sai da máquina a aproximadamente <strong>68 a 72 km/h (42–45 mph)</strong>, atingindo cerca de 2,5 a 3,6 metros de altura a 10 jardas da casamata e caindo entre 44 e 48 metros se não for atingido.</p>
@@ -91,6 +95,10 @@ window.TRAP_MODULES = [
     badge: 'Estrategista das Séries',
     summary: 'Diferenças entre Trap 50, 100, 200, sistema de Handicap (17–27 jardas), Trap Double, classes técnicas e critérios de desempate.',
     theory: `
+      <figure class="module-figure">
+        <img src="images/mod-02-modalidades.jpg" alt="Comparação visual entre linhas de 16 jardas, Handicap e lançamento duplo no Trap Double" />
+        <figcaption><strong>Figura 2:</strong> Linhas de tiro (16 jardas padrão e recuos de Handicap 17–27 jardas) e trajetória divergente do Trap Double.</figcaption>
+      </figure>
       <div class="content-block">
         <h4>Estrutura das Modalidades</h4>
         <ul>
@@ -171,6 +179,10 @@ window.TRAP_MODULES = [
     badge: 'Artilheiro Técnico',
     summary: 'Espingarda sobreposta, semiauto e mono-cano; teste real na placa de padronagem (Patterning Board) e ajuste de coronha (Gun Fit).',
     theory: `
+      <figure class="module-figure">
+        <img src="images/mod-03-poi.jpg" alt="Placa de padronagem de 30 polegadas mostrando Ponto de Impacto 70/30 acima do ponto visado" />
+        <figcaption><strong>Figura 3:</strong> Placa de padronagem (30" a 35–40 jardas) com POI 70/30 — 70% da nuvem acima do ponto visado para interceptar o prato ascendente.</figcaption>
+      </figure>
       <div class="content-block">
         <h4>Tipos de Espingarda e Canos</h4>
         <ul>
@@ -255,6 +267,10 @@ window.TRAP_MODULES = [
     badge: 'Especialista em Gear',
     summary: 'Escolha científica de lentes para cada luminosidade, constrição real dos chokes e quando usar chumbo nº 8 vs nº 7½.',
     theory: `
+      <figure class="module-figure">
+        <img src="images/mod-04-chokes.jpg" alt="Comparação de dispersão de chokes (Modified, IM, Full) e lentes filtrantes de tiro" />
+        <figcaption><strong>Figura 4:</strong> Dispersão comparativa dos chokes (Modified, Improved Modified e Full) e seleção de lentes (âmbar, roxa/vermelha e amarela).</figcaption>
+      </figure>
       <div class="content-block">
         <h4>Óculos de Tiro: A Cor Certa para Cada Céu</h4>
         <ul>
@@ -337,6 +353,10 @@ window.TRAP_MODULES = [
     badge: 'Olho de Águia',
     summary: 'Domine a hierarquia visual: teste de dominância, como lidar com dominância cruzada e a diferença entre visão dura no prato e periférica no cano.',
     theory: `
+      <figure class="module-figure">
+        <img src="images/mod-05-dominancia.jpg" alt="Ilustração do teste de dominância ocular e linha visual direta até o prato" />
+        <figcaption><strong>Figura 5:</strong> Teste do triângulo e alinhamento do olho dominante com visão dura no prato e visão macia no cano.</figcaption>
+      </figure>
       <div class="content-block">
         <h4>Visão Dura no Alvo, Visão Macia na Arma</h4>
         <p>O olho humano só consegue focar nitidamente um plano de profundidade por vez. Se você focar na massa de mira (a 80 cm), o prato (a 25 m) fica borrado e seu cérebro desacelera o swing. Mantenha <strong>100% do foco nítido no prato</strong> (visão dura) enquanto o cano permanece na visão periférica (visão macia).</p>
@@ -411,6 +431,10 @@ window.TRAP_MODULES = [
     badge: 'Base Sólida',
     summary: 'Construa a base corporal perfeita, evite tensão nos ombros e posicione os pés corretamente nos Postos 1 a 5.',
     theory: `
+      <figure class="module-figure">
+        <img src="images/postura-visada.jpg" alt="Postura atlética correta e encaixe da coronha no bolso do ombro e bochecha" />
+        <figcaption><strong>Figura 6:</strong> Base equilibrada (60% do peso à frente), soleira no bolso do ombro e bochecha travada no comb da coronha.</figcaption>
+      </figure>
       <div class="content-block">
         <h4>Postura Neutra e Triângulo Rígido</h4>
         <p>Pés na largura dos ombros, joelhos destravados, <strong>60% do peso na perna da frente</strong>. A soleira entra firme no "bolso" do ombro (nunca no bíceps!) e a bochecha trava no <em>comb</em>. Ombro, bochecha e arma formam um bloco único que gira a partir do quadril e pernas.</p>
@@ -467,6 +491,10 @@ window.TRAP_MODULES = [
     badge: 'Mestre da Espera',
     summary: 'Calibre com precisão onde estacionar o cano e para onde olhar em cada posto para eliminar o "susto" na saída do prato.',
     theory: `
+      <figure class="module-figure">
+        <img src="images/mod-07-holdpoint.jpg" alt="Perspectiva do atirador mostrando Hold Point acima da trap house e Look Point abaixo do cano" />
+        <figcaption><strong>Figura 7:</strong> Perspectiva na pedana: cano estacionado acima da borda da trap house (Hold Point) e olhos focados logo abaixo (Look Point).</figcaption>
+      </figure>
       <div class="content-block">
         <h4>Hold Point vs Look Point</h4>
         <ul>
@@ -534,6 +562,10 @@ window.TRAP_MODULES = [
     badge: 'Quebra Limpa',
     summary: 'Elimine a parada de cano (follow-through), entenda o timing ideal de quebra (0,6s–0,8s) e compense vento contra ou a favor.',
     theory: `
+      <figure class="module-figure">
+        <img src="images/mod-08-swing.jpg" alt="Diagrama aerodinâmico do efeito do vento contra e vento a favor na trajetória do prato" />
+        <figcaption><strong>Figura 8:</strong> Efeito do vento na trajetória do prato: vento contra gera sustentação (voo mais alto); vento a favor achata e acelera o voo.</figcaption>
+      </figure>
       <div class="content-block">
         <h4>Timing e Follow-Through</h4>
         <p>O prato leva cerca de 0,6 a 0,8 segundos para alcançar o ponto ideal de quebra (entre 28 e 35 metros do atirador). O disparo ocorre <strong>em movimento contínuo</strong>: após puxar o gatilho, continue o swing na mesma linha por mais meio metro (<em>follow-through</em>).</p>
@@ -606,6 +638,10 @@ window.TRAP_MODULES = [
     badge: 'Mente Inabalável',
     summary: 'Como sustentar 95%+ de aproveitamento em provas longas de 100 e 200 pratos: rotina de 8 segundos, hidratação e reset pós-erro.',
     theory: `
+      <figure class="module-figure">
+        <img src="images/mod-09-rotina.jpg" alt="Ciclo da rotina pré-tiro em 4 etapas: respiração, fechamento/encaixe, foco e reset mental" />
+        <figcaption><strong>Figura 9:</strong> Ciclo repetível da rotina pré-tiro (respiração → encaixe → Hold/Look Point → quebra limpa e reset pós-tiro).</figcaption>
+      </figure>
       <div class="content-block">
         <h4>Consistência do Prato #1 ao #200</h4>
         <p>Em provas de 100 e 200 pratos, um erro técnico isolado raramente derruba o atirador — o que derruba é a <strong>sequência de 2 ou 3 erros seguidos</strong> por frustração ou perda de rotina.</p>
@@ -674,6 +710,10 @@ window.TRAP_MODULES = [
     badge: 'Mestre do Double',
     summary: 'Domine os 50 pares simultâneos: escolha do primeiro alvo por posto, regra "Bang-Look-Bang" e seleção de chokes M/F.',
     theory: `
+      <figure class="module-figure">
+        <img src="images/mod-10-double.jpg" alt="Diagrama de transição ocular Bang-Look-Bang entre dois pratos divergentes no Trap Double" />
+        <figcaption><strong>Figura 10:</strong> Transição no Trap Double: quebre o 1º prato e salte os olhos imediatamente para o 2º prato antes de mover o cano.</figcaption>
+      </figure>
       <div class="content-block">
         <h4>A Regra "Bang, Look, Bang!"</h4>
         <p>No Trap Double, os dois pratos saem ao mesmo tempo em ângulos divergentes. Você <strong>nunca</strong> tenta ver os dois juntos: quebre o 1º prato de forma limpa e imediatamente <strong>salte seus olhos</strong> para o 2º prato antes de mover o cano ("Bang, Look, Bang!"). O cano segue os olhos automaticamente.</p>
