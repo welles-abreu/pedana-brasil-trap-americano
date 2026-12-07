@@ -17,9 +17,11 @@
         <span>Pedana Brasil</span>
       </a>
       <div class="nav-right">
-        <div class="hud-pill" title="Seu progresso é salvo localmente neste navegador (LGPD)">
+        <div class="hud-pill" tabindex="0" data-help-title="Seu Progresso &amp; Patente (Gamificação)" data-help="XP são os pontos ganhos nos Quizzes dos 10 módulos (+25% ao gabaritar) e no Desafio do Árbitro (+150 XP). Patentes: Iniciante (0) → Praticante (220) → Competidor (600) → Campeão Estadual (1.000) → Mestre do Trap Americano (1.500+). Salvo apenas no seu navegador (LGPD).">
+          <span class="hud-label">Nível:</span>
           <span class="hud-xp" id="hud-xp">0 XP</span>
           <span class="hud-rank" id="hud-rank">Iniciante</span>
+          <span class="hud-help-dot" aria-hidden="true">?</span>
         </div>
         <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menu de navegação">☰</button>
       </div>
@@ -70,7 +72,7 @@
             </div>
           </div>
         </div>
-        <div class="hero-media">
+        <div class="hero-media" data-help-title="Campo Oficial de Trap Americano" data-help="Ilustração dos 5 postos de tiro dispostos em arco a 16 jardas (~14,6 m) atrás da trap house, com lançamento de pratos alaranjados.">
           <img src="images/hero-trap.jpg" alt="Campo de Trap Americano ao entardecer com 5 postos de tiro e prato alaranjado no céu" />
         </div>
       </div>
@@ -100,7 +102,7 @@
         </div>
 
         <div class="grid-4">
-          <article class="card modality-card">
+          <article class="card modality-card" data-help-title="Trap 50 (Singles)" data-help="Para que serve: modalidade de entrada com 2 séries de 25 pratos (1 tiro por alvo). Ideal para estrear em clubes e etapas da LNTP.">
             <span class="tag">Singles • Iniciantes</span>
             <h3>Trap 50</h3>
             <p>2 séries de 25 pratos. Porta de entrada perfeita para sua primeira competição oficial no clube ou na LNTP.</p>
@@ -109,7 +111,7 @@
               <span>1 tiro / prato</span>
             </div>
           </article>
-          <article class="card modality-card">
+          <article class="card modality-card" data-help-title="Trap 100 (Singles)" data-help="Para que serve: prova padrão nacional (4 séries de 25 pratos = 100 alvos), base dos campeonatos da CBTE e LNTP.">
             <span class="tag">Singles • Padrão</span>
             <h3>Trap 100</h3>
             <p>4 séries de 25 pratos. O formato clássico das etapas nacionais da CBTE e da Liga Nacional (LNTP).</p>
@@ -118,7 +120,7 @@
               <span>1 tiro / prato</span>
             </div>
           </article>
-          <article class="card modality-card">
+          <article class="card modality-card" data-help-title="Trap 200 (Singles)" data-help="Para que serve: prova de resistência e regularidade com 8 séries de 25 pratos (200 alvos), disputada em grandes eventos.">
             <span class="tag">Singles • Resistência</span>
             <h3>Trap 200</h3>
             <p>8 séries de 25 pratos. Prova de alto nível que exige consistência física, hidratação e disciplina mental.</p>
@@ -127,7 +129,7 @@
               <span>1 tiro / prato</span>
             </div>
           </article>
-          <article class="card modality-card">
+          <article class="card modality-card" data-help-title="Trap Double (Duplo)" data-help="Para que serve: modalidade avançada com 2 séries de 50 pratos (50 pares simultâneos), exigindo dois disparos rápidos e transição ocular.">
             <span class="tag">Duplo • Avançado</span>
             <h3>Trap Double</h3>
             <p>2 séries de 50 pratos (50 pares). Dois pratos lançados simultaneamente exigindo transição ocular rápida.</p>
@@ -175,7 +177,7 @@
             </div>
           </div>
 
-          <div style="background: #f7f5f0; border: 1px solid var(--border); border-radius: 10px; padding: 14px;">
+          <div style="background: #f7f5f0; border: 1px solid var(--border); border-radius: 10px; padding: 14px;" data-help-title="Diagrama Interativo da Pedana" data-help="Mostra a posição do atirador (1 a 5), a linha tracejada até o Hold Point (ponto de espera do cano) e o leque de 45° de voo dos pratos.">
             <svg id="sim-svg" viewBox="0 0 460 280" width="100%" role="img" aria-label="Simulador interativo dos 5 postos de Trap Americano"></svg>
           </div>
         </div>
@@ -199,7 +201,7 @@
           </div>
         </div>
 
-        <div class="progress-wrap">
+        <div class="progress-wrap" data-help-title="Painel de Conquistas e Certificado" data-help="Acompanhe quantos módulos já concluiu, suas insígnias desbloqueadas e libere o Certificado Imprimível ao completar os 10 módulos.">
           <div style="min-width: 220px;">
             <strong id="progress-text">0 de 10 módulos concluídos (0%)</strong>
             <div id="badges-list" style="margin-top: 6px; display:flex; gap:6px; flex-wrap:wrap;"></div>
@@ -225,7 +227,7 @@
           <p class="section-desc">Identifique a causa raiz dos erros mais comuns na pedana e teste sua tomada de decisão em situações reais de prova.</p>
         </div>
 
-        <div class="card" style="margin-bottom: 24px;">
+        <div class="card" style="margin-bottom: 24px;" data-help-title="Matriz de Diagnóstico Técnico" data-help="Para que serve: identifica rapidamente por que você errou um prato na pedana (ex.: parar o cano ou levantar o rosto) e mostra a correção imediata.">
           <h3 style="margin-bottom: 10px;">Matriz de Diagnóstico Técnico</h3>
           <div class="table-scroll">
             <table class="report-table">
@@ -262,7 +264,7 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card" data-help-title="Desafio Relâmpago do Árbitro" data-help="Para que serve: gamificação prática com 3 situações reais de regra e segurança na pedana. Acertando 3/3 você ganha +150 XP e uma insígnia.">
           <h3 style="margin-bottom: 6px;">⚖️ Desafio Relâmpago: Você é o Árbitro &amp; Atirador (+150 XP)</h3>
           <p style="color: var(--text-muted); margin-bottom: 14px;">Resolva os 3 cenários reais de segurança e regra para conquistar a insígnia <strong>Árbitro da Pedana</strong>.</p>
           <div id="referee-challenge-box"></div>
@@ -283,7 +285,7 @@
           </p>
         </div>
 
-        <div class="card visual-card">
+        <div class="card visual-card" data-help-title="Anatomia da Espingarda Sobreposta" data-help="Ilustração técnica dos componentes da espingarda calibre 12 de Trap: canos de 30–32&quot;, fita ventilada (rib), báscula e coronha regulável.">
           <img src="images/espingarda-sobreposta.jpg" alt="Espingarda calibre 12 sobreposta (Over/Under) para Trap Americano" />
           <div>
             <span class="section-kicker">A Espingarda</span>
@@ -294,7 +296,7 @@
           </div>
         </div>
 
-        <div class="card visual-card">
+        <div class="card visual-card" data-help-title="Kit de Segurança, Chokes e Cartuchos" data-help="Mostra os EPIs obrigatórios (óculos filtrantes e abafador), colete, chokes intercambiáveis (M/IM/F) e cartuchos 24g de competição.">
           <div>
             <span class="section-kicker">Equipamentos &amp; Munição</span>
             <h3>Kit de Pedana, Chokes e Cartuchos 24g</h3>
@@ -305,7 +307,7 @@
           <img src="images/equipamentos-trap.jpg" alt="Kit de equipamentos de Trap: óculos âmbar, abafador, colete, cartuchos calibre 12 e chokes" />
         </div>
 
-        <div class="card visual-card" style="margin-bottom: 0;">
+        <div class="card visual-card" style="margin-bottom: 0;" data-help-title="Postura Atlética e Encaixe (Gun Mount)" data-help="Demonstra a base corporal correta: pés na largura dos ombros, 60% do peso à frente, soleira no bolso do ombro e bochecha firme na coronha.">
           <img src="images/postura-visada.jpg" alt="Atirador em postura atlética correta com encaixe firme na bochecha e ombro" />
           <div>
             <span class="section-kicker">Fundamento Corporal</span>
@@ -329,7 +331,7 @@
           <p class="section-desc">Simule seu consumo anual de cartuchos 24g e confira os limites do Decreto nº 11.615/2023 para seu nível de atirador.</p>
         </div>
 
-        <div class="card">
+        <div class="card" data-help-title="Calculadora CAC &amp; Habitualidade" data-help="Para que serve: simula seu consumo anual de cartuchos 24g e compara com os limites legais e metas de habitualidade do Decreto nº 11.615/2023.">
           <div class="calc-grid">
             <div class="field">
               <label for="calc-modality">Modalidade / Sessão</label>
