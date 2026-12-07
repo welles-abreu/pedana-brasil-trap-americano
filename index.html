@@ -16,19 +16,24 @@
         <span class="brand-mark">🎯</span>
         <span>Pedana Brasil</span>
       </a>
-      <nav class="nav-links" aria-label="Navegação principal">
+      <div class="nav-right">
+        <div class="hud-pill" title="Seu progresso é salvo localmente neste navegador (LGPD)">
+          <span class="hud-xp" id="hud-xp">0 XP</span>
+          <span class="hud-rank" id="hud-rank">Iniciante</span>
+        </div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menu de navegação">☰</button>
+      </div>
+      <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
         <a href="#modalidades">Modalidades</a>
+        <a href="#simulador">Simulador</a>
         <a href="#modulos">10 Módulos</a>
-        <a href="#equipamentos">Arma &amp; Gear</a>
-        <a href="#relatorios">Relatórios &amp; Leis</a>
+        <a href="#diagnostico">Diagnóstico</a>
+        <a href="#calculadora">Calculadora CAC</a>
+        <a href="#relatorios">Relatórios</a>
         <a href="infografico.html">Infográfico</a>
         <a href="fontes.html">Fontes</a>
         <a href="tutorial.html">Tutorial</a>
       </nav>
-      <div class="hud-pill" title="Seu progresso é salvo localmente neste navegador (LGPD)">
-        <span class="hud-xp" id="hud-xp">0 XP</span>
-        <span class="hud-rank" id="hud-rank">Iniciante</span>
-      </div>
     </div>
   </header>
 
@@ -40,7 +45,7 @@
           <span class="hero-badge">🇧🇷 Tiro ao Prato • Padrão ATA / CBTE / LNTP</span>
           <h1>Trap Americano do Zero ao Avançado: Simples (50, 100 e 200) e Double</h1>
           <p>
-            Aprenda do zero ao avançado com 10 módulos teóricos e práticos, vídeos selecionados do YouTube, desafios gamificados, guia visual de armas e equipamentos e relatórios imprimíveis sobre CAC, Sinarm-CAC (Polícia Federal) e legislação brasileira atualizada.
+            Guia completo com 10 módulos teóricos e práticos, simulador interativo dos 5 postos, diagnóstico de erros, calculadora de habitualidade CAC, vídeos do YouTube, desafios gamificados e relatórios imprimíveis sob a legislação brasileira vigente.
           </p>
           <div class="hero-actions">
             <a href="#modulos" class="btn btn-primary" id="start-mod-1">Começar Módulo 01</a>
@@ -56,8 +61,8 @@
               <span>Modalidades (50/100/200/Double)</span>
             </div>
             <div class="stat-box">
-              <strong>10</strong>
-              <span>Quizzes Gamificados</span>
+              <strong>37+</strong>
+              <span>Desafios Gamificados</span>
             </div>
             <div class="stat-box">
               <strong>4</strong>
@@ -81,7 +86,7 @@
       </div>
     </div>
 
-    <!-- Modalities & Field Diagram -->
+    <!-- Modalities -->
     <section class="section" id="modalidades">
       <div class="container">
         <div class="section-header">
@@ -90,11 +95,11 @@
             <h2 class="section-title">Modalidades do Trap Americano: Simples e Double</h2>
           </div>
           <p class="section-desc">
-            Disputado em 5 postos em arco a 16 jardas (~14,6 m) atrás da <em>trap house</em>, com lançamento de pratos em leque de até 45°.
+            Pratos de <strong>108 mm (~105 g)</strong> lançados a <strong>68–72 km/h</strong> em leque de até <strong>45°</strong>, com linha padrão a <strong>16 jardas (~14,63 m)</strong> (e Handicap de 17 a 27 jardas).
           </p>
         </div>
 
-        <div class="grid-4" style="margin-bottom: 32px;">
+        <div class="grid-4">
           <article class="card modality-card">
             <span class="tag">Singles • Iniciantes</span>
             <h3>Trap 50</h3>
@@ -132,67 +137,53 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
 
-        <!-- SVG Technical Field Diagram -->
-        <div class="card visual-card">
+    <!-- Interactive 5-Station Simulator -->
+    <section class="section section-alt" id="simulador">
+      <div class="container">
+        <div class="section-header">
           <div>
-            <span class="section-kicker">Geometria da Pedana</span>
-            <h3 style="margin-bottom: 10px;">Os 5 Postos e o Leque de 45°</h3>
-            <p style="color: var(--text-muted); margin-bottom: 12px;">
-              Na modalidade <strong>Singles</strong>, a máquina oscila horizontalmente lançando o prato em ângulo aleatório dentro de um cone de até <strong>45°</strong> (22,5° para cada lado). No <strong>Double</strong>, os dois pratos saem simultaneamente em ângulos fixos divergentes.
-            </p>
-            <ul style="padding-left: 18px; color: var(--text-muted); font-size: 0.93rem;">
-              <li><strong>5 tiros por posto:</strong> Cada atirador dispara 5 vezes antes de rotacionar para a direita (5 → 1).</li>
-              <li><strong>Distância padrão:</strong> 16 jardas (~14,63 metros) da casamata (<em>trap house</em>).</li>
-            </ul>
+            <div class="section-kicker">Ferramenta Inédita de Treino</div>
+            <h2 class="section-title">Simulador Interativo: Hold Point, Look Point e Postura</h2>
           </div>
+          <p class="section-desc">
+            Selecione o posto (1 a 5) e alterne entre <strong>Simples</strong> e <strong>Trap Double</strong> para visualizar o posicionamento exato dos pés, do cano e dos olhos.
+          </p>
+        </div>
+
+        <div class="card visual-card" style="margin-bottom: 0;">
+          <div>
+            <div class="sim-controls" role="group" aria-label="Selecionar posto">
+              <button type="button" class="sim-btn" data-sim-station="1">Posto 1</button>
+              <button type="button" class="sim-btn" data-sim-station="2">Posto 2</button>
+              <button type="button" class="sim-btn active" data-sim-station="3">Posto 3</button>
+              <button type="button" class="sim-btn" data-sim-station="4">Posto 4</button>
+              <button type="button" class="sim-btn" data-sim-station="5">Posto 5</button>
+            </div>
+            <div class="sim-controls" role="group" aria-label="Selecionar modalidade">
+              <button type="button" class="sim-btn active" data-sim-mode="singles">Modo Simples (50/100/200)</button>
+              <button type="button" class="sim-btn" data-sim-mode="double">Modo Trap Double (Duplo)</button>
+            </div>
+
+            <div class="sim-info-grid">
+              <div class="sim-metric"><small>Posição dos Pés</small><strong id="sim-feet"></strong></div>
+              <div class="sim-metric"><small>Hold Point (Cano)</small><strong id="sim-hold"></strong></div>
+              <div class="sim-metric"><small>Look Point (Olhos)</small><strong id="sim-look"></strong></div>
+              <div class="sim-metric"><small>Estratégia / Ordem</small><strong id="sim-double"></strong></div>
+            </div>
+          </div>
+
           <div style="background: #f7f5f0; border: 1px solid var(--border); border-radius: 10px; padding: 14px;">
-            <svg viewBox="0 0 460 280" width="100%" role="img" aria-label="Diagrama técnico dos 5 postos de Trap Americano e leque de 45 graus">
-              <!-- Flight Cone -->
-              <polygon points="230,145 75,18 385,18" fill="rgba(232,93,34,0.10)" stroke="#e85d22" stroke-dasharray="5,5" stroke-width="1.5" />
-              <!-- Trajectories -->
-              <line x1="230" y1="145" x2="115" y2="30" stroke="#e85d22" stroke-width="2" />
-              <line x1="230" y1="145" x2="230" y2="22" stroke="#e85d22" stroke-width="2" />
-              <line x1="230" y1="145" x2="345" y2="30" stroke="#e85d22" stroke-width="2" />
-              <!-- Clays -->
-              <circle cx="115" cy="30" r="6" fill="#e85d22" />
-              <circle cx="230" cy="22" r="6" fill="#e85d22" />
-              <circle cx="345" cy="30" r="6" fill="#e85d22" />
-              <text x="230" y="14" text-anchor="middle" font-size="11" font-weight="700" fill="#16201b">Leque de Lançamento (45°)</text>
-
-              <!-- Trap House -->
-              <rect x="208" y="142" width="44" height="26" rx="4" fill="#182a22" />
-              <text x="230" y="159" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">TRAP</text>
-
-              <!-- 16 Yards Arc -->
-              <path d="M 90 218 Q 230 262 370 218" fill="none" stroke="#516058" stroke-dasharray="4,4" stroke-width="1.5" />
-              <text x="230" y="268" text-anchor="middle" font-size="11" font-weight="600" fill="#516058">Linha das 16 Jardas (~14,6 m) • Rotação →</text>
-
-              <!-- 5 Stations -->
-              <g fill="#0f1b16" font-size="11" font-weight="700">
-                <circle cx="95" cy="218" r="14" fill="#ffffff" stroke="#0f1b16" stroke-width="2" />
-                <text x="95" y="222" text-anchor="middle">1</text>
-
-                <circle cx="160" cy="233" r="14" fill="#ffffff" stroke="#0f1b16" stroke-width="2" />
-                <text x="160" y="237" text-anchor="middle">2</text>
-
-                <circle cx="230" cy="240" r="14" fill="#e85d22" stroke="#0f1b16" stroke-width="2" />
-                <text x="230" y="244" text-anchor="middle" fill="#ffffff">3</text>
-
-                <circle cx="300" cy="233" r="14" fill="#ffffff" stroke="#0f1b16" stroke-width="2" />
-                <text x="300" y="237" text-anchor="middle">4</text>
-
-                <circle cx="365" cy="218" r="14" fill="#ffffff" stroke="#0f1b16" stroke-width="2" />
-                <text x="365" y="222" text-anchor="middle">5</text>
-              </g>
-            </svg>
+            <svg id="sim-svg" viewBox="0 0 460 280" width="100%" role="img" aria-label="Simulador interativo dos 5 postos de Trap Americano"></svg>
           </div>
         </div>
       </div>
     </section>
 
     <!-- 10 Learning Modules -->
-    <section class="section section-alt" id="modulos">
+    <section class="section" id="modulos">
       <div class="container">
         <div class="section-header">
           <div>
@@ -216,9 +207,66 @@
           <div class="progress-track" aria-label="Barra de progresso">
             <div class="progress-fill" id="progress-fill"></div>
           </div>
+          <button type="button" class="btn btn-primary btn-sm" id="open-certificate-btn" style="display:none;">🎓 Emitir Certificado Imprimível</button>
         </div>
 
         <div class="modules-grid" id="modules-grid"></div>
+      </div>
+    </section>
+
+    <!-- Diagnostic Table & Referee Challenge -->
+    <section class="section section-alt" id="diagnostico">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Correção Rápida de Pedana</div>
+            <h2 class="section-title">Diagnóstico de Erros ("Por que Errei o Prato?") &amp; Desafio do Árbitro</h2>
+          </div>
+          <p class="section-desc">Identifique a causa raiz dos erros mais comuns na pedana e teste sua tomada de decisão em situações reais de prova.</p>
+        </div>
+
+        <div class="card" style="margin-bottom: 24px;">
+          <h3 style="margin-bottom: 10px;">Matriz de Diagnóstico Técnico</h3>
+          <div class="table-scroll">
+            <table class="report-table">
+              <thead>
+                <tr>
+                  <th>Sintoma na Pedana</th>
+                  <th>Causa Mais Provável</th>
+                  <th>Correção Imediata</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Errei passando por trás do prato</strong></td>
+                  <td>Freou o swing ao puxar o gatilho ou olhou para a massa de mira.</td>
+                  <td>Mantenha foco duro no prato e continue movendo o cano após o tiro (<em>follow-through</em>).</td>
+                </tr>
+                <tr>
+                  <td><strong>Errei atirando por cima do prato</strong></td>
+                  <td>Levantou a bochecha do <em>comb</em> ou o POI está alto demais para seu encaixe.</td>
+                  <td>Trave a bochecha firme antes de chamar e confira o POI na placa de padronagem (60/40–70/30).</td>
+                </tr>
+                <tr>
+                  <td><strong>Perco pratos nos Postos 1 e 5</strong></td>
+                  <td>Pés mal alinhados (quadril travando) ou Hold Point centralizado demais.</td>
+                  <td>Desloque o Hold Point para a quina da casamata e abra o ângulo dos pés.</td>
+                </tr>
+                <tr>
+                  <td><strong>Errei o par inteiro no Trap Double</strong></td>
+                  <td>Apressou o 1º tiro pensando no 2º e moveu o cano antes dos olhos.</td>
+                  <td>Quebre o 1º com calma e aplique <em>Bang → Look → Bang</em> (olhos saltam antes do cano).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom: 6px;">⚖️ Desafio Relâmpago: Você é o Árbitro &amp; Atirador (+150 XP)</h3>
+          <p style="color: var(--text-muted); margin-bottom: 14px;">Resolva os 3 cenários reais de segurança e regra para conquistar a insígnia <strong>Árbitro da Pedana</strong>.</p>
+          <div id="referee-challenge-box"></div>
+        </div>
       </div>
     </section>
 
@@ -241,7 +289,7 @@
             <span class="section-kicker">A Espingarda</span>
             <h3>Calibre 12 Sobreposta (Over/Under)</h3>
             <p style="color: var(--text-muted); margin-top: 8px;">
-              A escolha clássica do Trap Americano. Canos de 30" a 32" garantem inércia suave no swing; a fita ventilada (<em>rib</em>) e a coronha com altura regulável (<em>adjustable comb</em>) permitem calibrar o Ponto de Impacto (POI) para pratos ascendentes.
+              A escolha clássica do Trap Americano. Canos de 30" a 32" garantem inércia suave no swing; a fita ventilada (<em>rib</em>) e a coronha com altura regulável (<em>adjustable comb</em>) permitem calibrar o Ponto de Impacto (POI 60/40 ou 70/30) para pratos ascendentes.
             </p>
           </div>
         </div>
@@ -251,7 +299,7 @@
             <span class="section-kicker">Equipamentos &amp; Munição</span>
             <h3>Kit de Pedana, Chokes e Cartuchos 24g</h3>
             <p style="color: var(--text-muted); margin-top: 8px;">
-              Óculos de alto impacto com lentes filtrantes (âmbar/laranja/roxa), abafador eletrônico, colete de tiro, chokes intercambiáveis (Modified / Improved Modified / Full) e cartuchos calibre 12 de até <strong>24g</strong> com chumbo <strong>nº 8</strong> ou <strong>nº 7½</strong>.
+              Óculos de alto impacto com lentes filtrantes (âmbar/laranja/roxa), abafador eletrônico, colete de tiro, chokes intercambiáveis (Modified .020" / Improved Modified .025" / Full .035") e cartuchos calibre 12 de até <strong>24g</strong> com chumbo <strong>nº 8</strong> ou <strong>nº 7½</strong>.
             </p>
           </div>
           <img src="images/equipamentos-trap.jpg" alt="Kit de equipamentos de Trap: óculos âmbar, abafador, colete, cartuchos calibre 12 e chokes" />
@@ -263,15 +311,59 @@
             <span class="section-kicker">Fundamento Corporal</span>
             <h3>Postura Atlética e Encaixe (Gun Mount)</h3>
             <p style="color: var(--text-muted); margin-top: 8px;">
-              Pés na largura dos ombros, joelhos destravados, peso ligeiramente na perna dianteira, coronha firme no bolso do ombro e bochecha travada no <em>comb</em>. Os dois olhos permanecem abertos e focados no prato — nunca na ponta do cano.
+              Pés na largura dos ombros, joelhos destravados, 60% do peso na perna dianteira, coronha firme no bolso do ombro e bochecha travada no <em>comb</em>. Os dois olhos permanecem abertos e focados no prato — nunca na ponta do cano.
             </p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- CAC & Ammo Calculator -->
+    <section class="section section-alt" id="calculadora">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Planejamento Esportivo &amp; Legal</div>
+            <h2 class="section-title">Calculadora de Munição e Habitualidade CAC</h2>
+          </div>
+          <p class="section-desc">Simule seu consumo anual de cartuchos 24g e confira os limites do Decreto nº 11.615/2023 para seu nível de atirador.</p>
+        </div>
+
+        <div class="card">
+          <div class="calc-grid">
+            <div class="field">
+              <label for="calc-modality">Modalidade / Sessão</label>
+              <select id="calc-modality">
+                <option value="50">Trap 50 (50 pratos)</option>
+                <option value="100" selected>Trap 100 (100 pratos)</option>
+                <option value="200">Trap 200 (200 pratos)</option>
+                <option value="100">Trap Double (50 pares / 100 pratos)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calc-freq">Sessões por Mês</label>
+              <select id="calc-freq">
+                <option value="1">1 sessão / mês</option>
+                <option value="2" selected>2 sessões / mês</option>
+                <option value="4">4 sessões / mês (semanal)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calc-level">Nível CAC (Decreto 11.615/2023)</label>
+              <select id="calc-level">
+                <option value="1" selected>Nível I (Iniciante)</option>
+                <option value="2">Nível II (Intermediário)</option>
+                <option value="3">Nível III (Avançado)</option>
+              </select>
+            </div>
+          </div>
+          <div class="sim-info-grid" id="calc-output"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- Printable Reports & Legislation -->
-    <section class="section section-alt" id="relatorios">
+    <section class="section" id="relatorios">
       <div class="container">
         <div class="section-header">
           <div>
@@ -297,12 +389,14 @@
         </p>
       </div>
       <div>
-        <p><strong>Fontes Oficiais:</strong></p>
+        <p><strong>Fontes &amp; Páginas:</strong></p>
         <p>
-          <a href="https://www.gov.br/pf/pt-br/assuntos/armas" target="_blank" rel="noopener">Polícia Federal (Sinarm-CAC)</a> •
-          <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11615.htm" target="_blank" rel="noopener">Decreto 11.615/2023</a> •
+          <a href="https://www.gov.br/pf/pt-br/assuntos/armas" target="_blank" rel="noopener">Polícia Federal</a> •
           <a href="https://www.cbte.org.br" target="_blank" rel="noopener">CBTE</a> •
-          <a href="https://www.tirobrasil.com.br" target="_blank" rel="noopener">LNTP</a>
+          <a href="https://www.tirobrasil.com.br" target="_blank" rel="noopener">LNTP</a> •
+          <a href="fontes.html">Todas as Fontes</a> •
+          <a href="infografico.html">Infográfico</a> •
+          <a href="tutorial.html">Tutorial</a>
         </p>
       </div>
     </div>
@@ -314,7 +408,7 @@
       <div class="modal-header">
         <div>
           <small id="modal-mod-kicker" style="color:#ff9f73; font-weight:700;"></small>
-          <h2 id="modal-mod-title" style="font-size:1.25rem;"></h2>
+          <h2 id="modal-mod-title" style="font-size:1.2rem;"></h2>
         </div>
         <button type="button" class="modal-close" id="close-module-modal" aria-label="Fechar módulo">×</button>
       </div>
@@ -333,13 +427,13 @@
     </div>
   </div>
 
-  <!-- Printable Report Modal -->
+  <!-- Printable Report / Certificate Modal -->
   <div class="modal-backdrop" id="report-modal" role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
     <div class="modal-panel">
       <div class="modal-header no-print">
-        <h2 id="report-modal-title" style="font-size:1.15rem;"></h2>
-        <div style="display:flex; gap:10px; align-items:center;">
-          <button type="button" class="btn btn-primary btn-sm" id="print-report-btn">🖨️ Imprimir / Salvar PDF</button>
+        <h2 id="report-modal-title" style="font-size:1.1rem;"></h2>
+        <div style="display:flex; gap:8px; align-items:center; flex-shrink:0;">
+          <button type="button" class="btn btn-primary btn-sm" id="print-report-btn">🖨️ Imprimir / PDF</button>
           <button type="button" class="modal-close" id="close-report-modal" aria-label="Fechar relatório">×</button>
         </div>
       </div>
