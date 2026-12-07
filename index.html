@@ -202,39 +202,73 @@
         </div>
 
         <p class="learning-intro">
-          <strong>Como funciona a capacitação e os pontos:</strong> avance pelos 10 módulos, acumule <strong>XP</strong> nos testes para subir de patente até <strong>Mestre do Trap Americano</strong> e libere seu certificado ao final. <em>Passe o mouse sobre cada etapa abaixo para ver os detalhes:</em>
+          <strong>Capacitação &amp; Sistema de Pontos:</strong> avance pelos 10 módulos, acumule <strong>XP</strong> para evoluir sua patente até <strong>Mestre do Trap Americano</strong> e desbloqueie seu certificado. <em>Passe o mouse sobre cada etapa da ilustração abaixo para ver os detalhes:</em>
         </p>
 
-        <div class="learning-stepper" aria-label="Etapas da capacitação e sistema de pontos">
-          <div class="step-pill" tabindex="0" data-help-title="Etapa 1: Estudo do Módulo" data-help="Abra qualquer módulo e navegue pelas abas: 1. Teoria (com ilustração explicativa), 2. Prática na Pedana e 3. Vídeos selecionados no YouTube.">
-            <div class="step-pill-top"><span>Etapa 1</span><span>?</span></div>
-            <strong>Teoria &amp; Vídeos</strong>
-            <span>10 módulos progressivos</span>
-          </div>
-          <div class="step-arrow" aria-hidden="true">→</div>
-          <div class="step-pill" tabindex="0" data-help-title="Etapa 2: Teste Gamificado" data-help="Na aba 4 de cada módulo, responda ao quiz prático. Acertando 60% ou mais, você conclui o módulo, ganha de +120 a +260 XP e desbloqueia a insígnia.">
-            <div class="step-pill-top"><span>Etapa 2</span><span>?</span></div>
-            <strong>Quiz Prático</strong>
-            <span>+120 a +260 XP / módulo</span>
-          </div>
-          <div class="step-arrow" aria-hidden="true">→</div>
-          <div class="step-pill" tabindex="0" data-help-title="Etapa 3: Bônus de Excelência" data-help="Gabaritou 100% do módulo? Ganhe +25% de XP bônus! Além disso, o Desafio Relâmpago do Árbitro (abaixo) concede +150 XP extras e insígnia exclusiva.">
-            <div class="step-pill-top"><span>Etapa 3</span><span>?</span></div>
-            <strong>Bônus &amp; Árbitro</strong>
-            <span>+25% Gabarito • +150 XP</span>
-          </div>
-          <div class="step-arrow" aria-hidden="true">→</div>
-          <div class="step-pill" tabindex="0" data-help-title="Etapa 4: Acúmulo de Patentes" data-help="Seu XP acumulado evolui sua patente no topo da tela: Iniciante (0) → Praticante (220 XP) → Competidor (600 XP) → Campeão Estadual (1.000 XP) → Mestre do Trap Americano (1.500+ XP).">
-            <div class="step-pill-top"><span>Etapa 4</span><span>?</span></div>
-            <strong>Subir de Patente</strong>
-            <span>0 até 1.500+ XP</span>
-          </div>
-          <div class="step-arrow" aria-hidden="true">→</div>
-          <div class="step-pill" tabindex="0" data-help-title="Etapa 5: Titulação Final" data-help="Concluindo os 10 módulos (100%), o botão 'Emitir Certificado Imprimível' aparece na barra abaixo para salvar em PDF ou imprimir (100% local, conforme a LGPD).">
-            <div class="step-pill-top"><span>Etapa 5</span><span>?</span></div>
-            <strong>Certificado Final</strong>
-            <span>10/10 módulos concluídos</span>
-          </div>
+        <div class="learning-flow-wrap" aria-label="Ilustração sequencial do processo de capacitação e pontuação">
+          <svg class="learning-flow-svg" viewBox="0 0 1120 118" role="img" aria-label="Fluxo sequencial em 5 etapas: Estudar Módulos, Quiz XP, Bônus e Árbitro, Subir Patente e Certificado Final">
+            <defs>
+              <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#182a22" />
+                <stop offset="50%" stop-color="#e85d22" />
+                <stop offset="100%" stop-color="#d99b26" />
+              </linearGradient>
+              <marker id="flowArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#e85d22" />
+              </marker>
+            </defs>
+
+            <!-- Connecting sequential arrows -->
+            <line x1="168" y1="59" x2="226" y2="59" stroke="url(#flowLine)" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#flowArrow)" />
+            <line x1="392" y1="59" x2="450" y2="59" stroke="url(#flowLine)" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#flowArrow)" />
+            <line x1="616" y1="59" x2="674" y2="59" stroke="url(#flowLine)" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#flowArrow)" />
+            <line x1="840" y1="59" x2="898" y2="59" stroke="url(#flowLine)" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#flowArrow)" />
+
+            <!-- Step 1 -->
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 1: Estude os 10 Módulos" data-help="Abra qualquer módulo e navegue pelas abas: 1. Teoria (com ilustração explicativa), 2. Prática na Pedana e 3. Vídeos selecionados no YouTube.">
+              <rect x="12" y="10" width="152" height="98" rx="12" fill="#f7f5f0" stroke="#182a22" stroke-width="1.5" />
+              <circle cx="88" cy="42" r="20" fill="#182a22" />
+              <text x="88" y="48" text-anchor="middle" font-size="16" fill="#ffffff">📖</text>
+              <text x="88" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#0f1b16">1. Estudar</text>
+              <text x="88" y="96" text-anchor="middle" font-size="10.5" font-weight="600" fill="#516058">Teoria + Prática + Vídeo</text>
+            </g>
+
+            <!-- Step 2 -->
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 2: Teste Gamificado (+XP)" data-help="Na aba 4 de cada módulo, responda ao quiz prático. Acertando 60%+ você conclui o módulo, soma de +120 a +260 XP e ganha a insígnia exclusiva.">
+              <rect x="236" y="10" width="152" height="98" rx="12" fill="#f7f5f0" stroke="#e85d22" stroke-width="1.5" />
+              <circle cx="312" cy="42" r="20" fill="#e85d22" />
+              <text x="312" y="48" text-anchor="middle" font-size="16" fill="#ffffff">🎯</text>
+              <text x="312" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#0f1b16">2. Quiz Prático</text>
+              <text x="312" y="96" text-anchor="middle" font-size="10.5" font-weight="600" fill="#516058">+120 a +260 XP</text>
+            </g>
+
+            <!-- Step 3 -->
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 3: Bônus &amp; Desafio do Árbitro" data-help="Gabaritou 100% do módulo? Ganhe +25% de XP bônus! Além disso, o Desafio Relâmpago do Árbitro (abaixo) concede +150 XP extras e insígnia exclusiva.">
+              <rect x="460" y="10" width="152" height="98" rx="12" fill="#f7f5f0" stroke="#e85d22" stroke-width="1.5" />
+              <circle cx="536" cy="42" r="20" fill="#cf4c15" />
+              <text x="536" y="48" text-anchor="middle" font-size="16" fill="#ffffff">⚡</text>
+              <text x="536" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#0f1b16">3. Bônus Extra</text>
+              <text x="536" y="96" text-anchor="middle" font-size="10.5" font-weight="600" fill="#516058">+25% Gabarito • +150 XP</text>
+            </g>
+
+            <!-- Step 4 -->
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 4: Evolução de Patentes" data-help="Seu XP acumulado sobe sua titulação no topo: Iniciante (0) → Praticante (220 XP) → Competidor (600 XP) → Campeão Estadual (1.000 XP) → Mestre do Trap Americano (1.500+ XP).">
+              <rect x="684" y="10" width="152" height="98" rx="12" fill="#f7f5f0" stroke="#d99b26" stroke-width="1.5" />
+              <circle cx="760" cy="42" r="20" fill="#d99b26" />
+              <text x="760" y="48" text-anchor="middle" font-size="16" fill="#ffffff">🏅</text>
+              <text x="760" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#0f1b16">4. Patentes</text>
+              <text x="760" y="96" text-anchor="middle" font-size="10.5" font-weight="600" fill="#516058">Iniciante → Mestre</text>
+            </g>
+
+            <!-- Step 5 -->
+            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 5: Titulação &amp; Certificado" data-help="Concluindo os 10 módulos (100%), o botão 'Emitir Certificado Imprimível' aparece na barra abaixo para salvar em PDF ou imprimir (100% local, conforme a LGPD).">
+              <rect x="908" y="10" width="196" height="98" rx="12" fill="#e9f3ed" stroke="#1f7a4c" stroke-width="2" />
+              <circle cx="1006" cy="42" r="20" fill="#1f7a4c" />
+              <text x="1006" y="48" text-anchor="middle" font-size="16" fill="#ffffff">🎓</text>
+              <text x="1006" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#134d30">5. Certificado</text>
+              <text x="1006" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1f7a4c">10/10 Módulos (PDF)</text>
+            </g>
+          </svg>
         </div>
 
         <div class="progress-wrap" data-help-title="Painel de Conquistas e Certificado" data-help="Acompanhe quantos módulos já concluiu, suas insígnias desbloqueadas e libere o Certificado Imprimível ao completar os 10 módulos.">
