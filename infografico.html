@@ -9,14 +9,14 @@
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="index.html" class="brand">
-        <span class="brand-mark">🎯</span>
-        <span>Pedana Brasil</span>
-      </a>
+      <a href="index.html" class="brand"><span class="brand-mark">🎯</span><span>Pedana Brasil</span></a>
+      <div class="nav-right">
+        <button type="button" class="lang-toggle" id="lang-toggle">🇺🇸 EN</button>
+      </div>
       <nav class="nav-links">
-        <a href="index.html">← Voltar ao Portal</a>
-        <a href="fontes.html">Fontes &amp; Links</a>
-        <a href="tutorial.html">Tutorial de Uso</a>
+        <a href="index.html" data-en="← Back to Portal">← Voltar ao Portal</a>
+        <a href="fontes.html" data-en="Sources & Links">Fontes &amp; Links</a>
+        <a href="tutorial.html" data-en="User Tutorial">Tutorial de Uso</a>
       </nav>
     </div>
   </header>
@@ -25,27 +25,46 @@
     <div class="container">
       <div class="section-header">
         <div>
-          <div class="section-kicker">Visão Geral &amp; Engenharia Agêntica</div>
-          <h1 class="section-title">Infográfico: Conteúdo e Processo de Criação do Portal</h1>
+          <div class="section-kicker" data-en="Overview & Agentic Engineering">Visão Geral &amp; Engenharia Agêntica</div>
+          <h1 class="section-title" data-en="Infographic: Content & Portal Creation Process">Infográfico: Conteúdo e Processo de Criação do Portal</h1>
         </div>
-        <button type="button" class="btn btn-primary btn-sm" onclick="window.print()">🖨️ Imprimir Infográfico</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="window.print()" data-en="🖨️ Print Infographic">🖨️ Imprimir Infográfico</button>
       </div>
 
       <div class="card visual-card">
         <img src="images/infografico-portal.jpg" alt="Infográfico do Portal Pedana Brasil em 4 etapas" />
         <div>
-          <span class="section-kicker">Pipeline de Construção</span>
-          <h2 style="margin-bottom: 12px;">Como o Portal foi Criado em 5 Etapas Agênticas</h2>
+          <span class="section-kicker" data-en="Build Pipeline">Pipeline de Construção</span>
+          <h2 style="margin-bottom: 12px;" data-en="How the Portal Was Built in 5 Agentic Stages">Como o Portal foi Criado em 5 Etapas Agênticas</h2>
           <ol style="padding-left: 20px; color: var(--text-muted); display:grid; gap:10px;">
-            <li><strong>1. Pesquisa &amp; Checagem Legal (2025–2026):</strong> Verificação da transferência CAC para a Polícia Federal (Sinarm-CAC / IN DG/PF nº 311/2025), Decreto 11.615/2023, Lei 10.826/2003, LGPD (Lei 13.709/2018) e regulamentos CBTE/LNTP.</li>
-            <li><strong>2. Geração de Ativos Visuais:</strong> Produção de ilustrações dedicadas (campo de Trap, espingarda sobreposta, kit de pedana, postura e infográfico) + diagrama vetorial SVG dos 5 postos e leque de 45°.</li>
-            <li><strong>3. Trilha de 10 Módulos + Gamificação:</strong> Conteúdo progressivo do básico ao avançado cobrindo Trap 50, 100, 200 e Double, com vídeos reais do YouTube e quizzes com XP/patentes salvos localmente.</li>
-            <li><strong>4. Relatórios Oficiais Imprimíveis:</strong> 4 documentos formatados em A4 (`@media print`) sobre Legislação, Como ser CAC, Aquisição/GTE e Clubes/Ligas.</li>
-            <li><strong>5. Publicação &amp; Atualização Automática:</strong> Hospedagem pública no GitHub Pages com checagem semanal automatizada via GitHub Actions e automação agendada.</li>
+            <li data-en="1. Legal & Sports Research (2025–2026): Verification of CAC oversight transfer to the Federal Police (Sinarm-CAC / IN DG/PF 311/2025), Decree 11,615/2023, Law 10,826/2003, LGPD (Law 13,709/2018), and CBTE/LNTP rules."><strong>1. Pesquisa &amp; Checagem Legal (2025–2026):</strong> Verificação da transferência CAC para a Polícia Federal (Sinarm-CAC / IN DG/PF nº 311/2025), Decreto 11.615/2023, Lei 10.826/2003, LGPD (Lei 13.709/2018) e regulamentos CBTE/LNTP.</li>
+            <li data-en="2. Visual Asset Generation: Dedicated illustrations (Trap range, over/under shotgun, gear flat-lay, stance, 10 module diagrams, and infographic) plus interactive 5-station SVG simulator."><strong>2. Geração de Ativos Visuais:</strong> Produção de ilustrações dedicadas (campo, espingarda, kit, postura, 10 diagramas de módulos e infográfico) + simulador SVG interativo dos 5 postos.</li>
+            <li data-en="3. 10-Module Track + Gamification: Progressive content covering Trap 50, 100, 200 & Doubles with curated YouTube videos, quizzes, XP, badges, and bilingual PT/EN support."><strong>3. Trilha de 10 Módulos + Gamificação:</strong> Conteúdo progressivo do básico ao avançado cobrindo Trap 50, 100, 200 e Double, com vídeos do YouTube, quizzes, XP, insígnias e suporte bilíngue PT/EN.</li>
+            <li data-en="4. Printable Official Reports: 4 A4-formatted documents on Brazilian Law, Becoming a CAC, Gun Acquisition/GTE, and Clubs/Leagues."><strong>4. Relatórios Oficiais Imprimíveis:</strong> 4 documentos formatados em A4 sobre Legislação, Como ser CAC, Aquisição/GTE e Clubes/Ligas.</li>
+            <li data-en="5. Publishing & Weekly Automation: Public GitHub Pages hosting with automated weekly link checks via GitHub Actions."><strong>5. Publicação &amp; Atualização Automática:</strong> Hospedagem pública no GitHub Pages com checagem semanal automatizada via GitHub Actions.</li>
           </ol>
         </div>
       </div>
     </div>
   </main>
+  <script>
+    (function(){
+      let lang = localStorage.getItem('pedana_brasil_lang') === 'en' ? 'en' : 'pt';
+      function apply(){
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+        document.querySelectorAll('[data-en]').forEach(el => {
+          if (!el.dataset.pt) el.dataset.pt = el.innerHTML;
+          el.innerHTML = lang === 'en' ? el.getAttribute('data-en') : el.dataset.pt;
+        });
+        document.getElementById('lang-toggle').textContent = lang === 'en' ? '🇧🇷 PT' : '🇺🇸 EN';
+      }
+      document.getElementById('lang-toggle').addEventListener('click', () => {
+        lang = lang === 'pt' ? 'en' : 'pt';
+        localStorage.setItem('pedana_brasil_lang', lang);
+        apply();
+      });
+      apply();
+    })();
+  </script>
 </body>
 </html>
