@@ -139,6 +139,23 @@ a:hover {
   cursor: pointer;
 }
 
+.lang-toggle {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.lang-toggle:hover {
+  background: rgba(232, 93, 34, 0.35);
+}
+
 .hud-pill {
   display: flex;
   align-items: center;
