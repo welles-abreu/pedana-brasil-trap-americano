@@ -9,14 +9,14 @@
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="index.html" class="brand">
-        <span class="brand-mark">🎯</span>
-        <span>Pedana Brasil</span>
-      </a>
+      <a href="index.html" class="brand"><span class="brand-mark">🎯</span><span>Pedana Brasil</span></a>
+      <div class="nav-right">
+        <button type="button" class="lang-toggle" id="lang-toggle">🇺🇸 EN</button>
+      </div>
       <nav class="nav-links">
-        <a href="index.html">← Voltar ao Portal</a>
-        <a href="infografico.html">Infográfico</a>
-        <a href="tutorial.html">Tutorial de Uso</a>
+        <a href="index.html" data-en="← Back to Portal">← Voltar ao Portal</a>
+        <a href="infografico.html" data-en="Infographic">Infográfico</a>
+        <a href="tutorial.html" data-en="User Tutorial">Tutorial de Uso</a>
       </nav>
     </div>
   </header>
@@ -25,46 +25,46 @@
     <div class="container">
       <div class="section-header">
         <div>
-          <div class="section-kicker">Transparência &amp; Checagem de Dados</div>
-          <h1 class="section-title">Todas as Fontes, Legislações e Materiais Utilizados</h1>
+          <div class="section-kicker" data-en="Transparency & Data Verification">Transparência &amp; Checagem de Dados</div>
+          <h1 class="section-title" data-en="All Sources, Legislation & Materials Used">Todas as Fontes, Legislações e Materiais Utilizados</h1>
         </div>
-        <p class="section-desc">Data da última conferência integral: <strong>Dezembro de 2026</strong>. Todos os dados legais e técnicos do portal foram verificados diretamente nas fontes oficiais abaixo.</p>
+        <p class="section-desc" data-en="Last full verification: December 2026. All legal and technical facts in the portal were checked directly against the official sources below.">Data da última conferência integral: <strong>Dezembro de 2026</strong>. Todos os dados legais e técnicos do portal foram verificados diretamente nas fontes oficiais abaixo.</p>
       </div>
 
       <div class="card" style="margin-bottom: 24px;">
-        <h3>1. Legislação Brasileira Vigente (Armas, CAC e LGPD)</h3>
+        <h3 data-en="1. Current Brazilian Legislation (Firearms, CAC & LGPD)">1. Legislação Brasileira Vigente (Armas, CAC e LGPD)</h3>
         <div class="table-scroll"><table class="report-table">
           <thead>
             <tr>
-              <th>Norma / Portal</th>
-              <th>Assunto</th>
-              <th>Link Oficial</th>
+              <th data-en="Law / Portal">Norma / Portal</th>
+              <th data-en="Subject">Assunto</th>
+              <th data-en="Official Link">Link Oficial</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>Lei nº 10.826/2003</td>
-              <td>Estatuto do Desarmamento</td>
+              <td data-en="Disarmament Statute">Estatuto do Desarmamento</td>
               <td><a href="https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm" target="_blank" rel="noopener">planalto.gov.br/ccivil_03/leis/2003/l10.826.htm</a></td>
             </tr>
             <tr>
               <td>Decreto nº 11.615/2023</td>
-              <td>Regulamentação, Níveis I/II/III e competência PF</td>
+              <td data-en="Regulation, Levels I/II/III & Federal Police jurisdiction">Regulamentação, Níveis I/II/III e competência PF</td>
               <td><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11615.htm" target="_blank" rel="noopener">planalto.gov.br/.../decreto/d11615.htm</a></td>
             </tr>
             <tr>
               <td>IN DG/PF nº 311/2025</td>
-              <td>Normativa da Polícia Federal para Sinarm-CAC (vigência 01/07/2025)</td>
+              <td data-en="Federal Police Sinarm-CAC rule (effective July 1, 2025)">Normativa da Polícia Federal para Sinarm-CAC (vigência 01/07/2025)</td>
               <td><a href="https://www.in.gov.br/en/web/dou/-/instrucao-normativa-dg/pf-n-311-de-27-de-junho-de-2025-638675992" target="_blank" rel="noopener">in.gov.br (Diário Oficial da União)</a></td>
             </tr>
             <tr>
               <td>Portal de Armas da PF</td>
-              <td>Repositório de normativos (inclui IN 322/2025 e 330/2026)</td>
+              <td data-en="Official norms repository (includes IN 322/2025 & 330/2026)">Repositório de normativos (inclui IN 322/2025 e 330/2026)</td>
               <td><a href="https://www.gov.br/pf/pt-br/assuntos/armas/normativos/legislacao" target="_blank" rel="noopener">gov.br/pf/pt-br/assuntos/armas/normativos/legislacao</a></td>
             </tr>
             <tr>
               <td>Lei nº 13.709/2018 (LGPD)</td>
-              <td>Lei Geral de Proteção de Dados Pessoais</td>
+              <td data-en="General Personal Data Protection Law">Lei Geral de Proteção de Dados Pessoais</td>
               <td><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank" rel="noopener">planalto.gov.br/.../lei/l13709.htm</a></td>
             </tr>
           </tbody>
@@ -72,24 +72,24 @@
       </div>
 
       <div class="card" style="margin-bottom: 24px;">
-        <h3>2. Entidades Esportivas, Regulamentos e Campeonatos</h3>
+        <h3 data-en="2. Sports Entities, Rules & Championships">2. Entidades Esportivas, Regulamentos e Campeonatos</h3>
         <div class="table-scroll"><table class="report-table">
           <thead>
             <tr>
-              <th>Entidade</th>
-              <th>Escopo no Portal</th>
-              <th>Link Oficial</th>
+              <th data-en="Organization">Entidade</th>
+              <th data-en="Scope in Portal">Escopo no Portal</th>
+              <th data-en="Official Link">Link Oficial</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>CBTE — Confederação Brasileira de Tiro Esportivo</td>
-              <td>Regulamento Trap Nacional (100, 200, Double, Misto), filiação de clubes e etapas</td>
+              <td data-en="National Trap rules (100, 200, Doubles, Mixed), club affiliation & stages">Regulamento Trap Nacional (100, 200, Double, Misto), filiação de clubes e etapas</td>
               <td><a href="https://www.cbte.org.br" target="_blank" rel="noopener">cbte.org.br</a></td>
             </tr>
             <tr>
               <td>LNTP — Liga Nacional de Tiro ao Prato (Tiro Brasil)</td>
-              <td>Etapas Liga Expressa (Trap 50, 100, 200 e Double), classes e regras ATA</td>
+              <td data-en="Liga Expressa stages (Trap 50, 100, 200 & Doubles), classes & ATA rules">Etapas Liga Expressa (Trap 50, 100, 200 e Double), classes e regras ATA</td>
               <td><a href="https://www.tirobrasil.com.br" target="_blank" rel="noopener">tirobrasil.com.br</a></td>
             </tr>
           </tbody>
@@ -97,7 +97,7 @@
       </div>
 
       <div class="card">
-        <h3>3. Canais e Vídeos Educativos do YouTube (Módulos 1 a 10)</h3>
+        <h3 data-en="3. Educational YouTube Channels & Videos (Modules 1–10)">3. Canais e Vídeos Educativos do YouTube (Módulos 1 a 10)</h3>
         <ul style="padding-left: 20px; margin-top: 10px;">
           <li><strong>No Fly Zone (Brasil):</strong> <a href="https://www.youtube.com/results?search_query=No+Fly+Zone+Trap+Shooting+American+Trap" target="_blank" rel="noopener">Introdução ao Trap Americano</a> • <a href="https://www.youtube.com/results?search_query=No+Fly+Zone+espingarda+tiro+ao+prato" target="_blank" rel="noopener">Escolha da Espingarda</a> • <a href="https://www.youtube.com/results?search_query=No+Fly+Zone+o+que+levar+clube+tiro+ao+prato" target="_blank" rel="noopener">O que levar ao clube</a></li>
           <li><strong>Programa VISADA (Edu Melo):</strong> <a href="https://www.youtube.com/results?search_query=Trap+Americano+Regras+e+Tecnicas+com+Edu+Melo+VISADA" target="_blank" rel="noopener">Trap Americano: Regras e Técnicas</a></li>
@@ -109,5 +109,24 @@
       </div>
     </div>
   </main>
+  <script>
+    (function(){
+      let lang = localStorage.getItem('pedana_brasil_lang') === 'en' ? 'en' : 'pt';
+      function apply(){
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+        document.querySelectorAll('[data-en]').forEach(el => {
+          if (!el.dataset.pt) el.dataset.pt = el.innerHTML;
+          el.innerHTML = lang === 'en' ? el.getAttribute('data-en') : el.dataset.pt;
+        });
+        document.getElementById('lang-toggle').textContent = lang === 'en' ? '🇧🇷 PT' : '🇺🇸 EN';
+      }
+      document.getElementById('lang-toggle').addEventListener('click', () => {
+        lang = lang === 'pt' ? 'en' : 'pt';
+        localStorage.setItem('pedana_brasil_lang', lang);
+        apply();
+      });
+      apply();
+    })();
+  </script>
 </body>
 </html>
