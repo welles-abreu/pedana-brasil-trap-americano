@@ -9,14 +9,14 @@
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="index.html" class="brand">
-        <span class="brand-mark">🎯</span>
-        <span>Pedana Brasil</span>
-      </a>
+      <a href="index.html" class="brand"><span class="brand-mark">🎯</span><span>Pedana Brasil</span></a>
+      <div class="nav-right">
+        <button type="button" class="lang-toggle" id="lang-toggle">🇺🇸 EN</button>
+      </div>
       <nav class="nav-links">
-        <a href="index.html">← Voltar ao Portal</a>
-        <a href="infografico.html">Infográfico</a>
-        <a href="fontes.html">Fontes &amp; Links</a>
+        <a href="index.html" data-en="← Back to Portal">← Voltar ao Portal</a>
+        <a href="infografico.html" data-en="Infographic">Infográfico</a>
+        <a href="fontes.html" data-en="Sources & Links">Fontes &amp; Links</a>
       </nav>
     </div>
   </header>
@@ -25,49 +25,64 @@
     <div class="container">
       <div class="section-header">
         <div>
-          <div class="section-kicker">Guia Passo a Passo</div>
-          <h1 class="section-title">Como Acessar e Usar o Portal Pedana Brasil</h1>
+          <div class="section-kicker" data-en="Step-by-Step Guide">Guia Passo a Passo</div>
+          <h1 class="section-title" data-en="How to Access and Use the Pedana Brasil Portal">Como Acessar e Usar o Portal Pedana Brasil</h1>
         </div>
-        <p class="section-desc">Tutorial interativo detalhado (e roteiro completo de narração) para aproveitar todos os recursos do portal.</p>
-      </div>
-
-      <div class="callout" style="margin-bottom: 24px;">
-        <strong>Sobre o Vídeo Tutorial:</strong> Este guia interativo apresenta cada tela e fluxo em detalhes. Caso queira gerar um vídeo narrado em <code>.mp4</code> automaticamente a partir do roteiro abaixo, você pode conectar um plugin de geração de vídeo (como <em>Kling AI</em>) ou gravar sua tela seguindo os 5 passos abaixo.
+        <p class="section-desc" data-en="Detailed interactive tutorial (and complete narration script) to get the most out of every portal feature.">Tutorial interativo detalhado (e roteiro completo de narração) para aproveitar todos os recursos do portal.</p>
       </div>
 
       <div class="grid-2" style="margin-bottom: 28px;">
         <article class="card">
-          <span class="module-num">Passo 01</span>
-          <h3 style="margin:10px 0;">Acesso ao Portal e Barra de Progresso</h3>
-          <p style="color:var(--text-muted);">Acesse pelo link público do GitHub Pages ou abrindo o <code>index.html</code>. No topo direito, você acompanha seu <strong>XP</strong> e sua <strong>Patente</strong> (de <em>Iniciante</em> a <em>Lenda do Double</em>), salvos localmente no seu navegador conforme a LGPD.</p>
+          <span class="module-num" data-en="Step 01">Passo 01</span>
+          <h3 style="margin:10px 0;" data-en="Portal Access, Language Toggle & Progress Bar">Acesso, Idioma (PT/EN) e Barra de Progresso</h3>
+          <p style="color:var(--text-muted);" data-en="Open the public GitHub Pages link. In the top bar, switch between PT and EN anytime and track your XP and Rank (stored locally under LGPD).">Acesse pelo link público do GitHub Pages. No topo direito, alterne entre PT e EN a qualquer momento e acompanhe seu XP e Patente salvos localmente.</p>
         </article>
         <article class="card">
-          <span class="module-num">Passo 02</span>
-          <h3 style="margin:10px 0;">Entendendo as 4 Modalidades e a Pedana</h3>
-          <p style="color:var(--text-muted);">Na seção <strong>Modalidades</strong>, compare Trap 50, 100, 200 e Double e consulte o diagrama dos <strong>5 postos</strong> e do <strong>leque de 45°</strong> a 16 jardas da <em>trap house</em>.</p>
+          <span class="module-num" data-en="Step 02">Passo 02</span>
+          <h3 style="margin:10px 0;" data-en="Modalities & 5-Station Simulator">Modalidades e Simulador dos 5 Postos</h3>
+          <p style="color:var(--text-muted);" data-en="Compare Trap 50, 100, 200, and Doubles, then use the Interactive Simulator to inspect foot angle, Hold Point, and Look Point for Stations 1–5.">Compare Trap 50, 100, 200 e Double e use o Simulador Interativo para visualizar ângulo dos pés, Hold Point e Look Point nos Postos 1 a 5.</p>
         </article>
         <article class="card">
-          <span class="module-num">Passo 03</span>
-          <h3 style="margin:10px 0;">Estudando os 10 Módulos e Vídeos</h3>
-          <p style="color:var(--text-muted);">Filtre por nível (Básico, Intermediário ou Avançado) e clique em qualquer módulo. Dentro do leitor, navegue pelas 4 abas: <strong>1. Teoria</strong>, <strong>2. Prática na Pedana</strong>, <strong>3. Vídeos YouTube</strong> e <strong>4. Teste Gamificado</strong>.</p>
+          <span class="module-num" data-en="Step 03">Passo 03</span>
+          <h3 style="margin:10px 0;" data-en="10 Modules, Diagrams, Videos & Quizzes">10 Módulos, Imagens, Vídeos e Quizzes</h3>
+          <p style="color:var(--text-muted);" data-en="Open any module to view its dedicated explanatory illustration, Theory, Range Practice, YouTube Videos, and Gamified Quiz (+25% XP bonus for 100%).">Abra qualquer módulo para ver sua imagem explicativa dedicada, Teoria, Prática na Pedana, Vídeos do YouTube e Teste Gamificado (+25% XP no gabarito).</p>
         </article>
         <article class="card">
-          <span class="module-num">Passo 04</span>
-          <h3 style="margin:10px 0;">Imprimindo os Relatórios Oficiais</h3>
-          <p style="color:var(--text-muted);">Role até <strong>Relatórios Explicativos</strong>, escolha o tema (Legislação, Como ser CAC, Aquisição/GTE ou Clubes/Ligas), clique em <strong>Ler &amp; Imprimir</strong> e depois em <strong>Imprimir / Salvar PDF</strong>.</p>
+          <span class="module-num" data-en="Step 04">Passo 04</span>
+          <h3 style="margin:10px 0;" data-en="Printable Official Reports & Certificate">Relatórios Oficiais Imprimíveis e Certificado</h3>
+          <p style="color:var(--text-muted);" data-en="Open any of the 4 official reports and click Print / PDF. Complete all 10 modules to unlock your printable completion certificate.">Abra qualquer um dos 4 relatórios oficiais e clique em Imprimir / PDF. Conclua os 10 módulos para liberar seu certificado imprimível.</p>
         </article>
       </div>
 
       <div class="card">
-        <h3>Roteiro Completo para Narração do Vídeo Tutorial (Duração ~2 min)</h3>
+        <h3 data-en="Complete Narration Script (~2 min)">Roteiro Completo para Narração do Vídeo Tutorial (Duração ~2 min)</h3>
         <ol style="padding-left: 20px; margin-top: 12px; color: var(--text-muted);">
-          <li><strong>[0:00 - 0:20] Abertura:</strong> "Bem-vindo ao Pedana Brasil, o portal gratuito para iniciantes no Trap Americano. Tudo aqui segue as regras da CBTE, LNTP e a legislação brasileira vigente."</li>
-          <li><strong>[0:20 - 0:45] Modalidades e Equipamentos:</strong> "Logo na entrada você compara o Trap 50, 100, 200 e o Trap Double, visualiza o diagrama dos 5 postos e confere o guia ilustrado da espingarda calibre 12, óculos, chokes e cartuchos 24g."</li>
-          <li><strong>[0:45 - 1:25] Trilha dos 10 Módulos e Gamificação:</strong> "Na trilha de aprendizagem são 10 módulos do básico ao avançado. Cada módulo traz teoria, exercício prático, vídeos do YouTube e um quiz gamificado que libera XP e insígnias — tudo salvo apenas no seu navegador, respeitando a LGPD."</li>
-          <li><strong>[1:25 - 2:00] Relatórios Imprimíveis e Fontes:</strong> "No rodapé você acessa 4 relatórios completos prontos para imprimir ou salvar em PDF sobre como se tornar CAC na Polícia Federal, comprar sua arma e se filiar a clubes e ligas, além da página de Fontes Oficiais."</li>
+          <li data-en="[0:00 - 0:20] Intro: Welcome to Pedana Brasil, the bilingual (PT/EN) portal for American Trap beginners following CBTE, LNTP, and Brazilian law."><strong>[0:00 - 0:20] Abertura:</strong> "Bem-vindo ao Pedana Brasil, o portal gratuito e bilíngue para iniciantes no Trap Americano seguindo as regras da CBTE, LNTP e a legislação brasileira vigente."</li>
+          <li data-en="[0:20 - 0:45] Modalities & Simulator: Compare Trap 50, 100, 200 & Doubles and test Stations 1–5 in the interactive Hold Point simulator."><strong>[0:20 - 0:45] Modalidades e Simulador:</strong> "Compare Trap 50, 100, 200 e Double e teste os Postos 1 a 5 no simulador interativo de Hold Point."</li>
+          <li data-en="[0:45 - 1:25] 10 Modules & Gamification: Study illustrated theory, range drills, YouTube videos, and earn XP + badges in every quiz."><strong>[0:45 - 1:25] 10 Módulos e Gamificação:</strong> "Estude a teoria ilustrada, exercícios de pedana, vídeos do YouTube e conquiste XP e insígnias em cada quiz."</li>
+          <li data-en="[1:25 - 2:00] Printable Reports & CAC Calculator: Plan your ammo under Decree 11,615/2023 and print all 4 official CAC/PF reports."><strong>[1:25 - 2:00] Relatórios e Calculadora CAC:</strong> "Planeje sua munição sob o Decreto 11.615/2023 e imprima os 4 relatórios oficiais sobre CAC, Polícia Federal e clubes."</li>
         </ol>
       </div>
     </div>
   </main>
+  <script>
+    (function(){
+      let lang = localStorage.getItem('pedana_brasil_lang') === 'en' ? 'en' : 'pt';
+      function apply(){
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+        document.querySelectorAll('[data-en]').forEach(el => {
+          if (!el.dataset.pt) el.dataset.pt = el.innerHTML;
+          el.innerHTML = lang === 'en' ? el.getAttribute('data-en') : el.dataset.pt;
+        });
+        document.getElementById('lang-toggle').textContent = lang === 'en' ? '🇧🇷 PT' : '🇺🇸 EN';
+      }
+      document.getElementById('lang-toggle').addEventListener('click', () => {
+        lang = lang === 'pt' ? 'en' : 'pt';
+        localStorage.setItem('pedana_brasil_lang', lang);
+        apply();
+      });
+      apply();
+    })();
+  </script>
 </body>
 </html>
