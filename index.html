@@ -17,24 +17,23 @@
         <span>Pedana Brasil</span>
       </a>
       <div class="nav-right">
-        <div class="hud-pill" tabindex="0" data-help-title="Seu Progresso &amp; Patente (Gamificação)" data-help="XP são os pontos ganhos nos Quizzes dos 10 módulos (+25% ao gabaritar) e no Desafio do Árbitro (+150 XP). Patentes: Iniciante (0) → Praticante (220) → Competidor (600) → Campeão Estadual (1.000) → Mestre do Trap Americano (1.500+). Salvo apenas no seu navegador (LGPD).">
-          <span class="hud-label">Nível:</span>
+        <div class="hud-pill" title="Progresso salvo localmente (LGPD)">
           <span class="hud-xp" id="hud-xp">0 XP</span>
           <span class="hud-rank" id="hud-rank">Iniciante</span>
-          <span class="hud-help-dot" aria-hidden="true">?</span>
         </div>
+        <button type="button" class="lang-toggle" id="lang-toggle">🇺🇸 EN</button>
         <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menu de navegação">☰</button>
       </div>
       <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
-        <a href="#modalidades">Modalidades</a>
-        <a href="#simulador">Simulador</a>
-        <a href="#modulos">10 Módulos</a>
-        <a href="#diagnostico">Diagnóstico</a>
-        <a href="#calculadora">Calculadora CAC</a>
-        <a href="#relatorios">Relatórios</a>
-        <a href="infografico.html">Infográfico</a>
-        <a href="fontes.html">Fontes</a>
-        <a href="tutorial.html">Tutorial</a>
+        <a href="#modalidades" data-i18n="nav.modalities">Modalidades</a>
+        <a href="#simulador" data-i18n="nav.simulator">Simulador</a>
+        <a href="#modulos" data-i18n="nav.modules">10 Módulos</a>
+        <a href="#diagnostico" data-i18n="nav.diagnostic">Diagnóstico</a>
+        <a href="#calculadora" data-i18n="nav.calculator">Calculadora CAC</a>
+        <a href="#relatorios" data-i18n="nav.reports">Relatórios</a>
+        <a href="infografico.html" data-i18n="nav.infographic">Infográfico</a>
+        <a href="fontes.html" data-i18n="nav.sources">Fontes</a>
+        <a href="tutorial.html" data-i18n="nav.tutorial">Tutorial</a>
       </nav>
     </div>
   </header>
@@ -44,35 +43,35 @@
     <section class="hero" id="inicio">
       <div class="container hero-grid">
         <div>
-          <span class="hero-badge">🇧🇷 Tiro ao Prato • Padrão ATA / CBTE / LNTP</span>
-          <h1>Trap Americano do Zero ao Avançado: Simples (50, 100 e 200) e Double</h1>
-          <p>
+          <span class="hero-badge" data-i18n="hero.badge">🇧🇷 Tiro ao Prato • Padrão ATA / CBTE / LNTP</span>
+          <h1 data-i18n="hero.title">Trap Americano do Zero ao Avançado: Simples (50, 100 e 200) e Double</h1>
+          <p data-i18n="hero.desc">
             Guia completo com 10 módulos teóricos e práticos, simulador interativo dos 5 postos, diagnóstico de erros, calculadora de habitualidade CAC, vídeos do YouTube, desafios gamificados e relatórios imprimíveis sob a legislação brasileira vigente.
           </p>
           <div class="hero-actions">
-            <a href="#modulos" class="btn btn-primary" id="start-mod-1">Começar Módulo 01</a>
-            <a href="#relatorios" class="btn btn-secondary">Relatórios &amp; Legislação (Imprimir)</a>
+            <a href="#modulos" class="btn btn-primary" id="start-mod-1" data-i18n="hero.cta1">Começar Módulo 01</a>
+            <a href="#relatorios" class="btn btn-secondary" data-i18n="hero.cta2">Relatórios &amp; Legislação (Imprimir)</a>
           </div>
           <div class="hero-stats">
             <div class="stat-box">
               <strong>10</strong>
-              <span>Módulos Progressivos</span>
+              <span data-i18n="hero.stat1">Módulos Progressivos</span>
             </div>
             <div class="stat-box">
               <strong>4</strong>
-              <span>Modalidades (50/100/200/Double)</span>
+              <span data-i18n="hero.stat2">Modalidades (50/100/200/Double)</span>
             </div>
             <div class="stat-box">
               <strong>37+</strong>
-              <span>Desafios Gamificados</span>
+              <span data-i18n="hero.stat3">Desafios Gamificados</span>
             </div>
             <div class="stat-box">
               <strong>4</strong>
-              <span>Relatórios Imprimíveis</span>
+              <span data-i18n="hero.stat4">Relatórios Imprimíveis</span>
             </div>
           </div>
         </div>
-        <div class="hero-media" data-help-title="Campo Oficial de Trap Americano" data-help="Ilustração dos 5 postos de tiro dispostos em arco a 16 jardas (~14,6 m) atrás da trap house, com lançamento de pratos alaranjados.">
+        <div class="hero-media">
           <img src="images/hero-trap.jpg" alt="Campo de Trap Americano ao entardecer com 5 postos de tiro e prato alaranjado no céu" />
         </div>
       </div>
@@ -81,10 +80,10 @@
     <!-- LGPD & Compliance Banner -->
     <div class="compliance-strip">
       <div class="container compliance-inner">
-        <div>
-          <strong>🔒 Privacidade (LGPD - Lei nº 13.709/2018) &amp; Legalidade:</strong> Este portal não coleta dados pessoais, CPF ou CR, nem usa cookies de terceiros. Seu XP e progresso ficam salvos apenas no seu navegador. Todo conteúdo respeita a Lei nº 10.826/2003, Decreto nº 11.615/2023 e IN DG/PF nº 311/2025.
+        <div data-i18n="lgpd.banner">
+          🔒 Privacidade (LGPD - Lei nº 13.709/2018) &amp; Legalidade: Este portal não coleta dados pessoais, CPF ou CR, nem usa cookies de terceiros. Seu XP e progresso ficam salvos apenas no seu navegador. Todo conteúdo respeita a Lei nº 10.826/2003, Decreto nº 11.615/2023 e IN DG/PF nº 311/2025.
         </div>
-        <button type="button" class="btn btn-outline btn-sm" id="reset-progress-btn">Limpar Progresso Local</button>
+        <button type="button" class="btn btn-outline btn-sm" id="reset-progress-btn" data-i18n="lgpd.reset">Limpar Progresso Local</button>
       </div>
     </div>
 
@@ -93,49 +92,49 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker">Estrutura das Provas</div>
-            <h2 class="section-title">Modalidades do Trap Americano: Simples e Double</h2>
+            <div class="section-kicker" data-i18n="mod.kicker">Estrutura das Provas</div>
+            <h2 class="section-title" data-i18n="mod.title">Modalidades do Trap Americano: Simples e Double</h2>
           </div>
-          <p class="section-desc">
-            Pratos de <strong>108 mm (~105 g)</strong> lançados a <strong>68–72 km/h</strong> em leque de até <strong>45°</strong>, com linha padrão a <strong>16 jardas (~14,63 m)</strong> (e Handicap de 17 a 27 jardas).
+          <p class="section-desc" data-i18n="mod.desc">
+            Pratos de 108 mm (~105 g) lançados a 68–72 km/h em leque de até 45°, com linha padrão a 16 jardas (~14,63 m) (e Handicap de 17 a 27 jardas).
           </p>
         </div>
 
         <div class="grid-4">
-          <article class="card modality-card" data-help-title="Trap 50 (Singles)" data-help="Para que serve: modalidade de entrada com 2 séries de 25 pratos (1 tiro por alvo). Ideal para estrear em clubes e etapas da LNTP.">
-            <span class="tag">Singles • Iniciantes</span>
+          <article class="card modality-card">
+            <span class="tag" data-i18n="mod.t50.tag">Singles • Iniciantes</span>
             <h3>Trap 50</h3>
-            <p>2 séries de 25 pratos. Porta de entrada perfeita para sua primeira competição oficial no clube ou na LNTP.</p>
+            <p data-i18n="mod.t50.desc">2 séries de 25 pratos. Porta de entrada perfeita para sua primeira competição oficial no clube ou na LNTP.</p>
             <div class="modality-meta">
-              <span>🎯 50 pratos</span>
-              <span>1 tiro / prato</span>
+              <span data-i18n="mod.t50.m1">🎯 50 pratos</span>
+              <span data-i18n="mod.t50.m2">1 tiro / prato</span>
             </div>
           </article>
-          <article class="card modality-card" data-help-title="Trap 100 (Singles)" data-help="Para que serve: prova padrão nacional (4 séries de 25 pratos = 100 alvos), base dos campeonatos da CBTE e LNTP.">
-            <span class="tag">Singles • Padrão</span>
+          <article class="card modality-card">
+            <span class="tag" data-i18n="mod.t100.tag">Singles • Padrão</span>
             <h3>Trap 100</h3>
-            <p>4 séries de 25 pratos. O formato clássico das etapas nacionais da CBTE e da Liga Nacional (LNTP).</p>
+            <p data-i18n="mod.t100.desc">4 séries de 25 pratos. O formato clássico das etapas nacionais da CBTE e da Liga Nacional (LNTP).</p>
             <div class="modality-meta">
-              <span>🎯 100 pratos</span>
-              <span>1 tiro / prato</span>
+              <span data-i18n="mod.t100.m1">🎯 100 pratos</span>
+              <span data-i18n="mod.t100.m2">1 tiro / prato</span>
             </div>
           </article>
-          <article class="card modality-card" data-help-title="Trap 200 (Singles)" data-help="Para que serve: prova de resistência e regularidade com 8 séries de 25 pratos (200 alvos), disputada em grandes eventos.">
-            <span class="tag">Singles • Resistência</span>
+          <article class="card modality-card">
+            <span class="tag" data-i18n="mod.t200.tag">Singles • Resistência</span>
             <h3>Trap 200</h3>
-            <p>8 séries de 25 pratos. Prova de alto nível que exige consistência física, hidratação e disciplina mental.</p>
+            <p data-i18n="mod.t200.desc">8 séries de 25 pratos. Prova de alto nível que exige consistência física, hidratação e disciplina mental.</p>
             <div class="modality-meta">
-              <span>🎯 200 pratos</span>
-              <span>1 tiro / prato</span>
+              <span data-i18n="mod.t200.m1">🎯 200 pratos</span>
+              <span data-i18n="mod.t200.m2">1 tiro / prato</span>
             </div>
           </article>
-          <article class="card modality-card" data-help-title="Trap Double (Duplo)" data-help="Para que serve: modalidade avançada com 2 séries de 50 pratos (50 pares simultâneos), exigindo dois disparos rápidos e transição ocular.">
-            <span class="tag">Duplo • Avançado</span>
-            <h3>Trap Double</h3>
-            <p>2 séries de 50 pratos (50 pares). Dois pratos lançados simultaneamente exigindo transição ocular rápida.</p>
+          <article class="card modality-card">
+            <span class="tag" data-i18n="mod.td.tag">Duplo • Avançado</span>
+            <h3 data-i18n="mod.td.title">Trap Double</h3>
+            <p data-i18n="mod.td.desc">2 séries de 50 pratos (50 pares). Dois pratos lançados simultaneamente exigindo transição ocular rápida.</p>
             <div class="modality-meta">
-              <span>🎯 100 pratos</span>
-              <span>2 tiros / par</span>
+              <span data-i18n="mod.td.m1">🎯 100 pratos</span>
+              <span data-i18n="mod.td.m2">2 tiros / par</span>
             </div>
           </article>
         </div>
@@ -147,37 +146,37 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker">Ferramenta Inédita de Treino</div>
-            <h2 class="section-title">Simulador Interativo: Hold Point, Look Point e Postura</h2>
+            <div class="section-kicker" data-i18n="sim.kicker">Ferramenta Inédita de Treino</div>
+            <h2 class="section-title" data-i18n="sim.title">Simulador Interativo: Hold Point, Look Point e Postura</h2>
           </div>
-          <p class="section-desc">
-            Selecione o posto (1 a 5) e alterne entre <strong>Simples</strong> e <strong>Trap Double</strong> para visualizar o posicionamento exato dos pés, do cano e dos olhos.
+          <p class="section-desc" data-i18n="sim.desc">
+            Selecione o posto (1 a 5) e alterne entre Simples e Trap Double para visualizar o posicionamento exato dos pés, do cano e dos olhos.
           </p>
         </div>
 
         <div class="card visual-card" style="margin-bottom: 0;">
           <div>
             <div class="sim-controls" role="group" aria-label="Selecionar posto">
-              <button type="button" class="sim-btn" data-sim-station="1">Posto 1</button>
-              <button type="button" class="sim-btn" data-sim-station="2">Posto 2</button>
-              <button type="button" class="sim-btn active" data-sim-station="3">Posto 3</button>
-              <button type="button" class="sim-btn" data-sim-station="4">Posto 4</button>
-              <button type="button" class="sim-btn" data-sim-station="5">Posto 5</button>
+              <button type="button" class="sim-btn" data-sim-station="1">1</button>
+              <button type="button" class="sim-btn" data-sim-station="2">2</button>
+              <button type="button" class="sim-btn active" data-sim-station="3">3</button>
+              <button type="button" class="sim-btn" data-sim-station="4">4</button>
+              <button type="button" class="sim-btn" data-sim-station="5">5</button>
             </div>
             <div class="sim-controls" role="group" aria-label="Selecionar modalidade">
-              <button type="button" class="sim-btn active" data-sim-mode="singles">Modo Simples (50/100/200)</button>
-              <button type="button" class="sim-btn" data-sim-mode="double">Modo Trap Double (Duplo)</button>
+              <button type="button" class="sim-btn active" data-sim-mode="singles" data-i18n="sim.modeSingles">Modo Simples (50/100/200)</button>
+              <button type="button" class="sim-btn" data-sim-mode="double" data-i18n="sim.modeDouble">Modo Trap Double (Duplo)</button>
             </div>
 
             <div class="sim-info-grid">
-              <div class="sim-metric"><small>Posição dos Pés</small><strong id="sim-feet"></strong></div>
-              <div class="sim-metric"><small>Hold Point (Cano)</small><strong id="sim-hold"></strong></div>
-              <div class="sim-metric"><small>Look Point (Olhos)</small><strong id="sim-look"></strong></div>
-              <div class="sim-metric"><small>Estratégia / Ordem</small><strong id="sim-double"></strong></div>
+              <div class="sim-metric"><small data-i18n="sim.lFeet">Posição dos Pés</small><strong id="sim-feet"></strong></div>
+              <div class="sim-metric"><small data-i18n="sim.lHold">Hold Point (Cano)</small><strong id="sim-hold"></strong></div>
+              <div class="sim-metric"><small data-i18n="sim.lLook">Look Point (Olhos)</small><strong id="sim-look"></strong></div>
+              <div class="sim-metric"><small data-i18n="sim.lOrder">Estratégia / Ordem</small><strong id="sim-double"></strong></div>
             </div>
           </div>
 
-          <div style="background: #f7f5f0; border: 1px solid var(--border); border-radius: 10px; padding: 14px;" data-help-title="Diagrama Interativo da Pedana" data-help="Mostra a posição do atirador (1 a 5), a linha tracejada até o Hold Point (ponto de espera do cano) e o leque de 45° de voo dos pratos.">
+          <div style="background: #f7f5f0; border: 1px solid var(--border); border-radius: 10px; padding: 14px;">
             <svg id="sim-svg" viewBox="0 0 460 280" width="100%" role="img" aria-label="Simulador interativo dos 5 postos de Trap Americano"></svg>
           </div>
         </div>
@@ -189,139 +188,19 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker">Trilha de Aprendizagem</div>
-            <h2 class="section-title">10 Módulos do Básico ao Avançado</h2>
+            <div class="section-kicker" data-i18n="learn.kicker">Trilha de Aprendizagem</div>
+            <h2 class="section-title" data-i18n="learn.title">10 Módulos do Básico ao Avançado</h2>
           </div>
           <div class="filter-bar" role="group" aria-label="Filtrar módulos por nível">
-            <button type="button" class="filter-btn active" data-filter="all">Todos (10)</button>
-            <button type="button" class="filter-btn" data-filter="basico">Básico</button>
-            <button type="button" class="filter-btn" data-filter="intermediario">Intermediário</button>
-            <button type="button" class="filter-btn" data-filter="avancado">Avançado</button>
-            <button type="button" class="filter-btn" data-filter="completed">Concluídos</button>
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="learn.fAll">Todos (10)</button>
+            <button type="button" class="filter-btn" data-filter="basico" data-i18n="learn.fBasic">Básico</button>
+            <button type="button" class="filter-btn" data-filter="intermediario" data-i18n="learn.fInter">Intermediário</button>
+            <button type="button" class="filter-btn" data-filter="avancado" data-i18n="learn.fAdv">Avançado</button>
+            <button type="button" class="filter-btn" data-filter="completed" data-i18n="learn.fDone">Concluídos</button>
           </div>
         </div>
 
-        <p class="learning-intro">
-          <strong>Capacitação &amp; Sistema de Pontos:</strong> avance pelos 10 módulos, acumule <strong>XP</strong> para evoluir sua patente até <strong>Mestre do Trap Americano</strong> e desbloqueie seu certificado. <em>Passe o mouse sobre cada etapa da ilustração abaixo para ver os detalhes:</em>
-        </p>
-
-        <div class="learning-flow-wrap" aria-label="Ilustração sequencial do processo de capacitação e pontuação">
-          <svg class="learning-flow-svg flow-desktop" viewBox="0 0 1120 118" role="img" aria-label="Fluxo sequencial em 5 etapas: Estudar Módulos, Quiz XP, Bônus e Árbitro, Subir Patente e Certificado Final">
-            <defs>
-              <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#182a22" />
-                <stop offset="50%" stop-color="#e85d22" />
-                <stop offset="100%" stop-color="#d99b26" />
-              </linearGradient>
-              <marker id="flowArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#e85d22" />
-              </marker>
-            </defs>
-
-            <!-- Connecting sequential arrows -->
-            <line x1="168" y1="59" x2="226" y2="59" stroke="url(#flowLine)" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#flowArrow)" />
-            <line x1="392" y1="59" x2="450" y2="59" stroke="url(#flowLine)" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#flowArrow)" />
-            <line x1="616" y1="59" x2="674" y2="59" stroke="url(#flowLine)" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#flowArrow)" />
-            <line x1="840" y1="59" x2="898" y2="59" stroke="url(#flowLine)" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#flowArrow)" />
-
-            <!-- Step 1 -->
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 1: Estude os 10 Módulos" data-help="Abra qualquer módulo e navegue pelas abas: 1. Teoria (com ilustração explicativa), 2. Prática na Pedana e 3. Vídeos selecionados no YouTube.">
-              <rect x="12" y="10" width="152" height="98" rx="12" fill="#f7f5f0" stroke="#182a22" stroke-width="1.5" />
-              <circle cx="88" cy="42" r="20" fill="#182a22" />
-              <text x="88" y="48" text-anchor="middle" font-size="16" fill="#ffffff">📖</text>
-              <text x="88" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#0f1b16">1. Estudar</text>
-              <text x="88" y="96" text-anchor="middle" font-size="10.5" font-weight="600" fill="#516058">Teoria + Prática + Vídeo</text>
-            </g>
-
-            <!-- Step 2 -->
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 2: Teste Gamificado (+XP)" data-help="Na aba 4 de cada módulo, responda ao quiz prático. Acertando 60%+ você conclui o módulo, soma de +120 a +260 XP e ganha a insígnia exclusiva.">
-              <rect x="236" y="10" width="152" height="98" rx="12" fill="#f7f5f0" stroke="#e85d22" stroke-width="1.5" />
-              <circle cx="312" cy="42" r="20" fill="#e85d22" />
-              <text x="312" y="48" text-anchor="middle" font-size="16" fill="#ffffff">🎯</text>
-              <text x="312" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#0f1b16">2. Quiz Prático</text>
-              <text x="312" y="96" text-anchor="middle" font-size="10.5" font-weight="600" fill="#516058">+120 a +260 XP</text>
-            </g>
-
-            <!-- Step 3 -->
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 3: Bônus &amp; Desafio do Árbitro" data-help="Gabaritou 100% do módulo? Ganhe +25% de XP bônus! Além disso, o Desafio Relâmpago do Árbitro (abaixo) concede +150 XP extras e insígnia exclusiva.">
-              <rect x="460" y="10" width="152" height="98" rx="12" fill="#f7f5f0" stroke="#e85d22" stroke-width="1.5" />
-              <circle cx="536" cy="42" r="20" fill="#cf4c15" />
-              <text x="536" y="48" text-anchor="middle" font-size="16" fill="#ffffff">⚡</text>
-              <text x="536" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#0f1b16">3. Bônus Extra</text>
-              <text x="536" y="96" text-anchor="middle" font-size="10.5" font-weight="600" fill="#516058">+25% Gabarito • +150 XP</text>
-            </g>
-
-            <!-- Step 4 -->
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 4: Evolução de Patentes" data-help="Seu XP acumulado sobe sua titulação no topo: Iniciante (0) → Praticante (220 XP) → Competidor (600 XP) → Campeão Estadual (1.000 XP) → Mestre do Trap Americano (1.500+ XP).">
-              <rect x="684" y="10" width="152" height="98" rx="12" fill="#f7f5f0" stroke="#d99b26" stroke-width="1.5" />
-              <circle cx="760" cy="42" r="20" fill="#d99b26" />
-              <text x="760" y="48" text-anchor="middle" font-size="16" fill="#ffffff">🏅</text>
-              <text x="760" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#0f1b16">4. Patentes</text>
-              <text x="760" y="96" text-anchor="middle" font-size="10.5" font-weight="600" fill="#516058">Iniciante → Mestre</text>
-            </g>
-
-            <!-- Step 5 -->
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 5: Titulação &amp; Certificado" data-help="Concluindo os 10 módulos (100%), o botão 'Emitir Certificado Imprimível' aparece na barra abaixo para salvar em PDF ou imprimir (100% local, conforme a LGPD).">
-              <rect x="908" y="10" width="196" height="98" rx="12" fill="#e9f3ed" stroke="#1f7a4c" stroke-width="2" />
-              <circle cx="1006" cy="42" r="20" fill="#1f7a4c" />
-              <text x="1006" y="48" text-anchor="middle" font-size="16" fill="#ffffff">🎓</text>
-              <text x="1006" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#134d30">5. Certificado</text>
-              <text x="1006" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1f7a4c">10/10 Módulos (PDF)</text>
-            </g>
-          </svg>
-
-          <!-- Compact Mobile Vertical-Stepped SVG (zero horizontal scroll) -->
-          <svg class="learning-flow-svg flow-mobile" viewBox="0 0 360 250" role="img" aria-label="Fluxo sequencial mobile em 5 etapas">
-            <defs>
-              <marker id="flowArrowM" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#e85d22" />
-              </marker>
-            </defs>
-            <!-- Row 1 arrows: 1 -> 2 -->
-            <line x1="164" y1="44" x2="188" y2="44" stroke="#e85d22" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#flowArrowM)" />
-            <!-- Down arrow: 2 -> 3 -->
-            <line x1="276" y1="84" x2="276" y2="104" stroke="#e85d22" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#flowArrowM)" />
-            <!-- Row 2 arrow: 3 -> 4 (right to left) -->
-            <line x1="194" y1="146" x2="170" y2="146" stroke="#d99b26" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#flowArrowM)" />
-            <!-- Down arrow: 4 -> 5 -->
-            <line x1="86" y1="186" x2="86" y2="202" stroke="#1f7a4c" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#flowArrowM)" />
-
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 1: Estude os 10 Módulos" data-help="Abra qualquer módulo e navegue pelas abas: 1. Teoria (com ilustração), 2. Prática na Pedana e 3. Vídeos no YouTube.">
-              <rect x="8" y="8" width="154" height="72" rx="10" fill="#f7f5f0" stroke="#182a22" stroke-width="1.5" />
-              <text x="85" y="34" text-anchor="middle" font-size="15">📖</text>
-              <text x="85" y="53" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f1b16">1. Estudar</text>
-              <text x="85" y="69" text-anchor="middle" font-size="9.5" fill="#516058">Teoria + Prática + Vídeo</text>
-            </g>
-
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 2: Teste Gamificado (+XP)" data-help="Responda ao quiz na aba 4. Acertando 60%+ você conclui o módulo, soma de +120 a +260 XP e ganha a insígnia.">
-              <rect x="196" y="8" width="156" height="72" rx="10" fill="#f7f5f0" stroke="#e85d22" stroke-width="1.5" />
-              <text x="274" y="34" text-anchor="middle" font-size="15">🎯</text>
-              <text x="274" y="53" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f1b16">2. Quiz Prático</text>
-              <text x="274" y="69" text-anchor="middle" font-size="9.5" fill="#516058">+120 a +260 XP</text>
-            </g>
-
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 3: Bônus &amp; Árbitro" data-help="Gabaritou 100%? Ganhe +25% de XP bônus! O Desafio do Árbitro rende mais +150 XP extras.">
-              <rect x="196" y="110" width="156" height="72" rx="10" fill="#f7f5f0" stroke="#e85d22" stroke-width="1.5" />
-              <text x="274" y="136" text-anchor="middle" font-size="15">⚡</text>
-              <text x="274" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f1b16">3. Bônus Extra</text>
-              <text x="274" y="171" text-anchor="middle" font-size="9.5" fill="#516058">+25% Gabarito • +150 XP</text>
-            </g>
-
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 4: Evolução de Patentes" data-help="Iniciante (0) → Praticante (220) → Competidor (600) → Campeão Estadual (1.000) → Mestre do Trap Americano (1.500+ XP).">
-              <rect x="8" y="110" width="154" height="72" rx="10" fill="#f7f5f0" stroke="#d99b26" stroke-width="1.5" />
-              <text x="85" y="136" text-anchor="middle" font-size="15">🏅</text>
-              <text x="85" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f1b16">4. Patentes</text>
-              <text x="85" y="171" text-anchor="middle" font-size="9.5" fill="#516058">Iniciante → Mestre</text>
-            </g>
-
-            <g class="svg-step-node" tabindex="0" data-help-title="Etapa 5: Certificado Final" data-help="Concluindo os 10 módulos (100%), o botão 'Emitir Certificado Imprimível' aparece abaixo (100% local, LGPD).">
-              <rect x="8" y="206" width="344" height="38" rx="10" fill="#e9f3ed" stroke="#1f7a4c" stroke-width="1.8" />
-              <text x="180" y="230" text-anchor="middle" font-size="12" font-weight="800" fill="#134d30">🎓 5. Certificado Final Imprimível (10/10 Módulos)</text>
-            </g>
-          </svg>
-        </div>
-
-        <div class="progress-wrap" data-help-title="Painel de Conquistas e Certificado" data-help="Acompanhe quantos módulos já concluiu, suas insígnias desbloqueadas e libere o Certificado Imprimível ao completar os 10 módulos.">
+        <div class="progress-wrap">
           <div style="min-width: 220px;">
             <strong id="progress-text">0 de 10 módulos concluídos (0%)</strong>
             <div id="badges-list" style="margin-top: 6px; display:flex; gap:6px; flex-wrap:wrap;"></div>
@@ -329,7 +208,7 @@
           <div class="progress-track" aria-label="Barra de progresso">
             <div class="progress-fill" id="progress-fill"></div>
           </div>
-          <button type="button" class="btn btn-primary btn-sm" id="open-certificate-btn" style="display:none;">🎓 Emitir Certificado Imprimível</button>
+          <button type="button" class="btn btn-primary btn-sm" id="open-certificate-btn" style="display:none;" data-i18n="learn.certBtn">🎓 Emitir Certificado Imprimível</button>
         </div>
 
         <div class="modules-grid" id="modules-grid"></div>
@@ -341,52 +220,52 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker">Correção Rápida de Pedana</div>
-            <h2 class="section-title">Diagnóstico de Erros ("Por que Errei o Prato?") &amp; Desafio do Árbitro</h2>
+            <div class="section-kicker" data-i18n="diag.kicker">Correção Rápida de Pedana</div>
+            <h2 class="section-title" data-i18n="diag.title">Diagnóstico de Erros ("Por que Errei o Prato?") &amp; Desafio do Árbitro</h2>
           </div>
-          <p class="section-desc">Identifique a causa raiz dos erros mais comuns na pedana e teste sua tomada de decisão em situações reais de prova.</p>
+          <p class="section-desc" data-i18n="diag.desc">Identifique a causa raiz dos erros mais comuns na pedana e teste sua tomada de decisão em situações reais de prova.</p>
         </div>
 
-        <div class="card" style="margin-bottom: 24px;" data-help-title="Matriz de Diagnóstico Técnico" data-help="Para que serve: identifica rapidamente por que você errou um prato na pedana (ex.: parar o cano ou levantar o rosto) e mostra a correção imediata.">
-          <h3 style="margin-bottom: 10px;">Matriz de Diagnóstico Técnico</h3>
+        <div class="card" style="margin-bottom: 24px;">
+          <h3 style="margin-bottom: 10px;" data-i18n="diag.matTitle">Matriz de Diagnóstico Técnico</h3>
           <div class="table-scroll">
             <table class="report-table">
               <thead>
                 <tr>
-                  <th>Sintoma na Pedana</th>
-                  <th>Causa Mais Provável</th>
-                  <th>Correção Imediata</th>
+                  <th data-i18n="diag.th1">Sintoma na Pedana</th>
+                  <th data-i18n="diag.th2">Causa Mais Provável</th>
+                  <th data-i18n="diag.th3">Correção Imediata</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Errei passando por trás do prato</strong></td>
-                  <td>Freou o swing ao puxar o gatilho ou olhou para a massa de mira.</td>
-                  <td>Mantenha foco duro no prato e continue movendo o cano após o tiro (<em>follow-through</em>).</td>
+                  <td><strong data-i18n="diag.r1c1">Errei passando por trás do prato</strong></td>
+                  <td data-i18n="diag.r1c2">Freou o swing ao puxar o gatilho ou olhou para a massa de mira.</td>
+                  <td data-i18n="diag.r1c3">Mantenha foco duro no prato e continue movendo o cano após o tiro (follow-through).</td>
                 </tr>
                 <tr>
-                  <td><strong>Errei atirando por cima do prato</strong></td>
-                  <td>Levantou a bochecha do <em>comb</em> ou o POI está alto demais para seu encaixe.</td>
-                  <td>Trave a bochecha firme antes de chamar e confira o POI na placa de padronagem (60/40–70/30).</td>
+                  <td><strong data-i18n="diag.r2c1">Errei atirando por cima do prato</strong></td>
+                  <td data-i18n="diag.r2c2">Levantou a bochecha do comb ou o POI está alto demais para seu encaixe.</td>
+                  <td data-i18n="diag.r2c3">Trave a bochecha firme antes de chamar e confira o POI na placa de padronagem (60/40–70/30).</td>
                 </tr>
                 <tr>
-                  <td><strong>Perco pratos nos Postos 1 e 5</strong></td>
-                  <td>Pés mal alinhados (quadril travando) ou Hold Point centralizado demais.</td>
-                  <td>Desloque o Hold Point para a quina da casamata e abra o ângulo dos pés.</td>
+                  <td><strong data-i18n="diag.r3c1">Perco pratos nos Postos 1 e 5</strong></td>
+                  <td data-i18n="diag.r3c2">Pés mal alinhados (quadril travando) ou Hold Point centralizado demais.</td>
+                  <td data-i18n="diag.r3c3">Desloque o Hold Point para a quina da casamata e abra o ângulo dos pés.</td>
                 </tr>
                 <tr>
-                  <td><strong>Errei o par inteiro no Trap Double</strong></td>
-                  <td>Apressou o 1º tiro pensando no 2º e moveu o cano antes dos olhos.</td>
-                  <td>Quebre o 1º com calma e aplique <em>Bang → Look → Bang</em> (olhos saltam antes do cano).</td>
+                  <td><strong data-i18n="diag.r4c1">Errei o par inteiro no Trap Double</strong></td>
+                  <td data-i18n="diag.r4c2">Apressou o 1º tiro pensando no 2º e moveu o cano antes dos olhos.</td>
+                  <td data-i18n="diag.r4c3">Quebre o 1º com calma e aplique Bang → Look → Bang (olhos saltam antes do cano).</td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
 
-        <div class="card" data-help-title="Desafio Relâmpago do Árbitro" data-help="Para que serve: gamificação prática com 3 situações reais de regra e segurança na pedana. Acertando 3/3 você ganha +150 XP e uma insígnia.">
-          <h3 style="margin-bottom: 6px;">⚖️ Desafio Relâmpago: Você é o Árbitro &amp; Atirador (+150 XP)</h3>
-          <p style="color: var(--text-muted); margin-bottom: 14px;">Resolva os 3 cenários reais de segurança e regra para conquistar a insígnia <strong>Árbitro da Pedana</strong>.</p>
+        <div class="card">
+          <h3 style="margin-bottom: 6px;" data-i18n="diag.refTitle">⚖️ Desafio Relâmpago: Você é o Árbitro &amp; Atirador (+150 XP)</h3>
+          <p style="color: var(--text-muted); margin-bottom: 14px;" data-i18n="diag.refDesc">Resolva os 3 cenários reais de segurança e regra para conquistar a insígnia Árbitro da Pedana.</p>
           <div id="referee-challenge-box"></div>
         </div>
       </div>
@@ -397,43 +276,43 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker">Guia Visual</div>
-            <h2 class="section-title">Arma, Equipamentos e Postura na Prática</h2>
+            <div class="section-kicker" data-i18n="gear.kicker">Guia Visual</div>
+            <h2 class="section-title" data-i18n="gear.title">Arma, Equipamentos e Postura na Prática</h2>
           </div>
-          <p class="section-desc">
+          <p class="section-desc" data-i18n="gear.desc">
             Conheça os componentes da espingarda sobreposta, o kit obrigatório de segurança e os fundamentos de encaixe.
           </p>
         </div>
 
-        <div class="card visual-card" data-help-title="Anatomia da Espingarda Sobreposta" data-help="Ilustração técnica dos componentes da espingarda calibre 12 de Trap: canos de 30–32&quot;, fita ventilada (rib), báscula e coronha regulável.">
+        <div class="card visual-card">
           <img src="images/espingarda-sobreposta.jpg" alt="Espingarda calibre 12 sobreposta (Over/Under) para Trap Americano" />
           <div>
-            <span class="section-kicker">A Espingarda</span>
-            <h3>Calibre 12 Sobreposta (Over/Under)</h3>
-            <p style="color: var(--text-muted); margin-top: 8px;">
-              A escolha clássica do Trap Americano. Canos de 30" a 32" garantem inércia suave no swing; a fita ventilada (<em>rib</em>) e a coronha com altura regulável (<em>adjustable comb</em>) permitem calibrar o Ponto de Impacto (POI 60/40 ou 70/30) para pratos ascendentes.
+            <span class="section-kicker" data-i18n="gear.g1k">A Espingarda</span>
+            <h3 data-i18n="gear.g1t">Calibre 12 Sobreposta (Over/Under)</h3>
+            <p style="color: var(--text-muted); margin-top: 8px;" data-i18n="gear.g1d">
+              A escolha clássica do Trap Americano. Canos de 30" a 32" garantem inércia suave no swing; a fita ventilada (rib) e a coronha com altura regulável (adjustable comb) permitem calibrar o Ponto de Impacto (POI 60/40 ou 70/30) para pratos ascendentes.
             </p>
           </div>
         </div>
 
-        <div class="card visual-card" data-help-title="Kit de Segurança, Chokes e Cartuchos" data-help="Mostra os EPIs obrigatórios (óculos filtrantes e abafador), colete, chokes intercambiáveis (M/IM/F) e cartuchos 24g de competição.">
+        <div class="card visual-card">
           <div>
-            <span class="section-kicker">Equipamentos &amp; Munição</span>
-            <h3>Kit de Pedana, Chokes e Cartuchos 24g</h3>
-            <p style="color: var(--text-muted); margin-top: 8px;">
-              Óculos de alto impacto com lentes filtrantes (âmbar/laranja/roxa), abafador eletrônico, colete de tiro, chokes intercambiáveis (Modified .020" / Improved Modified .025" / Full .035") e cartuchos calibre 12 de até <strong>24g</strong> com chumbo <strong>nº 8</strong> ou <strong>nº 7½</strong>.
+            <span class="section-kicker" data-i18n="gear.g2k">Equipamentos &amp; Munição</span>
+            <h3 data-i18n="gear.g2t">Kit de Pedana, Chokes e Cartuchos 24g</h3>
+            <p style="color: var(--text-muted); margin-top: 8px;" data-i18n="gear.g2d">
+              Óculos de alto impacto com lentes filtrantes (âmbar/laranja/roxa), abafador eletrônico, colete de tiro, chokes intercambiáveis (Modified .020" / Improved Modified .025" / Full .035") e cartuchos calibre 12 de até 24g com chumbo nº 8 ou nº 7½.
             </p>
           </div>
           <img src="images/equipamentos-trap.jpg" alt="Kit de equipamentos de Trap: óculos âmbar, abafador, colete, cartuchos calibre 12 e chokes" />
         </div>
 
-        <div class="card visual-card" style="margin-bottom: 0;" data-help-title="Postura Atlética e Encaixe (Gun Mount)" data-help="Demonstra a base corporal correta: pés na largura dos ombros, 60% do peso à frente, soleira no bolso do ombro e bochecha firme na coronha.">
+        <div class="card visual-card" style="margin-bottom: 0;">
           <img src="images/postura-visada.jpg" alt="Atirador em postura atlética correta com encaixe firme na bochecha e ombro" />
           <div>
-            <span class="section-kicker">Fundamento Corporal</span>
-            <h3>Postura Atlética e Encaixe (Gun Mount)</h3>
-            <p style="color: var(--text-muted); margin-top: 8px;">
-              Pés na largura dos ombros, joelhos destravados, 60% do peso na perna dianteira, coronha firme no bolso do ombro e bochecha travada no <em>comb</em>. Os dois olhos permanecem abertos e focados no prato — nunca na ponta do cano.
+            <span class="section-kicker" data-i18n="gear.g3k">Fundamento Corporal</span>
+            <h3 data-i18n="gear.g3t">Postura Atlética e Encaixe (Gun Mount)</h3>
+            <p style="color: var(--text-muted); margin-top: 8px;" data-i18n="gear.g3d">
+              Pés na largura dos ombros, joelhos destravados, 60% do peso na perna dianteira, coronha firme no bolso do ombro e bochecha travada no comb. Os dois olhos permanecem abertos e focados no prato — nunca na ponta do cano.
             </p>
           </div>
         </div>
@@ -445,37 +324,37 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker">Planejamento Esportivo &amp; Legal</div>
-            <h2 class="section-title">Calculadora de Munição e Habitualidade CAC</h2>
+            <div class="section-kicker" data-i18n="calc.kicker">Planejamento Esportivo &amp; Legal</div>
+            <h2 class="section-title" data-i18n="calc.title">Calculadora de Munição e Habitualidade CAC</h2>
           </div>
-          <p class="section-desc">Simule seu consumo anual de cartuchos 24g e confira os limites do Decreto nº 11.615/2023 para seu nível de atirador.</p>
+          <p class="section-desc" data-i18n="calc.desc">Simule seu consumo anual de cartuchos 24g e confira os limites do Decreto nº 11.615/2023 para seu nível de atirador.</p>
         </div>
 
-        <div class="card" data-help-title="Calculadora CAC &amp; Habitualidade" data-help="Para que serve: simula seu consumo anual de cartuchos 24g e compara com os limites legais e metas de habitualidade do Decreto nº 11.615/2023.">
+        <div class="card">
           <div class="calc-grid">
             <div class="field">
-              <label for="calc-modality">Modalidade / Sessão</label>
+              <label for="calc-modality" data-i18n="calc.lMod">Modalidade / Sessão</label>
               <select id="calc-modality">
-                <option value="50">Trap 50 (50 pratos)</option>
-                <option value="100" selected>Trap 100 (100 pratos)</option>
-                <option value="200">Trap 200 (200 pratos)</option>
-                <option value="100">Trap Double (50 pares / 100 pratos)</option>
+                <option value="50">Trap 50 (50)</option>
+                <option value="100" selected>Trap 100 (100)</option>
+                <option value="200">Trap 200 (200)</option>
+                <option value="100">Trap Double (50 pairs / 100)</option>
               </select>
             </div>
             <div class="field">
-              <label for="calc-freq">Sessões por Mês</label>
+              <label for="calc-freq" data-i18n="calc.lFreq">Sessões por Mês</label>
               <select id="calc-freq">
-                <option value="1">1 sessão / mês</option>
-                <option value="2" selected>2 sessões / mês</option>
-                <option value="4">4 sessões / mês (semanal)</option>
+                <option value="1">1 / mês (month)</option>
+                <option value="2" selected>2 / mês (month)</option>
+                <option value="4">4 / mês (month)</option>
               </select>
             </div>
             <div class="field">
-              <label for="calc-level">Nível CAC (Decreto 11.615/2023)</label>
+              <label for="calc-level" data-i18n="calc.lLevel">Nível CAC (Decreto 11.615/2023)</label>
               <select id="calc-level">
-                <option value="1" selected>Nível I (Iniciante)</option>
-                <option value="2">Nível II (Intermediário)</option>
-                <option value="3">Nível III (Avançado)</option>
+                <option value="1" selected>Nível / Level I</option>
+                <option value="2">Nível / Level II</option>
+                <option value="3">Nível / Level III</option>
               </select>
             </div>
           </div>
@@ -489,10 +368,10 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker">Documentação Oficial &amp; Impressão</div>
-            <h2 class="section-title">Relatórios Explicativos para Acessar e Imprimir</h2>
+            <div class="section-kicker" data-i18n="rep.kicker">Documentação Oficial &amp; Impressão</div>
+            <h2 class="section-title" data-i18n="rep.title">Relatórios Explicativos para Acessar e Imprimir</h2>
           </div>
-          <p class="section-desc">
+          <p class="section-desc" data-i18n="rep.desc">
             Guias estruturados e conferidos com links oficiais do Planalto, Polícia Federal (Sinarm-CAC), CBTE e LNTP. Clique para ler e imprimir em formato A4.
           </p>
         </div>
@@ -505,20 +384,20 @@
   <footer class="footer">
     <div class="container" style="display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;">
       <div>
-        <strong style="color:#fff;">Pedana Brasil — Portal Educacional de Trap Americano</strong>
-        <p style="margin-top:6px; max-width:58ch;">
+        <strong style="color:#fff;" data-i18n="footer.title">Pedana Brasil — Portal Educacional de Trap Americano</strong>
+        <p style="margin-top:6px; max-width:58ch;" data-i18n="footer.desc">
           Conteúdo educativo e desportivo. Pratique tiro esportivo exclusivamente em clubes regularizados, com CR, CRAF e GTE vigentes nos termos da legislação brasileira.
         </p>
       </div>
       <div>
-        <p><strong>Fontes &amp; Páginas:</strong></p>
+        <p><strong data-i18n="footer.links">Fontes &amp; Páginas:</strong></p>
         <p>
           <a href="https://www.gov.br/pf/pt-br/assuntos/armas" target="_blank" rel="noopener">Polícia Federal</a> •
           <a href="https://www.cbte.org.br" target="_blank" rel="noopener">CBTE</a> •
           <a href="https://www.tirobrasil.com.br" target="_blank" rel="noopener">LNTP</a> •
-          <a href="fontes.html">Todas as Fontes</a> •
-          <a href="infografico.html">Infográfico</a> •
-          <a href="tutorial.html">Tutorial</a>
+          <a href="fontes.html" data-i18n="nav.sources">Todas as Fontes</a> •
+          <a href="infografico.html" data-i18n="nav.infographic">Infográfico</a> •
+          <a href="tutorial.html" data-i18n="nav.tutorial">Tutorial</a>
         </p>
       </div>
     </div>
@@ -536,10 +415,10 @@
       </div>
       <div class="modal-body">
         <div class="module-tabs" role="tablist">
-          <button type="button" class="tab-btn active" data-tab="theory">1. Teoria</button>
-          <button type="button" class="tab-btn" data-tab="practice">2. Prática na Pedana</button>
-          <button type="button" class="tab-btn" data-tab="videos">3. Vídeos YouTube</button>
-          <button type="button" class="tab-btn" data-tab="quiz">4. Teste Gamificado</button>
+          <button type="button" class="tab-btn active" data-tab="theory" data-i18n="tab.theory">1. Teoria</button>
+          <button type="button" class="tab-btn" data-tab="practice" data-i18n="tab.practice">2. Prática na Pedana</button>
+          <button type="button" class="tab-btn" data-tab="videos" data-i18n="tab.videos">3. Vídeos YouTube</button>
+          <button type="button" class="tab-btn" data-tab="quiz" data-i18n="tab.quiz">4. Teste Gamificado</button>
         </div>
         <div class="tab-pane active" id="tab-theory"></div>
         <div class="tab-pane" id="tab-practice"></div>
@@ -555,7 +434,7 @@
       <div class="modal-header no-print">
         <h2 id="report-modal-title" style="font-size:1.1rem;"></h2>
         <div style="display:flex; gap:8px; align-items:center; flex-shrink:0;">
-          <button type="button" class="btn btn-primary btn-sm" id="print-report-btn">🖨️ Imprimir / PDF</button>
+          <button type="button" class="btn btn-primary btn-sm" id="print-report-btn" data-i18n="btn.print">🖨️ Imprimir / PDF</button>
           <button type="button" class="modal-close" id="close-report-modal" aria-label="Fechar relatório">×</button>
         </div>
       </div>
@@ -565,6 +444,7 @@
 
   <script src="js/modules-data.js"></script>
   <script src="js/reports-data.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
