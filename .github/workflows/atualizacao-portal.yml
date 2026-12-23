@@ -2,53 +2,70 @@ name: Atualização e Checagem Semanal do Portal
 
 on:
   schedule:
-    - cron: '0 9 * * 1' # Toda segunda-feira às 09:00 UTC (06:00 BRT)
+    # Toda segunda-feira às 09:11 America/Sao_Paulo (12:11 UTC)
+    - cron: '11 12 * * 1'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 jobs:
   check-links-and-legislation:
     runs-on: ubuntu-latest
+    env:
+      TZ: America/Sao_Paulo
+
     steps:
       - name: Checkout do repositório
         uses: actions/checkout@v4
 
-      - name: Verificar disponibilidade das fontes oficiais (Planalto, PF, CBTE, LNTP)
-        id: check_urls
-        run: |
-          URLS=(
-            "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm"
-            "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11615.htm"
-            "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
-            "https://www.gov.br/pf/pt-br/assuntos/armas/normativos/legislacao"
-            "https://www.cbte.org.br"
-            "https://www.tirobrasil.com.br"
-          )
-          FAILED=""
-          for url in "${URLS[@]}"; do
-            code=$(curl -s -o /dev/null -w "%{http_code}" -L --max-time 15 "$url" || echo "000")
-            echo "$url -> HTTP $code"
-            if [ "$code" -ge 400 ] || [ "$code" = "000" ]; then
-              FAILED="$FAILED\n- $url (HTTP $code)"
-            fi
-          done
-          echo "failed<<EOF" >> $GITHUB_OUTPUT
-          echo -e "$FAILED" >> $GITHUB_OUTPUT
-          echo "EOF" >> $GITHUB_OUTPUT
+      - name: Verificar fontes oficiais, hashes normativos e novas INs da PF
+        run: python3 scripts/verificar_fontes_portal.py --alert-out /tmp/alerta_portal.md
 
-      - name: Abrir Issue caso alguma fonte precise de ajuste
-        if: steps.check_urls.outputs.failed != ''
+      - name: Publicar baseline e carimbos de conferência atualizados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/monitoramento_fontes.json js/reports-data.js fontes.html
+          if git diff --staged --quiet; then
+            echo "Sem alterações no monitoramento."
+          else
+            git commit -m "Atualização semanal de monitoramento de fontes ($(date +%Y-%m-%d)) [skip actions]"
+            git push
+          fi
+
+      - name: Abrir ou atualizar Issue em caso de novidades ou falhas
+        if: ${{ success() }}
         uses: actions/github-script@v7
         with:
           script: |
-            const failed = `${{ steps.check_urls.outputs.failed }}`.trim();
-            if (!failed) return;
-            await github.rest.issues.create({
+            const fs = require('fs');
+            const path = '/tmp/alerta_portal.md';
+            if (!fs.existsSync(path)) return;
+            const body = fs.readFileSync(path, 'utf8').trim();
+            if (!body) return;
+
+            const prefix = '⚠️ Monitoramento Semanal: Verificar fontes/normativos do portal';
+            const { data: issues } = await github.rest.issues.listForRepo({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title: '⚠️ Checagem Semanal: Verificar links/fontes oficiais do portal',
-              body: `A checagem automática semanal detectou instabilidade ou alteração nas seguintes URLs:\n\n${failed}\n\nRevise \`js/reports-data.js\` e \`fontes.html\` caso alguma norma tenha sido movida ou atualizada.`
+              state: 'open',
+              per_page: 50
             });
+            const existing = issues.find(i => !i.pull_request && i.title.startsWith(prefix));
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title: `${prefix} (${new Date().toISOString().slice(0, 10)})`,
+                body
+              });
+            }
